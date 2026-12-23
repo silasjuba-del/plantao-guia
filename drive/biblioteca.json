@@ -1,0 +1,39 @@
+{
+  "atualizado_em": "2026-12-23T04:50:00Z",
+  "regra": "Sincronia é de metadado, não de arquivo. O PDF não entra no repositório. O plantão só lê a fonte com papel plantao. Clínica, Harrison e nefro não fornecem miligrama para a ficha do guia.",
+  "fontes": [
+    {
+      "id": "guia-emergencia-2ed",
+      "file_id": "1XWTb-a1Q2JOufXHuCU7SJ2S2hVNmLPQX",
+      "nome": "Guiadeprescriesdaemergncia-Novo2025.pdf",
+      "papel": "plantao",
+      "modificado": "2026-03-22T23:44:09.000Z",
+      "bytes": 15872854,
+      "linhas_na_leitura": 9093,
+      "ultima_parada": "Acidente laquético, surucucu. O livro segue em escorpião, aranhas, hemocomponentes e tabelas.",
+      "no_repo": ["src/data/lote10.ts", "src/data/lote11.ts", "src/data/lote12.ts", "src/data/lote13.ts", "src/data/lote14.ts", "src/data/lote15.ts", "src/data/lote16.ts", "src/data/lote17.ts"]
+    },
+    {
+      "id": "harrison-secao-1",
+      "file_id": "1nQXsiU-nris6wr-a1PRhu_NbLHLfWyoL",
+      "nome": "Seção-I_Manual-de-Medicina-de-Harrison-.pdf",
+      "papel": "clinica",
+      "modificado": "2026-12-07T15:34:00.041Z",
+      "bytes": 2866629,
+      "ultima_parada": "Seção clínica separada. Sem dose inventada a partir deste PDF.",
+      "no_repo": ["src/data/clinica.ts"],
+      "nao_misturar_com": "plantao"
+    },
+    {
+      "id": "nefro-mi06",
+      "file_id": "1ePbqLyUAvMTJIAnqSl6wdGUjRGfx7KEJ",
+      "nome": "MI06-nefrologia-e-urologia-v2.md",
+      "papel": "nefro",
+      "modificado": "2026-12-19T13:48:47.000Z",
+      "bytes": 12456,
+      "ultima_parada": "Receitas de nefro não ratificadas. revisado_por nulo.",
+      "no_repo": ["src/data/nefro.json", "src/data/nefro.ts"],
+      "nao_misturar_com": "plantao"
+    }
+  ]
+}

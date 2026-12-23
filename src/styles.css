@@ -1,0 +1,80 @@
+@import "@fontsource/source-sans-3/latin-ext-400.css";
+@import "@fontsource/source-sans-3/latin-ext-600.css";
+@import "@fontsource/source-sans-3/latin-ext-700.css";
+@import "@fontsource/literata/latin-ext-600.css";
+@import "@fontsource/literata/latin-ext-700.css";
+@import "tailwindcss";
+
+@theme {
+  --color-bg: #0c1016;
+  --color-surface: #151b26;
+  --color-raised: #1e2736;
+  --color-fg: #e8eef7;
+  --color-muted: #8b98ab;
+  --color-line: #2c384c;
+  --color-primary: #8eb7ff;
+  --color-ink: #081018;
+  --font-sans: "Source Sans 3", "Segoe UI", sans-serif;
+  --font-display: "Literata", Georgia, serif;
+  --radius-card: 1.15rem;
+}
+
+@layer base {
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+
+  html,
+  body,
+  #app {
+    min-height: 100%;
+  }
+
+  html[data-fonte="sm"] {
+    font-size: 15px;
+  }
+
+  html[data-fonte="md"] {
+    font-size: 17px;
+  }
+
+  html[data-fonte="lg"] {
+    font-size: 20px;
+  }
+
+  html[data-tema="claro"] {
+    --color-bg: #f4f7fb;
+    --color-surface: #ffffff;
+    --color-raised: #e7eef8;
+    --color-fg: #121820;
+    --color-muted: #5c6b7e;
+    --color-line: #d5deea;
+    --color-primary: #1d4e8f;
+    --color-ink: #f7fbff;
+    color-scheme: light;
+  }
+
+  html[data-tema="escuro"] {
+    color-scheme: dark;
+  }
+
+  html[data-tema="escuro"] body {
+    background:
+      radial-gradient(900px 420px at 50% -12%, #1a2740 0%, transparent 60%),
+      var(--color-bg);
+  }
+
+  body {
+    background: var(--color-bg);
+    color: var(--color-fg);
+    font-family: var(--font-sans);
+    line-height: 1.5;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    * {
+      transition: none !important;
+    }
+  }
+}

@@ -1,0 +1,60 @@
+  },
+  {
+    "id": "fa",
+    "especialidade": "cardiologia",
+    "nome": "Fibrilação atrial",
+    "cid": "I48",
+    "sinonimos": [
+      "FA",
+      "fibrilação",
+      "arritmia"
+    ],
+    "sintomas": [
+      "Palpitação irregular, cansaço, falta de ar",
+      "Pode ser achado sem sintoma"
+    ],
+    "diagnostico": "ECG com ausência de onda P e intervalos RR irregulares. Separar instabilidade (dor, edema agudo, hipotensão, isquemia) de FA estável. Calcular o risco de AVC antes de decidir anticoagulação. A varfarina é o anticoagulante do componente básico.",
+    "foco": "Controle de frequência com betabloqueador se estável. Anticoagulação com varfarina e INR quando o risco embólico justificar e houver quem dose o INR. Não imprimir anticoagulante oral direto como item do básico: não apareceu nessa leitura da Rename 2024.",
+    "alarmes": [
+      "Instabilidade, dor torácica, síncope: hospital",
+      "INR sem controle não autoriza renovar varfarina no escuro"
+    ],
+    "nao_fazer": [
+      "Não cardioverter na UBS",
+      "Não usar AAS no lugar de anticoagulante para prevenir AVC na FA"
+    ],
+    "fontes": [
+      "Rename 2024: varfarina 1 mg e 5 mg no básico",
+      "Diretriz Brasileira de Hipertensão 2025 e prática de FA: betabloqueador para frequência"
+    ],
+    "confianca": "media",
+    "receitas": [
+      {
+        "id": "fa.frequencia",
+        "porta": "APS",
+        "imprimivel": true,
+        "cenario": "FA estável, frequência em geral acima de 110 em repouso, sem insuficiência cardíaca descompensada e sem broncoespasmo.",
+        "linhas": [
+          "Atenolol 50 mg: 1 comprimido pela manhã.",
+          "Reavaliar a frequência em 1 semana. Alvo de repouso em geral abaixo de 110 no início, mais baixo se o paciente seguir sintomático."
+        ],
+        "duracao": "Reavaliar em 7 dias",
+        "quantidade": "30 comprimidos",
+        "ajustes": "Se houver ICFEr, usar carvedilol do esquema da ICFEr, não atenolol.",
+        "alternativa": "Succinato de metoprolol 50 mg pela manhã se a apresentação existir.",
+        "farmacos": [
+          "atenolol"
+        ],
+        "confianca": "media"
+      },
+      {
+        "id": "fa.varfarina",
+        "porta": "APS",
+        "imprimivel": true,
+        "cenario": "Indicação de anticoagulação já definida pelo prescritor, serviço com INR, sem gestação, sem sangramento ativo.",
+        "linhas": [
+          "Varfarina sódica 5 mg: 1 comprimido à noite por 2 dias, se adulto sem fragilidade.",
+          "Se 75 anos ou mais, baixo peso ou hepatopatia, começar com 2,5 mg (meio comprimido de 5 mg, se o produto permitir partir) ou com o comprimido de 1 mg, conforme a experiência do serviço.",
+          "INR no 4º dia. Alvo 2,0 a 3,0. Não renovar sem INR recente."
+        ],
+        "duracao": "Contínuo, guiado por INR",

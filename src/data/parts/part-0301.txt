@@ -1,0 +1,60 @@
+        "quantidade": "Não entregar caixa fechada sem data de retorno do INR",
+        "ajustes": "Antibiótico, amiodarona e mudança de dieta alteram o INR. Avisar a farmácia e o laboratório.",
+        "alternativa": "Não há receita pronta de rivaroxabana ou apixabana neste elenco básico.",
+        "farmacos": [
+          "varfarina"
+        ],
+        "confianca": "media"
+      }
+    ]
+  },
+  {
+    "id": "iam",
+    "especialidade": "cardiologia",
+    "nome": "Infarto agudo do miocárdio",
+    "cid": "I21",
+    "sinonimos": [
+      "IAM",
+      "infarto",
+      "ataque cardíaco",
+      "síndrome coronariana aguda"
+    ],
+    "sintomas": [
+      "Dor ou aperto no peito em repouso, prolongada",
+      "Suor, náusea, falta de ar, irradiação para braço ou mandíbula"
+    ],
+    "diagnostico": "ECG em até 10 minutos onde houver desfibrilador e quem saiba ler. Supra de ST é transferência imediata. Esta ficha não trombolisa.",
+    "foco": "Acionar o SAMU. Se não houver alergia nem sangramento ativo, ácido acetilsalicílico 200 a 300 mg para mastigar enquanto o transporte chega. O restante do tratamento é hospitalar.",
+    "alarmes": [
+      "Parada, hipotensão, edema agudo de pulmão"
+    ],
+    "nao_fazer": [
+      "Não aplicar trombolítico na UBS sem protocolo escrito e sem ECG",
+      "Não reter o paciente para completar exames"
+    ],
+    "fontes": [
+      "Via aberta do infarto: tempo até a reperfusão. Rename não transforma a UBS em sala de hemodinâmica."
+    ],
+    "confianca": "alta",
+    "receitas": [
+      {
+        "id": "iam.samu",
+        "porta": "EMERGENCIA",
+        "imprimivel": false,
+        "cenario": "Suspeita de infarto.",
+        "linhas": [
+          "Acionar o SAMU.",
+          "Ácido acetilsalicílico 200 a 300 mg para mastigar, se não houver alergia a AAS e não houver sangramento ativo.",
+          "Se só existir comprimido de 500 mg, não improvisar a dose: registrar o que foi dado e não repetir.",
+          "Oxigênio só se a saturação estiver baixa. Não há morfina de rotina nesta minuta."
+        ],
+        "duracao": "Até a chegada do transporte",
+        "quantidade": "Não é receita para casa",
+        "ajustes": "Alergia e sangramento ativo impedem o AAS.",
+        "alternativa": "Nenhuma.",
+        "farmacos": [
+          "aas"
+        ],
+        "confianca": "alta"
+      }
+    ]

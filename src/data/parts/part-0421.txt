@@ -1,0 +1,60 @@
+    ],
+    "diagnostico": "Quadro agudo mais achado focal no exame ou na imagem. CRB-65: confusão, frequência respiratória ≥ 30, PA baixa, 65 anos ou mais. Zero a 1, sem comorbidade grave, pode ser ambulatorial. A partir de 3, hospital.",
+    "foco": "Amoxicilina é o Access do básico. Azitromicina é Watch e não é a primeira linha de todo mundo. No hospital, ceftriaxona mais azitromicina. Duração mínima clássica de 5 dias, interromper quando estável.",
+    "alarmes": [
+      "Saturação baixa, FR ≥ 30, hipotensão, confusão",
+      "Não melhora em 48–72 horas"
+    ],
+    "nao_fazer": [
+      "Não usar ciprofloxacino como rotina",
+      "Não tratar gripe sem foco como pneumonia"
+    ],
+    "fontes": [
+      "IDSA/ATS 2019: amoxicilina 1 g de 8/8 h no ambulatorial sem comorbidade; betalactâmico mais macrolídeo no hospital; duração ≥ 5 dias se estável",
+      "Protocolo municipal de Ribeirão Preto: amoxicilina 500 mg de 8/8 h por 5 a 7 dias no CRB-65 0–1",
+      "Rename 2024: amoxicilina 500 mg, azitromicina 500 mg, ceftriaxona 1 g"
+    ],
+    "confianca": "media",
+    "receitas": [
+      {
+        "id": "pac.ubs",
+        "porta": "APS",
+        "imprimivel": true,
+        "cenario": "Adulto, CRB-65 0 ou 1, come e bebe, saturação preservada, sem imunossupressão.",
+        "linhas": [
+          "Amoxicilina 500 mg: 2 comprimidos de 8 em 8 horas, por 5 dias. Dose do dia: 3 g, alinhada à IDSA.",
+          "Se não tolerar 1 g por tomada, amoxicilina 500 mg: 1 comprimido de 8 em 8 horas, por 5 a 7 dias, como no protocolo municipal citado.",
+          "Retorno em 48 horas se a febre ou a falta de ar piorarem. Antes disso, procurar urgência se surgir o alarme."
+        ],
+        "duracao": "5 dias",
+        "quantidade": "30 comprimidos de 500 mg no esquema de 1 g",
+        "ajustes": "Alongar o intervalo na TFG baixa. Não manter 1 g de 8 em 8 horas na DRC avançada sem recalcular. Alergia imediata a penicilina: não usar esta linha. Azitromicina 500 mg, 1 comprimido ao dia por 3 dias, sabendo que é Watch e que há resistência de pneumococo a macrolídeo.",
+        "alternativa": "Com comorbidade (DPOC, diabetes, cardiopatia) e ainda ambulatorial: amoxicilina + clavulanato 500 mg + 125 mg, 1 comprimido de 8 em 8 horas, por 7 dias. Azitromicina só se o protocolo local pedir cobertura de atípico.",
+        "farmacos": [
+          "amoxicilina"
+        ],
+        "confianca": "media"
+      },
+      {
+        "id": "pac.hospital",
+        "porta": "HOSPITAL",
+        "imprimivel": false,
+        "cenario": "CRB-65 ≥ 2 ou hipoxemia. Não imprimir para casa.",
+        "linhas": [
+          "Ceftriaxona 1 g, intravenosa, 1 vez ao dia. Protocolos locais usam 2 g (dois frascos de 1 g).",
+          "Azitromicina 500 mg, via oral, 1 vez ao dia.",
+          "Rever em 48 horas e suspender ao completar 5 dias se estiver estável: sem febre, FR < 24, FC < 100, pressão estável, comendo, lúcido."
+        ],
+        "duracao": "Pelo menos 5 dias",
+        "quantidade": "Uso hospitalar",
+        "ajustes": "Cobertura de MRSA ou Pseudomonas só com fator de risco local, não de rotina.",
+        "alternativa": "Nenhuma receita oral equivalente para o paciente grave.",
+        "farmacos": [
+          "ceftriaxona",
+          "azitromicina"
+        ],
+        "confianca": "media"
+      }
+    ]
+  },
+  {

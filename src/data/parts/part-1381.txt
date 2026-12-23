@@ -1,0 +1,60 @@
+    "cid": "E22.2",
+    "sinonimos": [
+      "SIADH",
+      "sódio baixo",
+      "hiponatremia euvolêmica"
+    ],
+    "sintomas": [
+      "Náusea, cefaleia, confusão, queda. Convulsão se o sódio cair rápido."
+    ],
+    "diagnostico": "Hiponatremia euvolêmica, urina concentrada, sódio urinário alto, com tireoide e adrenal afastadas e sem diurético como causa. Causas: droga, pulmão, sistema nervoso, dor, náusea.",
+    "foco": "Restrição hídrica é a primeira medida, em geral 800 a 1.000 mL por dia, no hospital se o sódio estiver baixo o bastante para sintoma. Soro fisiológico não é o tratamento do SIADH e pode piorar. Solução salina hipertônica só com sintoma neurológico grave, em ambiente monitorado. Não há vaptano nesta minuta.",
+    "alarmes": [
+      "Convulsão, rebaixamento: emergência"
+    ],
+    "nao_fazer": [
+      "Não corrigir sódio rápido",
+      "Não prescrever soro fisiológico como receita de SIADH"
+    ],
+    "fontes": [
+      "Diagnóstico de exclusão. Correção rápida causa desmielinização."
+    ],
+    "confianca": "alta",
+    "receitas": [
+      {
+        "id": "siadh.hosp",
+        "porta": "HOSPITAL",
+        "imprimivel": false,
+        "cenario": "Hiponatremia compatível com SIADH.",
+        "linhas": [
+          "Internar se houver sintoma ou sódio muito baixo.",
+          "Restringir líquido. Suspender a droga causadora.",
+          "Não imprimir soro nem tolvaptano."
+        ],
+        "duracao": "Até o sódio estabilizar",
+        "quantidade": "Sem receita de UBS",
+        "ajustes": "A velocidade de correção é decisão do hospital.",
+        "alternativa": "Nenhuma.",
+        "farmacos": [],
+        "confianca": "alta"
+      }
+    ]
+  },
+  {
+    "id": "drc",
+    "especialidade": "nefrologia",
+    "nome": "Doença renal crônica",
+    "cid": "N18",
+    "sinonimos": [
+      "DRC",
+      "rim crônico",
+      "TFG baixa"
+    ],
+    "sintomas": [
+      "Sem sintoma até fases tardias",
+      "Edema, náusea e prurido são tardios"
+    ],
+    "diagnostico": "TFG estimada pela CKD-EPI e relação albumina/creatinina, persistentes por mais de 3 meses. Estadiar G e A. Procurar causa.",
+    "foco": "IECA ou BRA se houver albumina na urina e o potássio permitir. Pressão no alvo da diretriz de hipertensão. Suspender anti-inflamatório. Metformina conforme a TFG. Dapagliflozina se o PCDT de progressão da DRC for cumprido. Encaminhar ao nefrologista na G4, na queda rápida, no nefrótico ou na hematúria não explicada.",
+    "alarmes": [
+      "K alto, edema agudo, TFG em queda rápida"

@@ -1,0 +1,60 @@
+[
+  {
+    "id": "has",
+    "especialidade": "cardiologia",
+    "nome": "Hipertensão arterial",
+    "cid": "I10",
+    "sinonimos": [
+      "HAS",
+      "pressão alta",
+      "hipertensão"
+    ],
+    "sintomas": [
+      "Em geral sem sintoma",
+      "Cefaleia occipital, zumbido ou epistaxe não confirmam o diagnóstico"
+    ],
+    "diagnostico": "PA de consultório ≥ 140/90 mmHg em pelo menos duas ocasiões, com técnica correta. Meta da Diretriz Brasileira de Hipertensão Arterial 2025: abaixo de 130/80 mmHg se tolerada. Medidas não medicamentosas para todo mundo com PA ≥ 120/80. Medicamento imediato se ≥ 140/90. Se 130–139/80–89 e alto risco cardiovascular, medidas por 3 meses e então fármaco se não controlar.",
+    "foco": "Classe preferencial: IECA ou BRA, com bloqueador de canal de cálcio ou tiazídico. A maioria começa com dois fármacos em dose baixa. Monoterapia cabe no risco mais baixo, no frágil, em quem tem 80 anos ou mais e na hipotensão ortostática.",
+    "alarmes": [
+      "PA ≥ 180/120 com lesão de órgão alvo: emergência, não é receita de UBS",
+      "Dor torácica, falta de ar, déficit neurológico, gestação"
+    ],
+    "nao_fazer": [
+      "Não associar IECA com BRA",
+      "Não usar atenolol como primeira classe sem indicação específica",
+      "Não tratar edema do anlodipino com furosemida"
+    ],
+    "fontes": [
+      "Diretriz Brasileira de Hipertensão Arterial 2025. DOI 10.36660/abc.20250624",
+      "Rename 2024: losartana 50 mg, anlodipino 5 e 10 mg, hidroclorotiazida 12,5 e 25 mg, atenolol, captopril"
+    ],
+    "confianca": "alta",
+    "receitas": [
+      {
+        "id": "has.associacao",
+        "porta": "APS",
+        "imprimivel": true,
+        "cenario": "Adulto com HAS estágio 1 ou mais, sem fragilidade, sem ICFEr descompensada, não gestante.",
+        "linhas": [
+          "Losartana potássica 50 mg: 1 comprimido pela manhã.",
+          "Besilato de anlodipino 5 mg: 1 comprimido pela manhã.",
+          "Medir a pressão em casa. Retorno em 4 semanas com o diário.",
+          "Se a pressão seguir acima da meta, trocar o anlodipino para 10 mg ou acrescentar hidroclorotiazida 12,5 mg pela manhã, não as duas coisas no mesmo dia sem reavaliar."
+        ],
+        "duracao": "Uso contínuo",
+        "quantidade": "30 comprimidos de cada, para 30 dias",
+        "ajustes": "Dosar creatinina e potássio antes e em 2 a 4 semanas. Não usar se potássio alto ou estenose bilateral de artéria renal.",
+        "alternativa": "Se tosse ou angioedema com IECA no passado, manter a losartana. Se não tolerar BRA, maleato de enalapril 10 mg pela manhã no lugar da losartana, nunca junto.",
+        "farmacos": [
+          "losartana",
+          "anlodipino"
+        ],
+        "confianca": "alta"
+      },
+      {
+        "id": "has.mono",
+        "porta": "APS",
+        "imprimivel": true,
+        "cenario": "PA 130–139/80–89 de alto risco após 3 meses de medidas, ou estágio 1 de baixo risco, ou frágil, ou 80 anos ou mais.",
+        "linhas": [
+          "Losartana potássica 50 mg: 1 comprimido pela manhã.",

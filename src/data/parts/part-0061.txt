@@ -1,0 +1,60 @@
+          "Retorno em 4 semanas. Só então associar o segundo fármaco se a meta não vier."
+        ],
+        "duracao": "Uso contínuo",
+        "quantidade": "30 comprimidos",
+        "ajustes": "Mesma checagem de creatinina e potássio.",
+        "alternativa": "Hidroclorotiazida 12,5 mg pela manhã se o BRA for contraindicado e não houver gota, hiponatremia ou TFG muito baixa.",
+        "farmacos": [
+          "losartana"
+        ],
+        "confianca": "alta"
+      },
+      {
+        "id": "has.quarta",
+        "porta": "APS",
+        "imprimivel": true,
+        "cenario": "Já em IECA ou BRA + anlodipino + tiazídico, em doses toleradas, e a meta não veio. K ≤ 4,5 e função renal estável.",
+        "linhas": [
+          "Espironolactona 25 mg: 1 comprimido pela manhã, acrescentada ao esquema que já existe.",
+          "Dosar potássio e creatinina em 1 semana e em 4 semanas."
+        ],
+        "duracao": "Reavaliar em 4 semanas",
+        "quantidade": "30 comprimidos",
+        "ajustes": "Suspender se K ≥ 5,5 ou creatinina subir de forma relevante.",
+        "alternativa": "Não acrescentar potássio nem outro poupador.",
+        "farmacos": [
+          "espironolactona"
+        ],
+        "confianca": "alta"
+      }
+    ]
+  },
+  {
+    "id": "dac",
+    "especialidade": "cardiologia",
+    "nome": "Doença arterial coronariana estável",
+    "cid": "I25",
+    "sinonimos": [
+      "DAC",
+      "angina estável",
+      "coronariopatia"
+    ],
+    "sintomas": [
+      "Dor ou aperto no peito aos esforços, que alivia com repouso em poucos minutos",
+      "Equivalente: falta de ar aos esforços"
+    ],
+    "diagnostico": "Quadro típico mais fatores de risco, ou prova isquêmica, ou anatomia já conhecida. Dor em repouso, prolongada ou progressiva é síndrome coronariana aguda, não esta ficha.",
+    "foco": "Antiagregante se não houver sangramento, estatina, controle da pressão e betabloqueador quando houver infarto prévio ou angina. Nitrato sublingual para a crise. A estatina do básico é a sinvastatina. Atorvastatina está no componente especializado.",
+    "alarmes": [
+      "Dor em repouso, suor, náusea, duração maior que 15 minutos: SAMU",
+      "Síncope"
+    ],
+    "nao_fazer": [
+      "Não prescrever ácido acetilsalicílico 500 mg por dia",
+      "Não iniciar nitrato de uso contínuo sem pausa e sem afastar uso de inibidor de fosfodiesterase"
+    ],
+    "fontes": [
+      "Rename 2024: sinvastatina no básico habitual; atorvastatina só no especializado; dinitrato de isossorbida 5 mg sublingual no básico; AAS 100 mg não foi a apresentação explícita no trecho lido"
+    ],
+    "confianca": "media",
+    "receitas": [

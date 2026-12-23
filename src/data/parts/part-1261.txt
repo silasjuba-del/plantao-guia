@@ -1,0 +1,60 @@
+    ],
+    "confianca": "baixa",
+    "receitas": [
+      {
+        "id": "vitd.manut",
+        "porta": "APS",
+        "imprimivel": true,
+        "cenario": "Deficiência confirmada, cálcio sérico normal, não gestante.",
+        "linhas": [
+          "Colecalciferol na apresentação do município: dose de manutenção 800 a 2.000 UI por dia, com a maior refeição.",
+          "Se o serviço tiver protocolo escrito de ataque, seguir esse protocolo. Não inventar 50.000 UI.",
+          "Nova dosagem em 3 meses se a falta era importante."
+        ],
+        "duracao": "Manutenção prolongada se o risco continuar",
+        "quantidade": "Conforme a apresentação local",
+        "ajustes": "Na DRC, combinar com o nefrologista antes de dose alta.",
+        "alternativa": "Sol e comida não corrigem deficiência já instalada em quem tem osteoporose.",
+        "farmacos": [],
+        "confianca": "baixa"
+      }
+    ]
+  },
+  {
+    "id": "osteo",
+    "especialidade": "endocrinologia",
+    "nome": "Osteoporose",
+    "cid": "M81",
+    "sinonimos": [
+      "osteoporose",
+      "osso fraco"
+    ],
+    "sintomas": [
+      "Sem sintoma até a fratura",
+      "Perda de altura, cifose"
+    ],
+    "diagnostico": "Densitometria ou fratura por fragilidade. Antes do bisfosfonato: cálcio sérico, função renal, vitamina D, boca.",
+    "foco": "Alendronato 70 mg uma vez por semana está no básico. Não usar se TFG < 35. Corrigir vitamina D antes. Cálcio de preferência na comida.",
+    "alarmes": [
+      "Fratura aguda: ortopedia",
+      "Dor na coxa ou na mandíbula em quem já usa bisfosfonato"
+    ],
+    "nao_fazer": [
+      "Não deitar depois do comprimido",
+      "Não usar com TFG < 35"
+    ],
+    "fontes": [
+      "Rename 2024: alendronato 70 mg e 10 mg no básico"
+    ],
+    "confianca": "alta",
+    "receitas": [
+      {
+        "id": "osteo.alen",
+        "porta": "APS",
+        "imprimivel": true,
+        "cenario": "Osteoporose confirmada, TFG ≥ 35, vitamina D em reposição, capaz de ficar em pé 30 minutos, sem problema esofágico.",
+        "linhas": [
+          "Alendronato de sódio 70 mg: 1 comprimido uma vez por semana, em jejum, com um copo de água.",
+          "Ficar em pé ou sentado ereto por 30 minutos. Não deitar. Não comer nesse intervalo.",
+          "Manter a vitamina D da ficha própria.",
+          "Rever em 1 ano e planejar pausa conforme a evolução, em geral após alguns anos."

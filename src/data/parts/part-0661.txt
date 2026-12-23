@@ -1,0 +1,60 @@
+        "quantidade": "20 comprimidos",
+        "ajustes": "Alergia imediata a penicilina ou cefalosporina: não improvisar clindamicina aqui. Reavaliar presencialmente.",
+        "alternativa": "Se houver abscesso, abrir. Antibiótico só se houver celulite ao redor.",
+        "farmacos": [
+          "cefalexina"
+        ],
+        "confianca": "media"
+      }
+    ]
+  },
+  {
+    "id": "ferida",
+    "especialidade": "infeccao",
+    "nome": "Infecção de ferida operatória",
+    "cid": "T81.4",
+    "sinonimos": [
+      "ISO",
+      "ferida operatória",
+      "deiscência infectada"
+    ],
+    "sintomas": [
+      "Eritema, calor, saída de secreção, dor na incisão, em geral após o 3º dia"
+    ],
+    "diagnostico": "Abrir o ponto que está tenso, esvaziar, cultura se houver secreção. Antibiótico só se houver celulite ao redor ou sinal sistêmico. Prótese, cavidade e fáscia são centro cirúrgico.",
+    "foco": "Ferida superficial estável com celulite limitada: mesma cefalexina da celulite, depois de abrir. O resto encaminha.",
+    "alarmes": [
+      "Febre alta, crepitação, evisceração, prótese"
+    ],
+    "nao_fazer": [
+      "Não fechar de novo uma ferida infectada",
+      "Não dar antibiótico sem olhar a ferida"
+    ],
+    "fontes": [
+      "Controle da fonte na infecção de sítio cirúrgico"
+    ],
+    "confianca": "alta",
+    "receitas": [
+      {
+        "id": "ferida.superficial",
+        "porta": "APS",
+        "imprimivel": true,
+        "cenario": "Incisão superficial já aberta e drenada, celulite pequena ao redor, sem prótese, sem fáscia aberta, estável.",
+        "linhas": [
+          "Curativo com limpeza e gaze, sem ocluir a ponto de reter pus.",
+          "Cefalexina 500 mg: 1 comprimido de 6 em 6 horas, por 5 dias.",
+          "Retorno em 48 horas."
+        ],
+        "duracao": "5 dias",
+        "quantidade": "20 comprimidos",
+        "ajustes": "Se a secreção for de cavidade ou a fáscia estiver exposta, esta receita não vale.",
+        "alternativa": "Sem celulite e sem febre, abrir e curativo podem bastar, sem antibiótico.",
+        "farmacos": [
+          "cefalexina"
+        ],
+        "confianca": "media"
+      }
+    ]
+  },
+  {
+    "id": "sepse",

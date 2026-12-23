@@ -1,0 +1,60 @@
+        "cenario": "Indicação de erradicação já definida.",
+        "linhas": [
+          "Não imprimir até confirmar no município: claritromicina 500 mg e metronidazol em comprimido.",
+          "Esquema alvo, se os quatro existirem: omeprazol 20 mg de 12 em 12 horas, amoxicilina 1 g (dois comprimidos de 500 mg) de 12 em 12 horas, claritromicina 500 mg de 12 em 12 horas e metronidazol 400 ou 500 mg de 12 em 12 horas, todos por 14 dias.",
+          "Sem claritromicina disponível, não inventar outro macrolídeo. Encaminhar ao fluxo local."
+        ],
+        "duracao": "14 dias",
+        "quantidade": "Só imprimir quando as apresentações existirem",
+        "ajustes": "Álcool proibido se houver metronidazol.",
+        "alternativa": "Testar cura com teste respiratório ou antígeno fecal 4 semanas depois, fora de IBP.",
+        "farmacos": [
+          "omeprazol",
+          "amoxicilina"
+        ],
+        "confianca": "media"
+      }
+    ]
+  },
+  {
+    "id": "diarreia",
+    "especialidade": "gastroenterologia",
+    "nome": "Diarreia aguda",
+    "cid": "A09",
+    "sinonimos": [
+      "diarreia",
+      "gastroenterite"
+    ],
+    "sintomas": [
+      "Evacuações líquidas há menos de 14 dias"
+    ],
+    "diagnostico": "A maioria é viral e autolimitada. Antibiótico não é rotina. Sinais de invasão: sangue, febre alta, pus.",
+    "foco": "Soro de reidratação oral. Comida habitual assim que tolerar. Antibiótico só no quadro disentérico grave ou no imunossuprimido, e mesmo assim conforme o protocolo, não nesta receita.",
+    "alarmes": [
+      "Sangue, prostração, incapacidade de beber, oligúria"
+    ],
+    "nao_fazer": [
+      "Não dar loperamida se houver sangue ou febre",
+      "Não dar antibiótico para diarreia aquosa simples"
+    ],
+    "fontes": [
+      "Reidratação é o tratamento"
+    ],
+    "confianca": "alta",
+    "receitas": [
+      {
+        "id": "diarreia.sro",
+        "porta": "APS",
+        "imprimivel": true,
+        "cenario": "Diarreia aquosa, sem sangue, consegue beber, adulto.",
+        "linhas": [
+          "Sais de reidratação oral: preparar conforme o envelope e oferecer goles frequentes depois de cada evacuação.",
+          "Comida habitual. Sem refrigerante.",
+          "Retorno em 24 horas se não melhorar, ou antes se surgir sangue, febre ou incapacidade de beber."
+        ],
+        "duracao": "1 a 3 dias",
+        "quantidade": "Envelopes de soro para 2 dias",
+        "ajustes": "Não fixar um volume em litros sem ver idade, coração e rim.",
+        "alternativa": "Sem antibiótico nesta ficha.",
+        "farmacos": [],
+        "confianca": "alta"

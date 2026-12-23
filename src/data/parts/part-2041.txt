@@ -1,0 +1,60 @@
+    "foco": "Hospital. Hidratação com reavaliação, analgesia, comida oral cedo se tolerar. Antibiótico não é rotina. Necrose infectada é outra conversa, tardia, com imagem.",
+    "alarmes": [
+      "Hipotensão, falta de ar, oligúria"
+    ],
+    "nao_fazer": [
+      "Não dar antibiótico no primeiro dia sem infecção",
+      "Não deixar em jejum prolongado se estiver melhorando"
+    ],
+    "fontes": [
+      "Antibiótico profilático não melhora a pancreatite intersticial"
+    ],
+    "confianca": "alta",
+    "receitas": [
+      {
+        "id": "panc.hosp",
+        "porta": "HOSPITAL",
+        "imprimivel": false,
+        "cenario": "Pancreatite aguda.",
+        "linhas": [
+          "Encaminhar. Analgesia no caminho conforme o serviço.",
+          "Sem antibiótico de rotina.",
+          "A causa biliar pode precisar de CPRE se houver colangite associada."
+        ],
+        "duracao": "Hospitalar",
+        "quantidade": "Sem receita",
+        "ajustes": "Jejum longo piora.",
+        "alternativa": "Nenhuma.",
+        "farmacos": [],
+        "confianca": "alta"
+      }
+    ]
+  },
+  {
+    "id": "hda",
+    "especialidade": "gastroenterologia",
+    "nome": "Hemorragia digestiva alta",
+    "cid": "K92.2",
+    "sinonimos": [
+      "hematêmese",
+      "melena",
+      "vômito com sangue"
+    ],
+    "sintomas": [
+      "Vômito de sangue ou borra de café, fezes negras, tontura"
+    ],
+    "diagnostico": "É emergência. Estabilidade, acesso, tipagem. IBP venoso e endoscopia são do hospital. Não há receita de cápsula para casa no sangramento ativo.",
+    "foco": "SAMU ou urgência. Suspender anti-inflamatório e anticoagulante até a avaliação, registrando o que foi suspenso.",
+    "alarmes": [
+      "Hipotensão, síncope, hematêmese volumosa"
+    ],
+    "nao_fazer": [
+      "Não dar omeprazol em casa e dispensar"
+    ],
+    "fontes": [
+      "Via de sangramento alto é hospitalar"
+    ],
+    "confianca": "alta",
+    "receitas": [
+      {
+        "id": "hda.samu",

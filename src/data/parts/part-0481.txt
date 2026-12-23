@@ -1,0 +1,60 @@
+    "id": "diverticulite",
+    "especialidade": "infeccao",
+    "nome": "Diverticulite aguda",
+    "cid": "K57",
+    "sinonimos": [
+      "diverticulite",
+      "dor na fossa ilíaca esquerda"
+    ],
+    "sintomas": [
+      "Dor na fossa ilíaca esquerda, febre baixa, alteração do hábito intestinal"
+    ],
+    "diagnostico": "Clínica. Tomografia se dúvida, imunossupressão, piora ou suspeita de abscesso. Diverticulite não complicada em pessoa hígida pode dispensar antibiótico, com reavaliação precoce.",
+    "foco": "Se for usar antibiótico no ambulatorial estável: amoxicilina + clavulanato na apresentação 500/125 do SUS, por 5 a 7 dias. Abscesso, peritonite e sepse são hospital e dreno, não receita.",
+    "alarmes": [
+      "Defesa abdominal, vômito incoercível, sepse",
+      "Sem melhora em 48–72 horas"
+    ],
+    "nao_fazer": [
+      "Não usar ciprofloxacino de rotina",
+      "Não operar a dieta zero por dias em casa"
+    ],
+    "fontes": [
+      "Rename 2024: amoxicilina + clavulanato 500 mg + 125 mg",
+      "Evidência de que o antibiótico pode ser omitido na não complicada imunocompetente"
+    ],
+    "confianca": "media",
+    "receitas": [
+      {
+        "id": "div.ubs",
+        "porta": "APS",
+        "imprimivel": true,
+        "cenario": "Dor localizada, sem peritonite, come e bebe, sem imunossupressão, reavaliação garantida em 48 horas.",
+        "linhas": [
+          "Dieta leve. Analgésico: paracetamol 500 mg, 1 a 2 comprimidos a cada 6 horas, sem passar de 3 g por dia.",
+          "Se o prescritor decidir por antibiótico: amoxicilina + clavulanato 500 mg + 125 mg, 1 comprimido de 8 em 8 horas, por 5 dias, estendendo a 7 se a resposta for lenta.",
+          "Retorno obrigatório em 48 horas."
+        ],
+        "duracao": "5 a 7 dias se usar antibiótico",
+        "quantidade": "15 a 21 comprimidos de 500/125",
+        "ajustes": "Alergia a penicilina: não trocar por ciprofloxacino nesta minuta. Encaminhar.",
+        "alternativa": "Sem antibiótico, só analgesia e retorno, é conduta válida no hígido.",
+        "farmacos": [
+          "amox_clav",
+          "paracetamol"
+        ],
+        "confianca": "media"
+      }
+    ]
+  },
+  {
+    "id": "colecistite",
+    "especialidade": "infeccao",
+    "nome": "Colecistite aguda",
+    "cid": "K81",
+    "sinonimos": [
+      "colecistite",
+      "vesícula"
+    ],
+    "sintomas": [
+      "Dor no hipocôndrio direito, contínua, febre, Murphy"

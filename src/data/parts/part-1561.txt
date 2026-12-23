@@ -1,0 +1,60 @@
+      }
+    ]
+  },
+  {
+    "id": "hipercalemia",
+    "especialidade": "nefrologia",
+    "nome": "Hipercalemia",
+    "cid": "E87.5",
+    "sinonimos": [
+      "potássio alto",
+      "hipercalemia"
+    ],
+    "sintomas": [
+      "Pode não haver sintoma",
+      "Fraqueza e arritmia quando grave"
+    ],
+    "diagnostico": "Repetir se a coleta hemolisou. ECG. Causas: IECA, BRA, espironolactona, AINE, DRC, suplemento.",
+    "foco": "K acima de 6,0 ou qualquer alteração no ECG é hospital. Gluconato de cálcio, insulina com glicose e suspensão da causa são medidas de lá, não receita de casa. Resina não é tratamento de primeira linha.",
+    "alarmes": [
+      "Onda T apiculada, alargamento de QRS"
+    ],
+    "nao_fazer": [
+      "Não mandar para casa com K alto e ECG alterado",
+      "Não usar soro com potássio"
+    ],
+    "fontes": [
+      "Emergência eletrolítica"
+    ],
+    "confianca": "alta",
+    "receitas": [
+      {
+        "id": "k.alto",
+        "porta": "HOSPITAL",
+        "imprimivel": false,
+        "cenario": "Hipercalemia.",
+        "linhas": [
+          "ECG. Se alterado ou K muito alto, hospital.",
+          "Suspender IECA, BRA, espironolactona, AINE e suplemento.",
+          "Sem receita de resina."
+        ],
+        "duracao": "Imediato",
+        "quantidade": "Sem receita",
+        "ajustes": "A dose de insulina e cálcio é do box de emergência, com monitor.",
+        "alternativa": "Nenhuma.",
+        "farmacos": [],
+        "confianca": "alta"
+      }
+    ]
+  },
+  {
+    "id": "hiponatremia",
+    "especialidade": "nefrologia",
+    "nome": "Hiponatremia",
+    "cid": "E87.1",
+    "sinonimos": [
+      "sódio baixo"
+    ],
+    "sintomas": [
+      "Náusea, confusão, queda"
+    ],

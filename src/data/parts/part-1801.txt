@@ -1,0 +1,60 @@
+      "reimplante ureteral",
+      "ureterostomia"
+    ],
+    "sintomas": [
+      "Urina por sonda, estoma ou flanco",
+      "Febre e queda da urina significam obstrução ou infecção"
+    ],
+    "diagnostico": "Formas: cateter duplo J, nefrostomia, reimplante na bexiga, bexiga psoas-hitch, retalho de Boari, transuretero-ureterostomia, conduto ileal. O conduto ileal expõe a mucosa intestinal à urina e pode gerar acidose metabólica hiperclorêmica.",
+    "foco": "Não há fármaco que substitua a via. Febre, anúria ou saída de urina pela ferida: imagem e urologia. Troca do duplo J no prazo combinado, em geral em meses, para não calcificar. Não introduzir antibiótico contínuo sem cultura e sem indicação.",
+    "alarmes": [
+      "Febre, flanco doloroso, anúria, acidose"
+    ],
+    "nao_fazer": [
+      "Não prescrever antibiótico profilático contínuo por hábito"
+    ],
+    "fontes": [
+      "Resumo anatômico para a prescrição não atrasar a desobstrução"
+    ],
+    "confianca": "alta",
+    "receitas": [
+      {
+        "id": "derivacao.resumo",
+        "porta": "ENCAMINHAMENTO",
+        "imprimivel": false,
+        "cenario": "Pessoa com derivação urinária.",
+        "linhas": [
+          "Perguntar qual via: J, nefrostomia ou estoma.",
+          "Febre ou parada da urina: não é consulta eletiva.",
+          "No conduto ileal, pensar em acidose se houver cansaço e hipercloremia.",
+          "Sem antibiótico contínuo nesta minuta."
+        ],
+        "duracao": "Seguimento urológico",
+        "quantidade": "Sem receita",
+        "ajustes": "A data de troca do cateter tem de estar escrita.",
+        "alternativa": "Nenhuma.",
+        "farmacos": [],
+        "confianca": "alta"
+      }
+    ]
+  },
+  {
+    "id": "drge",
+    "especialidade": "gastroenterologia",
+    "nome": "Doença do refluxo",
+    "cid": "K21",
+    "sinonimos": [
+      "DRGE",
+      "refluxo",
+      "azia",
+      "queimação"
+    ],
+    "sintomas": [
+      "Azia e regurgitação, piores ao deitar"
+    ],
+    "diagnostico": "Clínico. Endoscopia se houver alarme: disfagia, emagrecimento, anemia, vômito persistente, idade com sintoma novo.",
+    "foco": "Medida de posição e comida. Omeprazol 20 mg pela manhã, em jejum, por 4 a 8 semanas. Curso finito. Não manter para sempre sem revisão.",
+    "alarmes": [
+      "Disfagia, emagrecimento, anemia, dor torácica"
+    ],
+    "nao_fazer": [

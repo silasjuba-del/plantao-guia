@@ -1,0 +1,60 @@
+        "id": "ira.parar",
+        "porta": "APS",
+        "imprimivel": false,
+        "cenario": "Creatinina em alta, paciente ainda estável o bastante para investigar no mesmo dia.",
+        "linhas": [
+          "Suspender anti-inflamatório, IECA ou BRA, espironolactona, diurético e metformina.",
+          "Examinar volume e via urinária. Ultrassom se a causa não estiver clara.",
+          "Se houver K alto, falta de ar ou anúria, hospital. Sem receita nova."
+        ],
+        "duracao": "Até definir a causa",
+        "quantidade": "Sem receita",
+        "ajustes": "Sem peso e sem exame de volume, não há soro nesta ficha.",
+        "alternativa": "Nenhuma.",
+        "farmacos": [],
+        "confianca": "alta"
+      }
+    ]
+  },
+  {
+    "id": "hipocalemia",
+    "especialidade": "nefrologia",
+    "nome": "Hipocalemia",
+    "cid": "E87.6",
+    "sinonimos": [
+      "potássio baixo",
+      "hipocalemia"
+    ],
+    "sintomas": [
+      "Fraqueza, cãibra. Palpitação se grave."
+    ],
+    "diagnostico": "Dosar de novo se o valor for inesperado. ECG se houver sintoma ou K baixo. Procurar diurético, vômito, diarreia.",
+    "foco": "Leve, sem alteração no ECG, com o paciente comendo e com rim funcionante: repor por boca e corrigir a causa. Grave, com ECG alterado ou íleo: hospital, reposição venosa monitorada. Não há número de comprimido aqui porque a apresentação de cloreto de potássio não foi confirmada nesta leitura da Rename.",
+    "alarmes": [
+      "Fraqueza ascendente, arritmia"
+    ],
+    "nao_fazer": [
+      "Não repor potássio na oligúria",
+      "Não dar potássio venoso em bolus"
+    ],
+    "fontes": [
+      "Reposição oral na hipocalemia leve sem alteração eletrocardiográfica"
+    ],
+    "confianca": "media",
+    "receitas": [
+      {
+        "id": "k.leve",
+        "porta": "APS",
+        "imprimivel": false,
+        "cenario": "K entre 3,0 e 3,4, ECG normal, come, urina preservada.",
+        "linhas": [
+          "Suspender a causa se for diurético desnecessário.",
+          "Repor cloreto de potássio por via oral na apresentação do município, em geral na faixa de 20 a 40 mEq por dia, fracionados, com comida.",
+          "Nova dosagem em 48 a 72 horas. Se a apresentação local não estiver clara, não inventar o número de comprimidos."
+        ],
+        "duracao": "Dias",
+        "quantidade": "Conforme a apresentação",
+        "ajustes": "K abaixo de 3,0 ou ECG alterado não é esta ficha.",
+        "alternativa": "Nenhuma.",
+        "farmacos": [],
+        "confianca": "media"

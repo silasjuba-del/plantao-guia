@@ -1,0 +1,60 @@
+    "especialidade": "infeccao",
+    "nome": "Sepse",
+    "cid": "A41",
+    "sinonimos": [
+      "sepse",
+      "choque séptico",
+      "infecção generalizada"
+    ],
+    "sintomas": [
+      "Infecção mais disfunção: hipotensão, confusão, falta de ar, oligúria, lactato alto"
+    ],
+    "diagnostico": "Infecção suspeita mais disfunção orgânica. Choque é hipotensão que precisa de vasopressor. Não existe um antibiótico único.",
+    "foco": "Hospital. Cultura antes do antibiótico se isso não atrasar a primeira dose. Cristaloide em bolus reavaliado, não um volume cego. Noradrenalina se o choque permanecer. O antibiótico segue o foco e o protocolo da CCIH. O valor clássico de 30 mL/kg é referência de hipoperfusão e deve ser reavaliado a cada etapa.",
+    "alarmes": [
+      "Hipotensão, confusão, queda de urina"
+    ],
+    "nao_fazer": [
+      "Não mandar sepse para casa com comprimido",
+      "Não escolher antibiótico sem foco e sem protocolo local"
+    ],
+    "fontes": [
+      "Surviving Sepsis, com a ressalva de individualizar o volume"
+    ],
+    "confianca": "alta",
+    "receitas": [
+      {
+        "id": "sepse.pacote",
+        "porta": "HOSPITAL",
+        "imprimivel": false,
+        "cenario": "Sepse ou choque.",
+        "linhas": [
+          "Reconhecer e não reter na UBS.",
+          "Lactato, hemocultura se não atrasar, antibiótico da CCIH conforme o foco, cristaloide com reavaliação, vasopressor se o choque permanecer.",
+          "Controle da fonte no mesmo tempo: dreno, cirurgia, cateter, via biliar."
+        ],
+        "duracao": "Imediato",
+        "quantidade": "Sem receita",
+        "ajustes": "Sem peso e sem foco, não há dose nesta ficha.",
+        "alternativa": "Nenhuma.",
+        "farmacos": [],
+        "confianca": "alta"
+      }
+    ]
+  },
+  {
+    "id": "endocardite",
+    "especialidade": "infeccao",
+    "nome": "Endocardite infecciosa",
+    "cid": "I33",
+    "sinonimos": [
+      "endocardite",
+      "vegetação"
+    ],
+    "sintomas": [
+      "Febre persistente, sopro novo, fenômeno embólico, peteóquia, em quem usa droga injetável ou tem prótese valvar"
+    ],
+    "diagnostico": "Critérios de Duke. Três pares de hemocultura antes do antibiótico, de veias diferentes. Ecocardiograma. Não se trata com receita pronta sem o germe.",
+    "foco": "Internar. Antibiótico venoso dirigido pela cultura e pela válvula nativa ou protética. Esta ficha não traz esquema empírico para imprimir.",
+    "alarmes": [
+      "Choque, embolia, bloqueio cardíaco, insuficiência valvar aguda"

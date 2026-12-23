@@ -1,0 +1,60 @@
+        "farmacos": [
+          "paracetamol"
+        ],
+        "confianca": "alta"
+      }
+    ]
+  },
+  {
+    "id": "dialise",
+    "especialidade": "nefrologia",
+    "nome": "Critérios de diálise de urgência",
+    "cid": "N18.5",
+    "sinonimos": [
+      "diálise",
+      "hemodiálise",
+      "AEIOU"
+    ],
+    "sintomas": [
+      "Falta de ar por edema, pericardite, confusão, potássio incontrolável, acidose"
+    ],
+    "diagnostico": "Não há um valor de creatinina que, sozinho, indique diálise. Indicam urgência: acidose grave que não corrige, potássio alto refratário, intoxicação dialisável, sobrecarga que não responde, uremia com pericardite, encefalopatia ou sangramento.",
+    "foco": "Encaminhar à nefrologia. Esta ficha é um lembrete, não uma receita.",
+    "alarmes": [
+      "Edema de pulmão, K com ECG alterado"
+    ],
+    "nao_fazer": [
+      "Não esperar um número mágico de ureia se houver pericardite ou edema refratário"
+    ],
+    "fontes": [
+      "Mnemônico AEIOU, lido como decisão clínica e não como lista cega"
+    ],
+    "confianca": "alta",
+    "receitas": [
+      {
+        "id": "dialise.lembrar",
+        "porta": "HOSPITAL",
+        "imprimivel": false,
+        "cenario": "Dúvida de diálise urgente.",
+        "linhas": [
+          "Acidose refratária, eletrólito (potássio) refratário, intoxicação dialisável, sobrecarga refratária, uremia com pericardite, encefalopatia ou sangramento.",
+          "Creatinina isolada não basta. Acionar nefrologia."
+        ],
+        "duracao": "Imediato se um critério estiver presente",
+        "quantidade": "Sem receita",
+        "ajustes": "Diálise crônica programada é outro fluxo.",
+        "alternativa": "Nenhuma.",
+        "farmacos": [],
+        "confianca": "alta"
+      }
+    ]
+  },
+  {
+    "id": "derivacao",
+    "especialidade": "nefrologia",
+    "nome": "Derivação ureteral, resumo",
+    "cid": "Z93.6",
+    "sinonimos": [
+      "duplo J",
+      "nefrostomia",
+      "Bricker",

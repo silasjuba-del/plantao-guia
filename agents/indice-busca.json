@@ -1,0 +1,4468 @@
+{
+  "gerado_em": "2026-12-23T04:53:10.094Z",
+  "fichas_plantao": 137,
+  "contagem": {
+    "plantao_lotes": 90,
+    "plantao_base": 47,
+    "clinica": 39,
+    "cardio": 29,
+    "nefro": 30
+  },
+  "itens": [
+    {
+      "secao": "plantao",
+      "lote": "Lote 17",
+      "arquivo": "src/data/lote17.ts",
+      "id": "escabiose",
+      "nome": "Escabiose",
+      "cid": "B86",
+      "especialidade": "dermatologia",
+      "novo": true,
+      "sinonimos": [
+        "sarna",
+        "ivermectina"
+      ],
+      "farmacos": [
+        "ivermectina",
+        "permetrina"
+      ],
+      "doses": [
+        "Os exemplos são 2 ou 3 comprimidos. Meio comprimido entra na criança."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 17",
+      "arquivo": "src/data/lote17.ts",
+      "id": "herpes-simples-pele",
+      "nome": "Herpes simples da pele",
+      "cid": "B00.1",
+      "especialidade": "dermatologia",
+      "novo": true,
+      "sinonimos": [
+        "herpes labial do fim do livro"
+      ],
+      "farmacos": [
+        "aciclovir"
+      ],
+      "doses": [
+        "1 comprimido de 200 mg por tomada."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 17",
+      "arquivo": "src/data/lote17.ts",
+      "id": "dermatite-atopica",
+      "nome": "Dermatite atópica",
+      "cid": "L20.9",
+      "especialidade": "dermatologia",
+      "novo": true,
+      "sinonimos": [
+        "eczema"
+      ],
+      "farmacos": [
+        "hidrocortisona"
+      ],
+      "doses": [
+        "Sem grama por aplicação."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 17",
+      "arquivo": "src/data/lote17.ts",
+      "id": "pitiriase-versicolor",
+      "nome": "Pitiríase versicolor",
+      "cid": "B36.0",
+      "especialidade": "dermatologia",
+      "novo": true,
+      "sinonimos": [
+        "ptiríase",
+        "pano branco"
+      ],
+      "farmacos": [
+        "cetoconazol",
+        "miconazol",
+        "clotrimazol",
+        "terbinafina"
+      ],
+      "doses": [
+        "Sem quantidade de creme."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 17",
+      "arquivo": "src/data/lote17.ts",
+      "id": "pe-diabetico",
+      "nome": "Pé diabético",
+      "cid": "E11.6",
+      "especialidade": "infeccao",
+      "novo": true,
+      "sinonimos": [
+        "pé infectado"
+      ],
+      "farmacos": [
+        "ceftriaxona",
+        "clindamicina",
+        "ciprofloxacino"
+      ],
+      "doses": [
+        "1 a 2 g de ceftriaxona. 600 mg de clindamicina.",
+        "1 caixa de cada. O comprimido da clindamicina não escolhe entre 300 e 450 mg."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 17",
+      "arquivo": "src/data/lote17.ts",
+      "id": "anafilaxia",
+      "nome": "Anafilaxia",
+      "cid": "T78.2",
+      "especialidade": "alergia",
+      "novo": true,
+      "sinonimos": [
+        "choque anafilático",
+        "adrenalina"
+      ],
+      "farmacos": [
+        "adrenalina",
+        "metilprednisolona",
+        "prednisolona",
+        "difenidramina",
+        "salbutamol",
+        "sulfato de magnésio"
+      ],
+      "doses": [
+        "Meia ampola IM acima de 50 kg. Bolus de 1 mL da diluição.",
+        "125 mg, 50 mg, 2 g. A manutenção não tem número."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 17",
+      "arquivo": "src/data/lote17.ts",
+      "id": "alergias",
+      "nome": "Alergias",
+      "cid": "T78.4",
+      "especialidade": "alergia",
+      "novo": true,
+      "sinonimos": [
+        "anti-histamínico"
+      ],
+      "farmacos": [
+        "loratadina",
+        "desloratadina",
+        "hidroxizina",
+        "prometazina",
+        "hidrocortisona",
+        "dexametasona",
+        "bilastina",
+        "cetirizina",
+        "ebastina",
+        "levocetirizina"
+      ],
+      "doses": [
+        "1 comprimido, ou 10 mg duas vezes se muito sintomático.",
+        "25 mg de prometazina. 1 ampola de hidrocortisona ou de dexametasona.",
+        "Desloratadina e ebastina só em mililitro."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 17",
+      "arquivo": "src/data/lote17.ts",
+      "id": "descontaminacao",
+      "nome": "Descontaminação na intoxicação",
+      "cid": "T50.9",
+      "especialidade": "toxicologia",
+      "novo": true,
+      "sinonimos": [
+        "carvão ativado",
+        "lavagem gástrica"
+      ],
+      "farmacos": [
+        "carvão ativado",
+        "cloreto de sódio"
+      ],
+      "doses": [
+        "1 g/kg em 100 a 200 mL.",
+        "100 a 250 mL de soro por vez."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 17",
+      "arquivo": "src/data/lote17.ts",
+      "id": "intox-paracetamol",
+      "nome": "Intoxicação por paracetamol",
+      "cid": "T39.1",
+      "especialidade": "toxicologia",
+      "novo": true,
+      "sinonimos": [
+        "acetilcisteína",
+        "NAC"
+      ],
+      "farmacos": [
+        "acetilcisteína"
+      ],
+      "doses": [
+        "140 mg/kg, depois 70 mg/kg.",
+        "150, depois 50, depois 100 mg/kg."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 17",
+      "arquivo": "src/data/lote17.ts",
+      "id": "organofosforado",
+      "nome": "Organofosforado e carbamato",
+      "cid": "T60.0",
+      "especialidade": "toxicologia",
+      "novo": true,
+      "sinonimos": [
+        "carbamato",
+        "atropina",
+        "colinérgico"
+      ],
+      "farmacos": [
+        "atropina"
+      ],
+      "doses": [
+        "1 a 2 ampolas por bolus."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 17",
+      "arquivo": "src/data/lote17.ts",
+      "id": "intox-cocaina",
+      "nome": "Intoxicação por cocaína",
+      "cid": "T40.5",
+      "especialidade": "toxicologia",
+      "novo": true,
+      "sinonimos": [
+        "cocaína"
+      ],
+      "farmacos": [
+        "midazolam",
+        "diazepam"
+      ],
+      "doses": [
+        "Midazolam 3 mg. Diazepam: 5 mL da diluição."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 17",
+      "arquivo": "src/data/lote17.ts",
+      "id": "intox-opioide",
+      "nome": "Intoxicação por opioide",
+      "cid": "T40.2",
+      "especialidade": "toxicologia",
+      "novo": true,
+      "sinonimos": [
+        "naloxona",
+        "morfina em excesso"
+      ],
+      "farmacos": [
+        "naloxona"
+      ],
+      "doses": [
+        "Primeiro bolus: 1 ampola de 0,4 mg. O teto acumulado escrito é 15 mg."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 17",
+      "arquivo": "src/data/lote17.ts",
+      "id": "intox-benzodiazepinico",
+      "nome": "Intoxicação por benzodiazepínico",
+      "cid": "T42.4",
+      "especialidade": "toxicologia",
+      "novo": true,
+      "sinonimos": [
+        "flumazenil"
+      ],
+      "farmacos": [
+        "flumazenil"
+      ],
+      "doses": [
+        "0,3 mg no adulto. 0,01 mg/kg na criança."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 17",
+      "arquivo": "src/data/lote17.ts",
+      "id": "intox-alcool",
+      "nome": "Intoxicação alcoólica",
+      "cid": "T51.0",
+      "especialidade": "toxicologia",
+      "novo": true,
+      "sinonimos": [
+        "embriaguez aguda"
+      ],
+      "farmacos": [
+        "cloreto de sódio",
+        "glicose",
+        "tiamina",
+        "diazepam",
+        "midazolam",
+        "lorazepam",
+        "haloperidol"
+      ],
+      "doses": [
+        "4 ampolas de glicose a 50%, sem mililitro por ampola. 1 frasco de 500 mL.",
+        "5 mL da diluição do diazepam, que a linha chama de 5 mg. Midazolam: 2 mg, sem dizer o mililitro de cada apresentação."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 17",
+      "arquivo": "src/data/lote17.ts",
+      "id": "abstinencia-alcool",
+      "nome": "Abstinência alcoólica",
+      "cid": "F10.3",
+      "especialidade": "toxicologia",
+      "novo": true,
+      "sinonimos": [
+        "delirium tremens"
+      ],
+      "farmacos": [
+        "cloreto de sódio",
+        "glicose",
+        "tiamina",
+        "diazepam",
+        "midazolam",
+        "lorazepam",
+        "fenobarbital",
+        "propofol"
+      ],
+      "doses": [
+        "4 ampolas de glicose a 50%, sem mililitro da ampola.",
+        "130 mg, sem dizer quantos mililitros de qual apresentação. Propofol 1 mg/kg."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 17",
+      "arquivo": "src/data/lote17.ts",
+      "id": "mordedura",
+      "nome": "Mordedura",
+      "cid": "T14.1",
+      "especialidade": "infeccao",
+      "novo": true,
+      "sinonimos": [
+        "mordida de animal"
+      ],
+      "farmacos": [
+        "dipirona",
+        "ibuprofeno",
+        "glicose",
+        "cloreto de sódio",
+        "ampicilina",
+        "sulbactam",
+        "amoxicilina",
+        "clavulanato",
+        "ceftriaxona",
+        "metronidazol",
+        "ciprofloxacino"
+      ],
+      "doses": [
+        "2 g de dipirona. 400 mg de ibuprofeno. Glicose a 50%: 200 mL.",
+        "O cabeçalho do sulbactam é 1,5 g. A linha manda 3 g."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 17",
+      "arquivo": "src/data/lote17.ts",
+      "id": "acidente-botropico",
+      "nome": "Acidente botrópico",
+      "cid": "T63.0",
+      "especialidade": "toxicologia",
+      "novo": true,
+      "sinonimos": [
+        "jararaca",
+        "urutu"
+      ],
+      "farmacos": [
+        "soro antibotrópico",
+        "tramadol",
+        "amoxicilina",
+        "clavulanato"
+      ],
+      "doses": [
+        "4, 8 ou 12 ampolas. Vinte mililitros batem com ampola de 5 mL, não com o frasco de 10 mL."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 17",
+      "arquivo": "src/data/lote17.ts",
+      "id": "acidente-crotalico",
+      "nome": "Acidente crotálico",
+      "cid": "T63.0",
+      "especialidade": "toxicologia",
+      "novo": true,
+      "sinonimos": [
+        "cascavel"
+      ],
+      "farmacos": [
+        "soro anticrotálico",
+        "cloreto de sódio"
+      ],
+      "doses": [
+        "5, 10 ou 20 ampolas."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 17",
+      "arquivo": "src/data/lote17.ts",
+      "id": "acidente-elapidico",
+      "nome": "Acidente elapídico",
+      "cid": "T63.0",
+      "especialidade": "toxicologia",
+      "novo": true,
+      "sinonimos": [
+        "coral verdadeira"
+      ],
+      "farmacos": [
+        "soro antielapídico",
+        "soro antibotrópico-laquético"
+      ],
+      "doses": [
+        "10 frascos, 150 mg. A alternativa é 10 ampolas, 50 mL."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 17",
+      "arquivo": "src/data/lote17.ts",
+      "id": "acidente-laquetico",
+      "nome": "Acidente laquético",
+      "cid": "T63.0",
+      "especialidade": "toxicologia",
+      "novo": true,
+      "sinonimos": [
+        "surucucu",
+        "lachesis"
+      ],
+      "farmacos": [
+        "soro antibotrópico-laquético"
+      ],
+      "doses": [
+        "10 ou 20 ampolas. Cem mililitros fecham com frasco de 10 mL."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 16",
+      "arquivo": "src/data/lote16.ts",
+      "id": "tetano",
+      "nome": "Tétano",
+      "cid": "A35",
+      "especialidade": "infeccao",
+      "novo": false,
+      "sinonimos": [
+        "sat",
+        "ighat",
+        "vacina dt",
+        "clostridium tetani"
+      ],
+      "farmacos": [
+        "soro antitetânico",
+        "imunoglobulina humana antitetânica",
+        "vacina dt",
+        "penicilina g cristalina",
+        "metronidazol",
+        "doxiciclina"
+      ],
+      "doses": [
+        "dT 0,5 mL. SAT 5.000 ou 20.000 UI. IGHAT 250 ou 500 UI.",
+        "O cabeçalho da penicilina é 1.000.0000 UI. A linha manda 2.000.000 UI."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 16",
+      "arquivo": "src/data/lote16.ts",
+      "id": "leptospirose",
+      "nome": "Leptospirose",
+      "cid": "A27.9",
+      "especialidade": "infeccao",
+      "novo": false,
+      "sinonimos": [
+        "leptospira",
+        "enchente"
+      ],
+      "farmacos": [
+        "doxiciclina",
+        "amoxicilina",
+        "penicilina g",
+        "ceftriaxona",
+        "azitromicina"
+      ],
+      "doses": [
+        "1 comprimido em cada esquema do adulto. A amoxicilina do adulto está em dias, não em horas.",
+        "O cabeçalho da ceftriaxona é 1 g. A linha pede 2 ampolas, 2 g.",
+        "2 comprimidos de doxiciclina, ou 1 de azitromicina."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 16",
+      "arquivo": "src/data/lote16.ts",
+      "id": "sepse-guia",
+      "nome": "Sepse e choque séptico (guia)",
+      "cid": "A41",
+      "especialidade": "infeccao",
+      "novo": false,
+      "sinonimos": [
+        "choque séptico",
+        "sepse do guia"
+      ],
+      "farmacos": [
+        "ringer lactato",
+        "cloreto de sódio",
+        "noradrenalina",
+        "hidrocortisona",
+        "vasopressina"
+      ],
+      "doses": [
+        "30 mL/kg, em frascos de 500 mL.",
+        "Hidrocortisona 50 mg ou 200 mg. Vasopressina 3 ampolas em 57ml, ou 1 ampola em 99ml."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 16",
+      "arquivo": "src/data/lote16.ts",
+      "id": "celulite-guia",
+      "nome": "Celulite e erisipela (guia)",
+      "cid": "L03",
+      "especialidade": "infeccao",
+      "novo": false,
+      "sinonimos": [
+        "erisipela do guia",
+        "infecção cutânea"
+      ],
+      "farmacos": [
+        "cefalexina",
+        "cefadroxila",
+        "amoxicilina",
+        "clavulanato",
+        "cefazolina",
+        "oxacilina",
+        "ceftriaxone",
+        "clindamicina"
+      ],
+      "doses": [
+        "Cefalexina escrita como 1 caixa, sem número de comprimidos.",
+        "O miligrama do adulto está no cabeçalho e some na linha de administrar."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 16",
+      "arquivo": "src/data/lote16.ts",
+      "id": "furunculose",
+      "nome": "Furunculose e abscesso",
+      "cid": "L02",
+      "especialidade": "infeccao",
+      "novo": false,
+      "sinonimos": [
+        "furúnculo",
+        "abscesso de pele"
+      ],
+      "farmacos": [
+        "clindamicina",
+        "sulfametoxazol",
+        "trimetoprima",
+        "doxiciclina"
+      ],
+      "doses": [
+        "Clindamicina: 2 comprimidos de 300 mg. Sulfametoxazol + trimetoprima: 1 comprimido."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 16",
+      "arquivo": "src/data/lote16.ts",
+      "id": "fasceite",
+      "nome": "Fasceíte e infecção bacteriana grave",
+      "cid": "M72.6",
+      "especialidade": "infeccao",
+      "novo": false,
+      "sinonimos": [
+        "fasceíte necrosante",
+        "infecção de pele profunda"
+      ],
+      "farmacos": [
+        "vancomicina",
+        "linezolida",
+        "oxacilina",
+        "piperacilina",
+        "tazobactan",
+        "meropenem"
+      ],
+      "doses": [
+        "2 a 3 frascos de 500 mg são 1 a 1,5 g. Isso não fecha 15 a 20 mg/kg para todo peso.",
+        "1 frasco de 4,5 g, ou 1 frasco de 1 g."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 16",
+      "arquivo": "src/data/lote16.ts",
+      "id": "herpes-zoster",
+      "nome": "Herpes zóster",
+      "cid": "B02.9",
+      "especialidade": "infeccao",
+      "novo": false,
+      "sinonimos": [
+        "zóster",
+        "cobreiro"
+      ],
+      "farmacos": [
+        "aciclovir",
+        "tramadol",
+        "predinisona"
+      ],
+      "doses": [
+        "4 comprimidos de 200 mg, cinco vezes. Predinisona: 2 comprimidos."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 16",
+      "arquivo": "src/data/lote16.ts",
+      "id": "impetigo",
+      "nome": "Impetigo",
+      "cid": "L01.0",
+      "especialidade": "dermatologia",
+      "novo": false,
+      "sinonimos": [
+        "impetigem"
+      ],
+      "farmacos": [
+        "mupirocina"
+      ],
+      "doses": [
+        "Sem grama nem centímetro de pomada."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 16",
+      "arquivo": "src/data/lote16.ts",
+      "id": "urticaria",
+      "nome": "Urticária",
+      "cid": "L50.9",
+      "especialidade": "alergia",
+      "novo": false,
+      "sinonimos": [
+        "urticária aguda"
+      ],
+      "farmacos": [
+        "loratadina",
+        "hidroxizina",
+        "predinisona",
+        "bilastina",
+        "cetirizina",
+        "desloratadina",
+        "ebastina",
+        "levocetirizina"
+      ],
+      "doses": [
+        "Loratadina: 1 comprimido. Hidroxizina: a linha não diz quantos. Predinisona: 1, não 2.",
+        "Desloratadina e ebastina só em mL."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 16",
+      "arquivo": "src/data/lote16.ts",
+      "id": "tinea-corporis",
+      "nome": "Tinea corporis",
+      "cid": "B35.4",
+      "especialidade": "dermatologia",
+      "novo": false,
+      "sinonimos": [
+        "tinha do corpo",
+        "micose de pele"
+      ],
+      "farmacos": [
+        "miconazol",
+        "terbinafina",
+        "itraconazol"
+      ],
+      "doses": [
+        "Sem quantidade de creme por aplicação.",
+        "1 comprimido de 250 mg no adulto, ou 1 de 200 mg."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 15",
+      "arquivo": "src/data/lote15.ts",
+      "id": "hiponatremia-guia",
+      "nome": "Hiponatremia (guia)",
+      "cid": "E87.1",
+      "especialidade": "hidroeletrolitico",
+      "novo": false,
+      "sinonimos": [
+        "sódio baixo"
+      ],
+      "farmacos": [
+        "cloreto de sódio"
+      ],
+      "doses": [
+        "890 mL mais 110 mL, ou a metade. Sem mililitro por quilo."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 15",
+      "arquivo": "src/data/lote15.ts",
+      "id": "hipernatremia",
+      "nome": "Hipernatremia",
+      "cid": "E87.0",
+      "especialidade": "hidroeletrolitico",
+      "novo": false,
+      "sinonimos": [
+        "sódio alto"
+      ],
+      "farmacos": [
+        "ringer lactato",
+        "cloreto de sódio",
+        "glicose"
+      ],
+      "doses": [
+        "Sem mililitro no passo 1. O passo 4 diz dividir no número de horas, não pelo."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 15",
+      "arquivo": "src/data/lote15.ts",
+      "id": "hipocalcemia",
+      "nome": "Hipocalcemia",
+      "cid": "E83.5",
+      "especialidade": "hidroeletrolitico",
+      "novo": false,
+      "sinonimos": [
+        "cálcio baixo"
+      ],
+      "farmacos": [
+        "gluconato de cálcio",
+        "cálcio"
+      ],
+      "doses": [
+        "1 ampola ou 5 ampolas, como as duas linhas imprimem.",
+        "1000 a 2600 mg/dia. Sem o nome do sal."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 15",
+      "arquivo": "src/data/lote15.ts",
+      "id": "hipercalcemia",
+      "nome": "Hipercalcemia",
+      "cid": "E83.5",
+      "especialidade": "hidroeletrolitico",
+      "novo": false,
+      "sinonimos": [
+        "cálcio alto"
+      ],
+      "farmacos": [
+        "pamidronato",
+        "ácido zoledrônico"
+      ],
+      "doses": [
+        "Zoledrônico sem volume de diluição."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 15",
+      "arquivo": "src/data/lote15.ts",
+      "id": "hipomagnesemia",
+      "nome": "Hipomagnesemia",
+      "cid": "E83.4",
+      "especialidade": "hidroeletrolitico",
+      "novo": false,
+      "sinonimos": [
+        "magnésio baixo",
+        "torsades"
+      ],
+      "farmacos": [
+        "sulfato de magnésio",
+        "glicose",
+        "cloreto de sódio",
+        "óxido de magnésio"
+      ],
+      "doses": [
+        "2 ampolas em 100 mL.",
+        "Ataque 20 mL. Manutenção 40 mL em 460 mL.",
+        "O teto de 60 mL a 10% fecha 6 g. Oito ampolas são 80 mL e passam desse teto. As duas coisas ficam."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 15",
+      "arquivo": "src/data/lote15.ts",
+      "id": "hipermagnesemia",
+      "nome": "Hipermagnesemia",
+      "cid": "E83.4",
+      "especialidade": "hidroeletrolitico",
+      "novo": false,
+      "sinonimos": [
+        "magnésio alto"
+      ],
+      "farmacos": [
+        "furosemida",
+        "gluconato de cálcio"
+      ],
+      "doses": [
+        "Furosemida em mg/kg, sem mililitro da ampola. Cálcio: 1 ampola de 10 mL."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 15",
+      "arquivo": "src/data/lote15.ts",
+      "id": "sifilis",
+      "nome": "Sífilis",
+      "cid": "A53.9",
+      "especialidade": "infeccao",
+      "novo": false,
+      "sinonimos": [
+        "lues",
+        "treponema"
+      ],
+      "farmacos": [
+        "penicilina benzatina",
+        "doxiciclina",
+        "penicilina procaína",
+        "penicilina"
+      ],
+      "doses": [
+        "2 ampolas fecham 2.400.000 UI. Uma em cada nádega.",
+        "Três vezes 2.400.000 UI fecham 7.200.000 UI.",
+        "2 ampolas. O texto não diz benzatina nessa frase, diz penicilina IM."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 15",
+      "arquivo": "src/data/lote15.ts",
+      "id": "dengue",
+      "nome": "Dengue",
+      "cid": "A90",
+      "especialidade": "infeccao",
+      "novo": false,
+      "sinonimos": [
+        "dengue vírus"
+      ],
+      "farmacos": [
+        "dipirona",
+        "paracetamol",
+        "ciclobenzaprina",
+        "ondansetrona",
+        "omeprazol",
+        "cloreto de sódio",
+        "ringer lactato",
+        "albumina",
+        "vitamina K",
+        "concentrado de hemácias",
+        "plasma fresco",
+        "crioprecipitado"
+      ],
+      "doses": [
+        "O paracetamol de marca não está nesta página. O número impresso é 750 g.",
+        "Ondansetrona aqui é 4 mg/2 mL, não 4 mg/mL.",
+        "20a% fica como impresso. Hematócito também. Vasoativa sem fármaco."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 15",
+      "arquivo": "src/data/lote15.ts",
+      "id": "herpes-simples",
+      "nome": "Herpes simples",
+      "cid": "B00.9",
+      "especialidade": "infeccao",
+      "novo": false,
+      "sinonimos": [
+        "HSV",
+        "herpes vírus"
+      ],
+      "farmacos": [
+        "aciclovir",
+        "valaciclovir",
+        "fanciclovir"
+      ],
+      "doses": [
+        "1 comprimido em cada tomada.",
+        "1 comprimido. O fanciclovir é 1000 mg, não 125 mg.",
+        "A faixa de 50 a 10 mL/min está escrita do maior para o menor, com dose de 5 a 12,5 mg/kg.",
+        "2 comprimidos de 200 mg, ou 01 de 400 mg."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 15",
+      "arquivo": "src/data/lote15.ts",
+      "id": "conjuntivite",
+      "nome": "Conjuntivite",
+      "cid": "H10.9",
+      "especialidade": "oftalmologia",
+      "novo": false,
+      "sinonimos": [
+        "olho vermelho"
+      ],
+      "farmacos": [
+        "hialuronato de sódio",
+        "ciprofloxacino"
+      ],
+      "doses": [
+        "1 gota. Sem volume do frasco.",
+        "1 a 2 gotas. Sem a noite, no trecho de 2/2 h."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 14",
+      "arquivo": "src/data/lote14.ts",
+      "id": "lombalgia",
+      "nome": "Lombalgia mecânica e torcicolo",
+      "cid": "M54.5",
+      "especialidade": "ortopedia",
+      "novo": false,
+      "sinonimos": [
+        "torcicolo",
+        "lombociatalgia",
+        "cervicalgia"
+      ],
+      "farmacos": [
+        "cetoprofeno",
+        "dipirona",
+        "tramadol",
+        "paracetamol",
+        "cafeína",
+        "carisoprodol",
+        "diclofenaco",
+        "ciclobenzaprina",
+        "ibuprofeno",
+        "dramin",
+        "meloxicam",
+        "naproxeno",
+        "flancox",
+        "prednisona",
+        "morfina",
+        "nalbufina",
+        "tenoxicam",
+        "codeína",
+        "nimesulina",
+        "celocoxibe"
+      ],
+      "doses": [
+        "1 ampola de cada no adulto. Dipirona sem intervalo neste bloco.",
+        "1 comprimido. O paracetamol de marca está impresso 750 g, não 750 mg.",
+        "Dramin é 1 ampola, sem miligrama impresso. Flancox fica o nome do texto.",
+        "Dipirona venosa: a ampola é de 2 mL, sem dizer quantos mL aplicar. Morfina: diluir e administrar lentamente, sem mL da dose."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 14",
+      "arquivo": "src/data/lote14.ts",
+      "id": "fratura-exposta",
+      "nome": "Fratura exposta",
+      "cid": "T79.3",
+      "especialidade": "ortopedia",
+      "novo": false,
+      "sinonimos": [
+        "Gustilo",
+        "fratura aberta"
+      ],
+      "farmacos": [
+        "cefazolina",
+        "clindamicina",
+        "gentamicina",
+        "penicilina",
+        "metronidazol"
+      ],
+      "doses": [
+        "2 g, 600 mg e 240 mg, cada um sem a cada. Penicilina sem via. Metronidazol sem via."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 14",
+      "arquivo": "src/data/lote14.ts",
+      "id": "gota",
+      "nome": "Gota",
+      "cid": "M10.9",
+      "especialidade": "reumatologia",
+      "novo": false,
+      "sinonimos": [
+        "crise gotosa",
+        "hiperuricemia"
+      ],
+      "farmacos": [
+        "colchicina",
+        "alopurinol",
+        "dipirona",
+        "tramadol",
+        "morfina",
+        "nalbufina"
+      ],
+      "doses": [
+        "2 comprimidos, depois 1 de 12/12 h. O parêntese duplo do alopurinol está no texto.",
+        "De novo: diluir 100 mL, não a ampola em 100 mL. SAF impresso.",
+        "Começa em 100 mg. Sem dose máxima impressa."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 14",
+      "arquivo": "src/data/lote14.ts",
+      "id": "acatisia",
+      "nome": "Acatisia",
+      "cid": "G25.8",
+      "especialidade": "psiquiatria",
+      "novo": false,
+      "sinonimos": [
+        "acatisia por antipsicótico"
+      ],
+      "farmacos": [
+        "propranolol",
+        "clonazepam",
+        "lorazepam",
+        "biperideno"
+      ],
+      "doses": [
+        "O cabeçalho do clonazepam e a linha de 12/12 h não fecham entre si. O teto do lorazepam é uma faixa, 6 a 10 mg/dia.",
+        "2 a 6 mg/dia fecha com 2 mg duas ou três vezes ao dia. A ampola IM não traz volume."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 14",
+      "arquivo": "src/data/lote14.ts",
+      "id": "sindrome-psicotica",
+      "nome": "Síndrome psicótica",
+      "cid": "F29",
+      "especialidade": "psiquiatria",
+      "novo": false,
+      "sinonimos": [
+        "psicose"
+      ],
+      "farmacos": [
+        "haloperidol",
+        "risperidona",
+        "olanzapina",
+        "midazolam",
+        "lorazepam",
+        "diazepam",
+        "prometazina"
+      ],
+      "doses": [
+        "0,4 mL de 5 mg/mL são 2 mg. 0,5 mL são 2,5 mg. A linha também diz 2 a 4 mg. A ficha não escolhe.",
+        "Midazolam: 0,5 da ampola, não 0,5 mL reescrito. Diazepam sem diluição."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 14",
+      "arquivo": "src/data/lote14.ts",
+      "id": "sindrome-psicotica-mista",
+      "nome": "Síndrome psicótica — misto ou hiperativo",
+      "cid": "F29",
+      "especialidade": "psiquiatria",
+      "novo": false,
+      "sinonimos": [
+        "misto ou hiperativo"
+      ],
+      "farmacos": [
+        "haloperidol",
+        "risperidona",
+        "olanzapina",
+        "quetiapina"
+      ],
+      "doses": [
+        "0,5 da ampola, de 30 em 30 minutos. A frase do ECG sai com antes de do uso.",
+        "A sugestão da olanzapina começa em 5 mg, dentro da faixa de 2,5 a 7,5. O máximo impresso é 30. A quetiapina sugere 25 mg e a faixa começa em 12,5."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 14",
+      "arquivo": "src/data/lote14.ts",
+      "id": "agitacao",
+      "nome": "Agressividade e agitação psicomotora",
+      "cid": "R45.1",
+      "especialidade": "psiquiatria",
+      "novo": false,
+      "sinonimos": [
+        "agitação psicomotora",
+        "agressividade"
+      ],
+      "farmacos": [
+        "clonazepam",
+        "diazepam",
+        "lorazepam",
+        "risperidona",
+        "olanzapina",
+        "haloperidol",
+        "midazolam",
+        "prometazina"
+      ],
+      "doses": [
+        "Lorazepam isolado vai até 10 mg/dia. Na combinação, o teto é 6 mg/6 mg.",
+        "A combinação com midazolam não dá máximo do midazolam, só 30 mg/dia de haloperidol."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 14",
+      "arquivo": "src/data/lote14.ts",
+      "id": "ansiedade-panico",
+      "nome": "Ansiedade aguda e crise de pânico",
+      "cid": "F41.0",
+      "especialidade": "psiquiatria",
+      "novo": false,
+      "sinonimos": [
+        "crise de pânico",
+        "ansiedade aguda"
+      ],
+      "farmacos": [
+        "clonazepam",
+        "lorazepam",
+        "diazepam",
+        "alprazolam"
+      ],
+      "doses": [
+        "A manutenção do lorazepam, 2 a 3 mg/dia, cabe dentro do máximo de 10 mg/dia. A dose da crise é 0,5 a 2 mg, sem a cada."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 14",
+      "arquivo": "src/data/lote14.ts",
+      "id": "hipercalemia-guia",
+      "nome": "Hipercalemia (guia)",
+      "cid": "E87.5",
+      "especialidade": "hidroeletrolitico",
+      "novo": false,
+      "sinonimos": [
+        "potássio alto",
+        "hiperpotassemia"
+      ],
+      "farmacos": [
+        "gluconato de cálcio",
+        "fenoterol",
+        "salbutamol",
+        "insulina regular",
+        "glicose",
+        "poliestieronosulfonato de cálcio",
+        "ciclossilicato de zircônio",
+        "furosemida"
+      ],
+      "doses": [
+        "1 ampola de 10 mL em 50 a 100 mL.",
+        "Insulina: 10 UI. Sem miligrama por gota no fenoterol nem no salbutamol.",
+        "Sorcal 30 g. Lokelma 5 g. Furosemida em mg/kg, sem mililitro da ampola."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 14",
+      "arquivo": "src/data/lote14.ts",
+      "id": "hipocalemia-guia",
+      "nome": "Hipocalemia (guia)",
+      "cid": "E87.6",
+      "especialidade": "hidroeletrolitico",
+      "novo": false,
+      "sinonimos": [
+        "potássio baixo",
+        "hipopotassemia"
+      ],
+      "farmacos": [
+        "cloreto de potássio"
+      ],
+      "doses": [
+        "10 a 30 mL do xarope, ou 1 comprimido.",
+        "2 ampolas de 10 mL no periférico. Sem velocidade em mEq por hora."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 13",
+      "arquivo": "src/data/lote13.ts",
+      "id": "candidiase-vaginal",
+      "nome": "Candidíase vaginal",
+      "cid": "B37.3",
+      "especialidade": "ginecologia",
+      "novo": false,
+      "sinonimos": [
+        "candidíase vulvovaginal",
+        "candida"
+      ],
+      "farmacos": [
+        "clotrimazol",
+        "miconazol",
+        "nistatina",
+        "butoconazol",
+        "terconazol",
+        "fluconazol",
+        "itraconazol",
+        "ácido bórico"
+      ],
+      "doses": [
+        "1 aplicador cheio ao deitar. Nistatina não repete os 5 g.",
+        "Fluconazol: 1 comprimido. Itraconazol: o cabeçalho diz 2; a linha, 2 a cada 12 horas por 1 dia.",
+        "1 comprimido de 150 mg em cada tomada.",
+        "1 óvulo de 600 mg."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 13",
+      "arquivo": "src/data/lote13.ts",
+      "id": "vaginose-bacteriana",
+      "nome": "Vaginose bacteriana",
+      "cid": "N76.0",
+      "especialidade": "ginecologia",
+      "novo": false,
+      "sinonimos": [
+        "vaginose"
+      ],
+      "farmacos": [
+        "metronidazol",
+        "clindamicina"
+      ],
+      "doses": [
+        "2 comprimidos a cada 12 horas. 28 comprimidos fecham os 7 dias."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 13",
+      "arquivo": "src/data/lote13.ts",
+      "id": "vaginose-citolitica",
+      "nome": "Vaginose citolítica",
+      "cid": "N89.8",
+      "especialidade": "ginecologia",
+      "novo": false,
+      "sinonimos": [
+        "citólise vaginal"
+      ],
+      "farmacos": [
+        "bicarbonato de sódio"
+      ],
+      "doses": [
+        "30 a 60 g no banho. 15-30g na irrigação, grafia junta do texto."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 13",
+      "arquivo": "src/data/lote13.ts",
+      "id": "tricomoniase",
+      "nome": "Tricomoníase",
+      "cid": "A59.0",
+      "especialidade": "ginecologia",
+      "novo": false,
+      "sinonimos": [
+        "trichomonas"
+      ],
+      "farmacos": [
+        "metronidazol",
+        "tinidazol",
+        "secnidazol"
+      ],
+      "doses": [
+        "Metronidazol: 5 de 400 mg, ou 8 de 250 mg. Secnidazol: 2 comprimidos. Tinidazol: cabeçalho 1, linha 4."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 13",
+      "arquivo": "src/data/lote13.ts",
+      "id": "herpes-genital",
+      "nome": "Herpes genital",
+      "cid": "A60.0",
+      "especialidade": "ginecologia",
+      "novo": false,
+      "sinonimos": [
+        "herpes simples genital"
+      ],
+      "farmacos": [
+        "aciclovir",
+        "valaciclovir",
+        "fanciclovir"
+      ],
+      "doses": [
+        "35 de 200 mg fecham 5 tomadas ao dia por 7 dias. 21 de 400 mg fecham 8/8 h por 7 dias. 14 e 21 dos outros não fecham a linha.",
+        "5 a 10 mg/kg. Sem volume de diluição.",
+        "Valaciclovir episódico é 1 g, não os 500 mg da supressão.",
+        "Sem número de comprimidos no cabeçalho.",
+        "Só aciclovir neste bloco."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 13",
+      "arquivo": "src/data/lote13.ts",
+      "id": "uretrite-gonococica",
+      "nome": "Uretrite gonocócica",
+      "cid": "A54.0",
+      "especialidade": "urologia",
+      "novo": false,
+      "sinonimos": [
+        "gonorreia",
+        "uretrite purulenta"
+      ],
+      "farmacos": [
+        "ceftriaxona",
+        "azitromicina",
+        "doxiciclina"
+      ],
+      "doses": [
+        "1 ampola. 2 comprimidos de azitromicina. 14 de doxiciclina fecham 12/12 h por 7 dias."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 13",
+      "arquivo": "src/data/lote13.ts",
+      "id": "uretrite-nao-gonococica",
+      "nome": "Uretrite não gonocócica",
+      "cid": "N34.1",
+      "especialidade": "urologia",
+      "novo": false,
+      "sinonimos": [
+        "uretrite não gonocócica"
+      ],
+      "farmacos": [
+        "azitromicina",
+        "doxiciclina"
+      ],
+      "doses": [
+        "2 comprimidos de azitromicina. 14 de doxiciclina fecham o intervalo."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 13",
+      "arquivo": "src/data/lote13.ts",
+      "id": "ureterolitiase",
+      "nome": "Ureterolitíase",
+      "cid": "N20.1",
+      "especialidade": "urologia",
+      "novo": false,
+      "sinonimos": [
+        "cólica nefrética",
+        "cálculo ureteral"
+      ],
+      "farmacos": [
+        "dipirona",
+        "cetoprofeno",
+        "tansulosina",
+        "tramadol",
+        "morfina",
+        "bromoprida",
+        "ondansetrona"
+      ],
+      "doses": [
+        "1 comprimido de cada, no seu horário.",
+        "Morfina: 4 a 5 mL da diluição, não uma dose em mg reescrita."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 13",
+      "arquivo": "src/data/lote13.ts",
+      "id": "orquiepididimite",
+      "nome": "Orquiepididimite",
+      "cid": "N45",
+      "especialidade": "urologia",
+      "novo": false,
+      "sinonimos": [
+        "orquite",
+        "epididimite"
+      ],
+      "farmacos": [
+        "ceftriaxona",
+        "doxiciclina",
+        "azitromicina",
+        "ciprofloxacino",
+        "levofloxacino",
+        "dipirona",
+        "ibuprofeno"
+      ],
+      "doses": [
+        "Doxiciclina sem número de comprimidos no cabeçalho. Não calculei a caixa.",
+        "28 comprimidos fecham 12/12 h por 14 dias. 10 fecham 1 ao dia por 10 dias.",
+        "1 comprimido."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 13",
+      "arquivo": "src/data/lote13.ts",
+      "id": "sangramento-uterino",
+      "nome": "Sangramento uterino anormal",
+      "cid": "N93.9",
+      "especialidade": "ginecologia",
+      "novo": false,
+      "sinonimos": [
+        "SUA",
+        "sangramento uterino"
+      ],
+      "farmacos": [
+        "estrogênio conjugado",
+        "medroxiprogesterona",
+        "ácido tranexâmico",
+        "naproxeno",
+        "ácido mefenâmico",
+        "anticoncepcional oral combinado"
+      ],
+      "doses": [
+        "Premarin oral impresso 0,65 mg. Tranexâmico oral: 4 comprimidos de 250 mg. Venoso: teto de 600 mg por dose.",
+        "1 comprimido. O combinado não traz a dose de cada hormônio."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 12",
+      "arquivo": "src/data/lote12.ts",
+      "id": "abdome-obstrutivo",
+      "nome": "Abdome agudo obstrutivo",
+      "cid": "K56",
+      "especialidade": "gastroenterologia",
+      "novo": false,
+      "sinonimos": [
+        "obstrução intestinal",
+        "íleo"
+      ],
+      "farmacos": [
+        "dipirona",
+        "bromoprida",
+        "metoclopramida",
+        "ondansetrona",
+        "simeticona",
+        "cloreto de sódio",
+        "glicose",
+        "cloreto de potássio"
+      ],
+      "doses": [
+        "1 comprimido de dipirona a cada 6 horas. 60 a 80 gotas de simeticona."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 12",
+      "arquivo": "src/data/lote12.ts",
+      "id": "abdome-perfurativo",
+      "nome": "Abdome agudo perfurativo",
+      "cid": "K63.1",
+      "especialidade": "gastroenterologia",
+      "novo": false,
+      "sinonimos": [
+        "perfuração de víscera",
+        "abdome perfurado"
+      ],
+      "farmacos": [
+        "dipirona",
+        "tramadol",
+        "domperidona",
+        "bromoprida",
+        "omeprazol",
+        "ceftriaxona",
+        "metronidazol",
+        "amoxicilina + clavulanato"
+      ],
+      "doses": [
+        "1 ampola de ceftriaxona ao dia. 1 bolsa de metronidazol a cada 8 horas.",
+        "Igual ao não traumático."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 12",
+      "arquivo": "src/data/lote12.ts",
+      "id": "abdome-vascular",
+      "nome": "Abdome agudo vascular",
+      "cid": "K55.0",
+      "especialidade": "gastroenterologia",
+      "novo": false,
+      "sinonimos": [
+        "isquemia mesentérica"
+      ],
+      "farmacos": [
+        "dipirona",
+        "bromoprida",
+        "ondansetrona",
+        "morfina",
+        "enoxaparina"
+      ],
+      "doses": [
+        "4 mL da morfina diluída. Enoxaparina 1 mg/kg."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 12",
+      "arquivo": "src/data/lote12.ts",
+      "id": "abdome-hemorragico",
+      "nome": "Abdome agudo hemorrágico",
+      "cid": "K66.1",
+      "especialidade": "gastroenterologia",
+      "novo": false,
+      "sinonimos": [
+        "hemoperitônio"
+      ],
+      "farmacos": [
+        "ringer lactato",
+        "cloreto de sódio",
+        "ácido tranexâmico",
+        "noradrenalina"
+      ],
+      "doses": [
+        "Até 1000 mL de cristalóide. 4 frascos de tranexâmico. 5 ampolas de noradrenalina na diluição."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 12",
+      "arquivo": "src/data/lote12.ts",
+      "id": "anemia-ferropriva",
+      "nome": "Anemia ferropriva",
+      "cid": "D50.9",
+      "especialidade": "hematologia",
+      "novo": false,
+      "sinonimos": [
+        "falta de ferro",
+        "sulfato ferroso"
+      ],
+      "farmacos": [
+        "sulfato ferroso",
+        "hidróxido férrico",
+        "carboximaltose férrica"
+      ],
+      "doses": [
+        "1 comprimido em cada refeição",
+        "5 a 10 mL de hidróxido por infusão. A carboximaltose depende do cálculo."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 12",
+      "arquivo": "src/data/lote12.ts",
+      "id": "cad-ehh",
+      "nome": "Cetoacidose diabética e estado hiperosmolar",
+      "cid": "E14.1",
+      "especialidade": "endocrinologia",
+      "novo": false,
+      "sinonimos": [
+        "CAD",
+        "EHH",
+        "cetoacidose"
+      ],
+      "farmacos": [
+        "insulina regular",
+        "insulina NPH",
+        "cloreto de sódio",
+        "cloreto de potássio"
+      ],
+      "doses": [
+        "Exemplo de 70 kg: 7 UI de ataque e 7 UI/h.",
+        "Pelo peso. O exemplo de sódio fica em 135,2."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 12",
+      "arquivo": "src/data/lote12.ts",
+      "id": "controle-glicemico",
+      "nome": "Controle glicêmico",
+      "cid": "R73.9",
+      "especialidade": "endocrinologia",
+      "novo": false,
+      "sinonimos": [
+        "hiperglicemia hospitalar",
+        "bomba de insulina"
+      ],
+      "farmacos": [
+        "insulina regular",
+        "insulina NPH",
+        "glicose"
+      ],
+      "doses": [
+        "2 mL/h ou 4 mL/h da solução a 1 UI/mL. 40 mL de SG 50% se menor que 60."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 12",
+      "arquivo": "src/data/lote12.ts",
+      "id": "cad-pediatria",
+      "nome": "Cetoacidose diabética na pediatria",
+      "cid": "E14.1",
+      "especialidade": "endocrinologia",
+      "novo": false,
+      "sinonimos": [
+        "CAD pediátrica",
+        "cetoacidose na criança"
+      ],
+      "farmacos": [
+        "cloreto de sódio",
+        "ringer lactato",
+        "glicose",
+        "cloreto de potássio",
+        "fosfato de potássio",
+        "insulina regular",
+        "insulina NPH"
+      ],
+      "doses": [
+        "10 a 20 mL/kg/hora na fase inicial. Potássio 40 mEq/L na faixa do meio.",
+        "0,1 UI/kg/h, ou 0,05 se muito sensível."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 12",
+      "arquivo": "src/data/lote12.ts",
+      "id": "cistite",
+      "nome": "Cistite",
+      "cid": "N30.0",
+      "especialidade": "infeccao",
+      "novo": false,
+      "sinonimos": [
+        "ITU baixa",
+        "infecção urinária baixa"
+      ],
+      "farmacos": [
+        "nitrofurantoína",
+        "fosfomicina",
+        "sulfametoxazol + trimetoprima",
+        "amoxicilina + clavulanato",
+        "fenazopiridina",
+        "cefalexina"
+      ],
+      "doses": [
+        "1 comprimido por tomada, ou 1 envelope de fosfomicina"
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 12",
+      "arquivo": "src/data/lote12.ts",
+      "id": "pielonefrite",
+      "nome": "Pielonefrite",
+      "cid": "N10",
+      "especialidade": "infeccao",
+      "novo": false,
+      "sinonimos": [
+        "ITU alta",
+        "infecção renal"
+      ],
+      "farmacos": [
+        "levofloxacino",
+        "ciprofloxacino",
+        "amoxicilina + clavulanato",
+        "ceftriaxona",
+        "piperacilina + tazobactam",
+        "cefepima",
+        "meropeném"
+      ],
+      "doses": [
+        "1 comprimido por tomada",
+        "1 bolsa ou 1 ampola por tomada, salvo a piperacilina em gramas."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 11",
+      "arquivo": "src/data/lote11.ts",
+      "id": "epistaxe",
+      "nome": "Epistaxe",
+      "cid": "R04.0",
+      "especialidade": "otorrino",
+      "novo": false,
+      "sinonimos": [
+        "sangramento nasal",
+        "epistaxe"
+      ],
+      "farmacos": [
+        "ácido tranexâmico",
+        "adrenalina",
+        "lidocaína",
+        "amoxicilina + clavulanato"
+      ],
+      "doses": [
+        "Sem fármaco nesta etapa",
+        "O título oral imprime 2 comprimidos. A dose também é 2 comprimidos a cada 8 horas. Não fechar a caixa.",
+        "O capítulo não imprime o número de comprimidos da caixa"
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 11",
+      "arquivo": "src/data/lote11.ts",
+      "id": "nauseas",
+      "nome": "Náuseas e vômitos",
+      "cid": "R11",
+      "especialidade": "gastroenterologia",
+      "novo": false,
+      "sinonimos": [
+        "náusea",
+        "vômito",
+        "antiemético"
+      ],
+      "farmacos": [
+        "domperidona",
+        "bromoprida",
+        "metoclopramida",
+        "ondansetrona",
+        "dimenidrato + piridoxina",
+        "dimenidrinato",
+        "dexametasona"
+      ],
+      "doses": [
+        "1 comprimido por tomada, na opção escolhida",
+        "1 ampola por tomada, na opção escolhida",
+        "1 ampola de dexametasona"
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 11",
+      "arquivo": "src/data/lote11.ts",
+      "id": "hemorroida",
+      "nome": "Doença hemorroidária",
+      "cid": "K64",
+      "especialidade": "gastroenterologia",
+      "novo": false,
+      "sinonimos": [
+        "hemorroida",
+        "hemorroidas"
+      ],
+      "farmacos": [
+        "polietilenoglicol",
+        "óleo mineral",
+        "diosmina + hesperidina",
+        "policresuleno + cinchocaína",
+        "dipirona",
+        "ibuprofeno",
+        "cetoprofeno"
+      ],
+      "doses": [
+        "1 comprimido por tomada no flebotônico e na dipirona"
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 11",
+      "arquivo": "src/data/lote11.ts",
+      "id": "hdb",
+      "nome": "Hemorragia digestiva baixa",
+      "cid": "K62.5",
+      "especialidade": "gastroenterologia",
+      "novo": false,
+      "sinonimos": [
+        "hematoquezia",
+        "sangue nas fezes",
+        "HDB"
+      ],
+      "farmacos": [
+        "omeprazol",
+        "ondansetrona"
+      ],
+      "doses": [
+        "1 ampola de omeprazol a cada 12 horas. 1 ampola de ondansetrona a cada 8 horas."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 11",
+      "arquivo": "src/data/lote11.ts",
+      "id": "encefalopatia",
+      "nome": "Encefalopatia hepática",
+      "cid": "K72",
+      "especialidade": "gastroenterologia",
+      "novo": false,
+      "sinonimos": [
+        "encefalopatia",
+        "amônio"
+      ],
+      "farmacos": [
+        "lactulose",
+        "metronidazol",
+        "rifaximina",
+        "ondansetrona",
+        "aspartato de ornitina"
+      ],
+      "doses": [
+        "1 comprimido por tomada no antibiótico. 1 envelope na ornitina."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 11",
+      "arquivo": "src/data/lote11.ts",
+      "id": "colelitiase",
+      "nome": "Colelitíase",
+      "cid": "K80",
+      "especialidade": "gastroenterologia",
+      "novo": false,
+      "sinonimos": [
+        "cólica biliar",
+        "cálculo biliar",
+        "pedra na vesícula"
+      ],
+      "farmacos": [
+        "dipirona",
+        "escopolamina",
+        "ibuprofeno",
+        "cetoprofeno",
+        "domperidona",
+        "bromoprida",
+        "metoclopramida",
+        "ondansetrona",
+        "escopolamina + dipirona",
+        "tramadol"
+      ],
+      "doses": [
+        "1 comprimido por tomada",
+        "1 ampola por tomada"
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 11",
+      "arquivo": "src/data/lote11.ts",
+      "id": "ascite",
+      "nome": "Ascite",
+      "cid": "R18",
+      "especialidade": "gastroenterologia",
+      "novo": false,
+      "sinonimos": [
+        "barriga d'água",
+        "PBE",
+        "peritonite bacteriana espontânea"
+      ],
+      "farmacos": [
+        "espironolactona",
+        "furosemida",
+        "ceftriaxona",
+        "piperacilina + tazobactam",
+        "norfloxacino",
+        "sulfametoxazol + trimetoprima",
+        "lactulose"
+      ],
+      "doses": [
+        "2 comprimidos de espironolactona. 1 ou 2 de furosemida.",
+        "Não fechar a ceftriaxona sem reler as duas linhas"
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 11",
+      "arquivo": "src/data/lote11.ts",
+      "id": "apendicite",
+      "nome": "Apendicite aguda",
+      "cid": "K35",
+      "especialidade": "gastroenterologia",
+      "novo": false,
+      "sinonimos": [
+        "apendicite"
+      ],
+      "farmacos": [
+        "dipirona",
+        "tramadol",
+        "domperidona",
+        "bromoprida",
+        "ceftriaxona",
+        "metronidazol",
+        "amoxicilina + clavulanato"
+      ],
+      "doses": [
+        "1 ampola de ceftriaxona ao dia. 1 bolsa de metronidazol a cada 8 horas."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 11",
+      "arquivo": "src/data/lote11.ts",
+      "id": "neutropenia",
+      "nome": "Neutropenia febril",
+      "cid": "D70",
+      "especialidade": "infeccao",
+      "novo": false,
+      "sinonimos": [
+        "febre no neutropênico",
+        "MASCC"
+      ],
+      "farmacos": [
+        "ciprofloxacino",
+        "amoxicilina + clavulanato",
+        "cefepima",
+        "piperacilina + tazobactam",
+        "meropenem",
+        "vancomicina",
+        "metronidazol"
+      ],
+      "doses": [
+        "1 comprimido de cada, a cada 12 horas",
+        "Cefepima 2 g por dose. Vancomicina 1 g a 2 g, via impressa oral."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 11",
+      "arquivo": "src/data/lote11.ts",
+      "id": "hipoglicemia",
+      "nome": "Hipoglicemia",
+      "cid": "E16.2",
+      "especialidade": "endocrinologia",
+      "novo": false,
+      "sinonimos": [
+        "glicose baixa",
+        "glucagon"
+      ],
+      "farmacos": [
+        "glicose",
+        "glucagon",
+        "tiamina"
+      ],
+      "doses": [
+        "4 ampolas de glicose a 50%. Glucagon 1 a 2 mg.",
+        "Pelo peso, na faixa da idade"
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 10",
+      "arquivo": "src/data/lote10.ts",
+      "id": "tsv",
+      "nome": "Taquicardia supraventricular",
+      "cid": "I47.1",
+      "especialidade": "cardiologia",
+      "novo": false,
+      "sinonimos": [
+        "TSV",
+        "TPSV",
+        "taquicardia paroxística"
+      ],
+      "farmacos": [
+        "adenosina"
+      ],
+      "doses": [
+        "1 a 2 ampolas de adenosina 6 mg/2 mL"
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 10",
+      "arquivo": "src/data/lote10.ts",
+      "id": "tv",
+      "nome": "Taquicardia ventricular",
+      "cid": "I47.2",
+      "especialidade": "cardiologia",
+      "novo": false,
+      "sinonimos": [
+        "TV",
+        "taquicardia de complexo largo"
+      ],
+      "farmacos": [
+        "amiodarona"
+      ],
+      "doses": [
+        "Até 6 ampolas de amiodarona 150 mg/3 mL na impregnação"
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 10",
+      "arquivo": "src/data/lote10.ts",
+      "id": "bradi",
+      "nome": "Bradiarritmias",
+      "cid": "I49.5",
+      "especialidade": "cardiologia",
+      "novo": false,
+      "sinonimos": [
+        "bradicardia",
+        "BAVT",
+        "bloqueio atrioventricular"
+      ],
+      "farmacos": [
+        "atropina",
+        "dopamina",
+        "adrenalina"
+      ],
+      "doses": [
+        "Atropina até 3 ampolas de 1 mg"
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 10",
+      "arquivo": "src/data/lote10.ts",
+      "id": "icad",
+      "nome": "Insuficiência cardíaca aguda e edema de pulmão",
+      "cid": "I50.1",
+      "especialidade": "cardiologia",
+      "novo": false,
+      "sinonimos": [
+        "ICAD",
+        "EAP",
+        "SCAPE",
+        "FOSPE",
+        "edema agudo de pulmão"
+      ],
+      "farmacos": [
+        "nitroglicerina",
+        "furosemida",
+        "dobutamina"
+      ],
+      "doses": [
+        "1 ampola de nitroglicerina 50 mg/10 mL",
+        "Furosemida 20 mg/2 mL conforme o peso",
+        "2 a 4 ampolas de dobutamina 250 mg/20 mL"
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 10",
+      "arquivo": "src/data/lote10.ts",
+      "id": "disseccao",
+      "nome": "Dissecção aguda de aorta",
+      "cid": "I71.0",
+      "especialidade": "cardiologia",
+      "novo": false,
+      "sinonimos": [
+        "dissecção de aorta",
+        "síndrome aórtica aguda"
+      ],
+      "farmacos": [
+        "esmolol",
+        "metoprolol",
+        "morfina",
+        "nitroprussiato"
+      ],
+      "doses": [
+        "Esmolol em bomba, ou até 3 ampolas de metoprolol 5 mg",
+        "1 ampola de morfina 10 mg/mL e 1 de nitroprussiato 50 mg"
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 10",
+      "arquivo": "src/data/lote10.ts",
+      "id": "tvp",
+      "nome": "Trombose venosa profunda e embolia pulmonar",
+      "cid": "I26",
+      "especialidade": "vascular",
+      "novo": false,
+      "sinonimos": [
+        "TVP",
+        "TEP",
+        "embolia pulmonar",
+        "tromboembolismo"
+      ],
+      "farmacos": [
+        "enoxaparina",
+        "heparina",
+        "rivaroxabana",
+        "alteplase",
+        "estreptoquinase"
+      ],
+      "doses": [
+        "Enoxaparina conforme o peso, de 12/12 h",
+        "2 ampolas de alteplase 50 mg, ou o esquema de estreptoquinase"
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 10",
+      "arquivo": "src/data/lote10.ts",
+      "id": "pnx",
+      "nome": "Pneumotórax e hemotórax",
+      "cid": "J93",
+      "especialidade": "pneumologia",
+      "novo": false,
+      "sinonimos": [
+        "pneumotórax",
+        "hemotórax",
+        "drenagem torácica"
+      ],
+      "farmacos": [
+        "midazolam",
+        "escetamina",
+        "cefazolina",
+        "dipirona",
+        "cetoprofeno",
+        "tramadol"
+      ],
+      "doses": [
+        "Midazolam 5 mg, cefazolina 2 g, escetamina a conferir na ampola",
+        "Ampolas conforme a prescrição horária"
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 10",
+      "arquivo": "src/data/lote10.ts",
+      "id": "oma",
+      "nome": "Otite média aguda",
+      "cid": "H66.9",
+      "especialidade": "otorrino",
+      "novo": false,
+      "sinonimos": [
+        "OMA",
+        "otite"
+      ],
+      "farmacos": [
+        "amoxicilina + clavulanato",
+        "azitromicina",
+        "ceftriaxona"
+      ],
+      "doses": [
+        "20 comprimidos de 875/125 mg, ou 30 de 500/125 mg",
+        "Azitromicina: 5 comprimidos de 500 mg",
+        "3 g de ceftriaxona no adulto, se completar os 3 dias"
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 10",
+      "arquivo": "src/data/lote10.ts",
+      "id": "sinusite",
+      "nome": "Rinossinusite aguda",
+      "cid": "J01",
+      "especialidade": "otorrino",
+      "novo": false,
+      "sinonimos": [
+        "sinusite",
+        "rinossinusite bacteriana"
+      ],
+      "farmacos": [
+        "amoxicilina + clavulanato",
+        "prednisolona",
+        "budesonida"
+      ],
+      "doses": [
+        "20 comprimidos de 875/125 mg"
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 10",
+      "arquivo": "src/data/lote10.ts",
+      "id": "faringo",
+      "nome": "Faringoamigdalite",
+      "cid": "J03",
+      "especialidade": "infeccao",
+      "novo": false,
+      "sinonimos": [
+        "amigdalite",
+        "faringite estreptocócica",
+        "dor de garganta"
+      ],
+      "farmacos": [
+        "penicilina benzatina",
+        "dipirona",
+        "ibuprofeno",
+        "prednisolona",
+        "azitromicina"
+      ],
+      "doses": [
+        "1 frasco de penicilina benzatina 1.200.000 UI",
+        "5 comprimidos de azitromicina 500 mg"
+      ]
+    },
+    {
+      "secao": "plantao-base",
+      "lote": "base",
+      "arquivo": "src/data/fichas-base.json",
+      "id": "has",
+      "nome": "Hipertensão arterial",
+      "cid": "I10",
+      "especialidade": "cardiologia",
+      "novo": false,
+      "sinonimos": [
+        "HAS",
+        "pressão alta",
+        "hipertensão"
+      ],
+      "farmacos": [
+        "losartana",
+        "anlodipino",
+        "espironolactona"
+      ],
+      "doses": [
+        "30 comprimidos de cada, para 30 dias",
+        "30 comprimidos",
+        "30 comprimidos"
+      ],
+      "aviso": "Não é transcrição do guia. Sepse e celulite antigas ficam. Não reescrever."
+    },
+    {
+      "secao": "plantao-base",
+      "lote": "base",
+      "arquivo": "src/data/fichas-base.json",
+      "id": "dac",
+      "nome": "Doença arterial coronariana estável",
+      "cid": "I25",
+      "especialidade": "cardiologia",
+      "novo": false,
+      "sinonimos": [
+        "DAC",
+        "angina estável",
+        "coronariopatia"
+      ],
+      "farmacos": [
+        "sinvastatina",
+        "losartana",
+        "metoprolol_succinato",
+        "aas",
+        "isossorbida"
+      ],
+      "doses": [
+        "30 comprimidos de sinvastatina; nitrato em quantidade pequena, com orientação escrita"
+      ],
+      "aviso": "Não é transcrição do guia. Sepse e celulite antigas ficam. Não reescrever."
+    },
+    {
+      "secao": "plantao-base",
+      "lote": "base",
+      "arquivo": "src/data/fichas-base.json",
+      "id": "icfer",
+      "nome": "Insuficiência cardíaca com fração de ejeção reduzida",
+      "cid": "I50",
+      "especialidade": "cardiologia",
+      "novo": false,
+      "sinonimos": [
+        "ICFEr",
+        "ICFER",
+        "coração fraco",
+        "FEVE reduzida"
+      ],
+      "farmacos": [
+        "enalapril",
+        "carvedilol",
+        "espironolactona",
+        "furosemida",
+        "dapagliflozina"
+      ],
+      "doses": [
+        "Enalapril 5 mg: 60 comprimidos para 30 dias. Carvedilol 3,125 mg: 60 comprimidos. Espironolactona 25 mg: 30 comprimidos.",
+        "30 comprimidos, reavaliar em 7 dias",
+        "Conforme a autorização"
+      ],
+      "aviso": "Não é transcrição do guia. Sepse e celulite antigas ficam. Não reescrever."
+    },
+    {
+      "secao": "plantao-base",
+      "lote": "base",
+      "arquivo": "src/data/fichas-base.json",
+      "id": "fa",
+      "nome": "Fibrilação atrial",
+      "cid": "I48",
+      "especialidade": "cardiologia",
+      "novo": false,
+      "sinonimos": [
+        "FA",
+        "fibrilação",
+        "arritmia"
+      ],
+      "farmacos": [
+        "atenolol",
+        "varfarina"
+      ],
+      "doses": [
+        "30 comprimidos",
+        "Não entregar caixa fechada sem data de retorno do INR"
+      ],
+      "aviso": "Não é transcrição do guia. Sepse e celulite antigas ficam. Não reescrever."
+    },
+    {
+      "secao": "plantao-base",
+      "lote": "base",
+      "arquivo": "src/data/fichas-base.json",
+      "id": "iam",
+      "nome": "Infarto agudo do miocárdio",
+      "cid": "I21",
+      "especialidade": "cardiologia",
+      "novo": false,
+      "sinonimos": [
+        "IAM",
+        "infarto",
+        "ataque cardíaco",
+        "síndrome coronariana aguda"
+      ],
+      "farmacos": [
+        "aas"
+      ],
+      "doses": [
+        "Não é receita para casa"
+      ],
+      "aviso": "Não é transcrição do guia. Sepse e celulite antigas ficam. Não reescrever."
+    },
+    {
+      "secao": "plantao-base",
+      "lote": "base",
+      "arquivo": "src/data/fichas-base.json",
+      "id": "crise_has",
+      "nome": "Crise hipertensiva",
+      "cid": "I16",
+      "especialidade": "cardiologia",
+      "novo": false,
+      "sinonimos": [
+        "urgência hipertensiva",
+        "emergência hipertensiva",
+        "pressão muito alta"
+      ],
+      "farmacos": [],
+      "doses": [
+        "Sem fármaco novo de ação rápida"
+      ],
+      "aviso": "Não é transcrição do guia. Sepse e celulite antigas ficam. Não reescrever."
+    },
+    {
+      "secao": "plantao-base",
+      "lote": "base",
+      "arquivo": "src/data/fichas-base.json",
+      "id": "pac",
+      "nome": "Pneumonia adquirida na comunidade",
+      "cid": "J18",
+      "especialidade": "infeccao",
+      "novo": false,
+      "sinonimos": [
+        "PAC",
+        "pneumonia",
+        "pulmão"
+      ],
+      "farmacos": [
+        "amoxicilina",
+        "ceftriaxona",
+        "azitromicina"
+      ],
+      "doses": [
+        "30 comprimidos de 500 mg no esquema de 1 g",
+        "Uso hospitalar"
+      ],
+      "aviso": "Não é transcrição do guia. Sepse e celulite antigas ficam. Não reescrever."
+    },
+    {
+      "secao": "plantao-base",
+      "lote": "base",
+      "arquivo": "src/data/fichas-base.json",
+      "id": "diverticulite",
+      "nome": "Diverticulite aguda",
+      "cid": "K57",
+      "especialidade": "infeccao",
+      "novo": false,
+      "sinonimos": [
+        "diverticulite",
+        "dor na fossa ilíaca esquerda"
+      ],
+      "farmacos": [
+        "amox_clav",
+        "paracetamol"
+      ],
+      "doses": [
+        "15 a 21 comprimidos de 500/125"
+      ],
+      "aviso": "Não é transcrição do guia. Sepse e celulite antigas ficam. Não reescrever."
+    },
+    {
+      "secao": "plantao-base",
+      "lote": "base",
+      "arquivo": "src/data/fichas-base.json",
+      "id": "colecistite",
+      "nome": "Colecistite aguda",
+      "cid": "K81",
+      "especialidade": "infeccao",
+      "novo": false,
+      "sinonimos": [
+        "colecistite",
+        "vesícula"
+      ],
+      "farmacos": [
+        "ceftriaxona"
+      ],
+      "doses": [
+        "Sem receita de UBS"
+      ],
+      "aviso": "Não é transcrição do guia. Sepse e celulite antigas ficam. Não reescrever."
+    },
+    {
+      "secao": "plantao-base",
+      "lote": "base",
+      "arquivo": "src/data/fichas-base.json",
+      "id": "abscesso_abd",
+      "nome": "Abscesso abdominal",
+      "cid": "K65",
+      "especialidade": "infeccao",
+      "novo": false,
+      "sinonimos": [
+        "abscesso abdominal",
+        "coleção"
+      ],
+      "farmacos": [],
+      "doses": [
+        "Sem receita de UBS"
+      ],
+      "aviso": "Não é transcrição do guia. Sepse e celulite antigas ficam. Não reescrever."
+    },
+    {
+      "secao": "plantao-base",
+      "lote": "base",
+      "arquivo": "src/data/fichas-base.json",
+      "id": "celulite",
+      "nome": "Celulite e erisipela",
+      "cid": "L03",
+      "especialidade": "infeccao",
+      "novo": false,
+      "sinonimos": [
+        "celulite",
+        "erisipela",
+        "infecção de pele"
+      ],
+      "farmacos": [
+        "cefalexina"
+      ],
+      "doses": [
+        "20 comprimidos"
+      ],
+      "aviso": "Não é transcrição do guia. Sepse e celulite antigas ficam. Não reescrever."
+    },
+    {
+      "secao": "plantao-base",
+      "lote": "base",
+      "arquivo": "src/data/fichas-base.json",
+      "id": "ferida",
+      "nome": "Infecção de ferida operatória",
+      "cid": "T81.4",
+      "especialidade": "infeccao",
+      "novo": false,
+      "sinonimos": [
+        "ISO",
+        "ferida operatória",
+        "deiscência infectada"
+      ],
+      "farmacos": [
+        "cefalexina"
+      ],
+      "doses": [
+        "20 comprimidos"
+      ],
+      "aviso": "Não é transcrição do guia. Sepse e celulite antigas ficam. Não reescrever."
+    },
+    {
+      "secao": "plantao-base",
+      "lote": "base",
+      "arquivo": "src/data/fichas-base.json",
+      "id": "sepse",
+      "nome": "Sepse",
+      "cid": "A41",
+      "especialidade": "infeccao",
+      "novo": false,
+      "sinonimos": [
+        "sepse",
+        "choque séptico",
+        "infecção generalizada"
+      ],
+      "farmacos": [],
+      "doses": [
+        "Sem receita"
+      ],
+      "aviso": "Não é transcrição do guia. Sepse e celulite antigas ficam. Não reescrever."
+    },
+    {
+      "secao": "plantao-base",
+      "lote": "base",
+      "arquivo": "src/data/fichas-base.json",
+      "id": "endocardite",
+      "nome": "Endocardite infecciosa",
+      "cid": "I33",
+      "especialidade": "infeccao",
+      "novo": false,
+      "sinonimos": [
+        "endocardite",
+        "vegetação"
+      ],
+      "farmacos": [],
+      "doses": [
+        "Sem receita"
+      ],
+      "aviso": "Não é transcrição do guia. Sepse e celulite antigas ficam. Não reescrever."
+    },
+    {
+      "secao": "plantao-base",
+      "lote": "base",
+      "arquivo": "src/data/fichas-base.json",
+      "id": "fistula",
+      "nome": "Fístula com queixa vaginal",
+      "cid": "N82",
+      "especialidade": "infeccao",
+      "novo": false,
+      "sinonimos": [
+        "fístula retovaginal",
+        "vaginite por fístula",
+        "perda de fezes pela vagina"
+      ],
+      "farmacos": [],
+      "doses": [
+        "Sem antibiótico empírico"
+      ],
+      "aviso": "Não é transcrição do guia. Sepse e celulite antigas ficam. Não reescrever."
+    },
+    {
+      "secao": "plantao-base",
+      "lote": "base",
+      "arquivo": "src/data/fichas-base.json",
+      "id": "colangite",
+      "nome": "Colangite aguda",
+      "cid": "K83.0",
+      "especialidade": "infeccao",
+      "novo": false,
+      "sinonimos": [
+        "colangite",
+        "via biliar infectada"
+      ],
+      "farmacos": [
+        "ceftriaxona"
+      ],
+      "doses": [
+        "Sem receita de UBS"
+      ],
+      "aviso": "Não é transcrição do guia. Sepse e celulite antigas ficam. Não reescrever."
+    },
+    {
+      "secao": "plantao-base",
+      "lote": "base",
+      "arquivo": "src/data/fichas-base.json",
+      "id": "empiema",
+      "nome": "Empiema pleural",
+      "cid": "J86",
+      "especialidade": "infeccao",
+      "novo": false,
+      "sinonimos": [
+        "empiema",
+        "pus no peito"
+      ],
+      "farmacos": [],
+      "doses": [
+        "Sem receita"
+      ],
+      "aviso": "Não é transcrição do guia. Sepse e celulite antigas ficam. Não reescrever."
+    },
+    {
+      "secao": "plantao-base",
+      "lote": "base",
+      "arquivo": "src/data/fichas-base.json",
+      "id": "otomastoidite",
+      "nome": "Otomastoidite",
+      "cid": "H70",
+      "especialidade": "infeccao",
+      "novo": false,
+      "sinonimos": [
+        "mastoidite",
+        "otomastoidite"
+      ],
+      "farmacos": [],
+      "doses": [
+        "Sem receita"
+      ],
+      "aviso": "Não é transcrição do guia. Sepse e celulite antigas ficam. Não reescrever."
+    },
+    {
+      "secao": "plantao-base",
+      "lote": "base",
+      "arquivo": "src/data/fichas-base.json",
+      "id": "dm2",
+      "nome": "Diabetes mellitus tipo 2",
+      "cid": "E11",
+      "especialidade": "endocrinologia",
+      "novo": false,
+      "sinonimos": [
+        "DM2",
+        "diabetes",
+        "açúcar alto"
+      ],
+      "farmacos": [
+        "metformina",
+        "gliclazida",
+        "insulina_nph",
+        "dapagliflozina"
+      ],
+      "doses": [
+        "Começar com 30 comprimidos de 500 mg e reavaliar a titulação",
+        "30 comprimidos de 30 mg",
+        "Frasco ou tubete conforme a farmácia, mais seringas ou agulhas",
+        "Não é receita do básico"
+      ],
+      "aviso": "Não é transcrição do guia. Sepse e celulite antigas ficam. Não reescrever."
+    },
+    {
+      "secao": "plantao-base",
+      "lote": "base",
+      "arquivo": "src/data/fichas-base.json",
+      "id": "hipotireoidismo",
+      "nome": "Hipotireoidismo",
+      "cid": "E03.9",
+      "especialidade": "endocrinologia",
+      "novo": false,
+      "sinonimos": [
+        "tireoide baixa",
+        "hipotireoidismo",
+        "TSH alto"
+      ],
+      "farmacos": [
+        "levotiroxina"
+      ],
+      "doses": [
+        "30 comprimidos da apresentação escolhida"
+      ],
+      "aviso": "Não é transcrição do guia. Sepse e celulite antigas ficam. Não reescrever."
+    },
+    {
+      "secao": "plantao-base",
+      "lote": "base",
+      "arquivo": "src/data/fichas-base.json",
+      "id": "dislipidemia",
+      "nome": "Dislipidemia",
+      "cid": "E78",
+      "especialidade": "endocrinologia",
+      "novo": false,
+      "sinonimos": [
+        "colesterol",
+        "LDL",
+        "triglicerídeo"
+      ],
+      "farmacos": [
+        "sinvastatina"
+      ],
+      "doses": [
+        "30 comprimidos"
+      ],
+      "aviso": "Não é transcrição do guia. Sepse e celulite antigas ficam. Não reescrever."
+    },
+    {
+      "secao": "plantao-base",
+      "lote": "base",
+      "arquivo": "src/data/fichas-base.json",
+      "id": "sm",
+      "nome": "Síndrome metabólica",
+      "cid": "E88.81",
+      "especialidade": "endocrinologia",
+      "novo": false,
+      "sinonimos": [
+        "síndrome metabólica",
+        "resistência insulínica"
+      ],
+      "farmacos": [],
+      "doses": [
+        "Sem receita própria"
+      ],
+      "aviso": "Não é transcrição do guia. Sepse e celulite antigas ficam. Não reescrever."
+    },
+    {
+      "secao": "plantao-base",
+      "lote": "base",
+      "arquivo": "src/data/fichas-base.json",
+      "id": "vitd",
+      "nome": "Deficiência de vitamina D",
+      "cid": "E55",
+      "especialidade": "endocrinologia",
+      "novo": false,
+      "sinonimos": [
+        "vitamina D baixa",
+        "25-OH"
+      ],
+      "farmacos": [],
+      "doses": [
+        "Conforme a apresentação local"
+      ],
+      "aviso": "Não é transcrição do guia. Sepse e celulite antigas ficam. Não reescrever."
+    },
+    {
+      "secao": "plantao-base",
+      "lote": "base",
+      "arquivo": "src/data/fichas-base.json",
+      "id": "osteo",
+      "nome": "Osteoporose",
+      "cid": "M81",
+      "especialidade": "endocrinologia",
+      "novo": false,
+      "sinonimos": [
+        "osteoporose",
+        "osso fraco"
+      ],
+      "farmacos": [
+        "alendronato"
+      ],
+      "doses": [
+        "4 comprimidos por mês"
+      ],
+      "aviso": "Não é transcrição do guia. Sepse e celulite antigas ficam. Não reescrever."
+    },
+    {
+      "secao": "plantao-base",
+      "lote": "base",
+      "arquivo": "src/data/fichas-base.json",
+      "id": "obesidade",
+      "nome": "Obesidade",
+      "cid": "E66",
+      "especialidade": "endocrinologia",
+      "novo": false,
+      "sinonimos": [
+        "obesidade",
+        "IMC alto"
+      ],
+      "farmacos": [],
+      "doses": [
+        "Sem receita"
+      ],
+      "aviso": "Não é transcrição do guia. Sepse e celulite antigas ficam. Não reescrever."
+    },
+    {
+      "secao": "plantao-base",
+      "lote": "base",
+      "arquivo": "src/data/fichas-base.json",
+      "id": "siadh",
+      "nome": "SIADH",
+      "cid": "E22.2",
+      "especialidade": "endocrinologia",
+      "novo": false,
+      "sinonimos": [
+        "SIADH",
+        "sódio baixo",
+        "hiponatremia euvolêmica"
+      ],
+      "farmacos": [],
+      "doses": [
+        "Sem receita de UBS"
+      ],
+      "aviso": "Não é transcrição do guia. Sepse e celulite antigas ficam. Não reescrever."
+    },
+    {
+      "secao": "plantao-base",
+      "lote": "base",
+      "arquivo": "src/data/fichas-base.json",
+      "id": "drc",
+      "nome": "Doença renal crônica",
+      "cid": "N18",
+      "especialidade": "nefrologia",
+      "novo": false,
+      "sinonimos": [
+        "DRC",
+        "rim crônico",
+        "TFG baixa"
+      ],
+      "farmacos": [
+        "losartana"
+      ],
+      "doses": [
+        "30 comprimidos"
+      ],
+      "aviso": "Não é transcrição do guia. Sepse e celulite antigas ficam. Não reescrever."
+    },
+    {
+      "secao": "plantao-base",
+      "lote": "base",
+      "arquivo": "src/data/fichas-base.json",
+      "id": "ira",
+      "nome": "Injúria renal aguda",
+      "cid": "N17",
+      "especialidade": "nefrologia",
+      "novo": false,
+      "sinonimos": [
+        "IRA",
+        "creatinina subiu",
+        "rim agudo"
+      ],
+      "farmacos": [],
+      "doses": [
+        "Sem receita"
+      ],
+      "aviso": "Não é transcrição do guia. Sepse e celulite antigas ficam. Não reescrever."
+    },
+    {
+      "secao": "plantao-base",
+      "lote": "base",
+      "arquivo": "src/data/fichas-base.json",
+      "id": "hipocalemia",
+      "nome": "Hipocalemia",
+      "cid": "E87.6",
+      "especialidade": "nefrologia",
+      "novo": false,
+      "sinonimos": [
+        "potássio baixo",
+        "hipocalemia"
+      ],
+      "farmacos": [],
+      "doses": [
+        "Conforme a apresentação"
+      ],
+      "aviso": "Não é transcrição do guia. Sepse e celulite antigas ficam. Não reescrever."
+    },
+    {
+      "secao": "plantao-base",
+      "lote": "base",
+      "arquivo": "src/data/fichas-base.json",
+      "id": "hipercalemia",
+      "nome": "Hipercalemia",
+      "cid": "E87.5",
+      "especialidade": "nefrologia",
+      "novo": false,
+      "sinonimos": [
+        "potássio alto",
+        "hipercalemia"
+      ],
+      "farmacos": [],
+      "doses": [
+        "Sem receita"
+      ],
+      "aviso": "Não é transcrição do guia. Sepse e celulite antigas ficam. Não reescrever."
+    },
+    {
+      "secao": "plantao-base",
+      "lote": "base",
+      "arquivo": "src/data/fichas-base.json",
+      "id": "hiponatremia",
+      "nome": "Hiponatremia",
+      "cid": "E87.1",
+      "especialidade": "nefrologia",
+      "novo": false,
+      "sinonimos": [
+        "sódio baixo"
+      ],
+      "farmacos": [],
+      "doses": [
+        "Sem receita"
+      ],
+      "aviso": "Não é transcrição do guia. Sepse e celulite antigas ficam. Não reescrever."
+    },
+    {
+      "secao": "plantao-base",
+      "lote": "base",
+      "arquivo": "src/data/fichas-base.json",
+      "id": "gnm",
+      "nome": "Glomerulonefrite membranosa",
+      "cid": "N04.2",
+      "especialidade": "nefrologia",
+      "novo": false,
+      "sinonimos": [
+        "membranosa",
+        "síndrome nefrótica"
+      ],
+      "farmacos": [
+        "losartana",
+        "furosemida"
+      ],
+      "doses": [
+        "30 comprimidos de losartana"
+      ],
+      "aviso": "Não é transcrição do guia. Sepse e celulite antigas ficam. Não reescrever."
+    },
+    {
+      "secao": "plantao-base",
+      "lote": "base",
+      "arquivo": "src/data/fichas-base.json",
+      "id": "uh",
+      "nome": "Ureterohidronefrose",
+      "cid": "N13.3",
+      "especialidade": "nefrologia",
+      "novo": false,
+      "sinonimos": [
+        "hidronefrose",
+        "rim inchado",
+        "obstrução ureteral"
+      ],
+      "farmacos": [
+        "paracetamol"
+      ],
+      "doses": [
+        "Sem receita de antibiótico"
+      ],
+      "aviso": "Não é transcrição do guia. Sepse e celulite antigas ficam. Não reescrever."
+    },
+    {
+      "secao": "plantao-base",
+      "lote": "base",
+      "arquivo": "src/data/fichas-base.json",
+      "id": "dialise",
+      "nome": "Critérios de diálise de urgência",
+      "cid": "N18.5",
+      "especialidade": "nefrologia",
+      "novo": false,
+      "sinonimos": [
+        "diálise",
+        "hemodiálise",
+        "AEIOU"
+      ],
+      "farmacos": [],
+      "doses": [
+        "Sem receita"
+      ],
+      "aviso": "Não é transcrição do guia. Sepse e celulite antigas ficam. Não reescrever."
+    },
+    {
+      "secao": "plantao-base",
+      "lote": "base",
+      "arquivo": "src/data/fichas-base.json",
+      "id": "derivacao",
+      "nome": "Derivação ureteral, resumo",
+      "cid": "Z93.6",
+      "especialidade": "nefrologia",
+      "novo": false,
+      "sinonimos": [
+        "duplo J",
+        "nefrostomia",
+        "Bricker",
+        "reimplante ureteral",
+        "ureterostomia"
+      ],
+      "farmacos": [],
+      "doses": [
+        "Sem receita"
+      ],
+      "aviso": "Não é transcrição do guia. Sepse e celulite antigas ficam. Não reescrever."
+    },
+    {
+      "secao": "plantao-base",
+      "lote": "base",
+      "arquivo": "src/data/fichas-base.json",
+      "id": "drge",
+      "nome": "Doença do refluxo",
+      "cid": "K21",
+      "especialidade": "gastroenterologia",
+      "novo": false,
+      "sinonimos": [
+        "DRGE",
+        "refluxo",
+        "azia",
+        "queimação"
+      ],
+      "farmacos": [
+        "omeprazol"
+      ],
+      "doses": [
+        "28 cápsulas"
+      ],
+      "aviso": "Não é transcrição do guia. Sepse e celulite antigas ficam. Não reescrever."
+    },
+    {
+      "secao": "plantao-base",
+      "lote": "base",
+      "arquivo": "src/data/fichas-base.json",
+      "id": "hpylori",
+      "nome": "Helicobacter pylori",
+      "cid": "K29.5",
+      "especialidade": "gastroenterologia",
+      "novo": false,
+      "sinonimos": [
+        "H. pylori",
+        "úlcera",
+        "dispepsia"
+      ],
+      "farmacos": [
+        "omeprazol",
+        "amoxicilina"
+      ],
+      "doses": [
+        "Só imprimir quando as apresentações existirem"
+      ],
+      "aviso": "Não é transcrição do guia. Sepse e celulite antigas ficam. Não reescrever."
+    },
+    {
+      "secao": "plantao-base",
+      "lote": "base",
+      "arquivo": "src/data/fichas-base.json",
+      "id": "diarreia",
+      "nome": "Diarreia aguda",
+      "cid": "A09",
+      "especialidade": "gastroenterologia",
+      "novo": false,
+      "sinonimos": [
+        "diarreia",
+        "gastroenterite"
+      ],
+      "farmacos": [],
+      "doses": [
+        "Envelopes de soro para 2 dias"
+      ],
+      "aviso": "Não é transcrição do guia. Sepse e celulite antigas ficam. Não reescrever."
+    },
+    {
+      "secao": "plantao-base",
+      "lote": "base",
+      "arquivo": "src/data/fichas-base.json",
+      "id": "constipacao",
+      "nome": "Constipação",
+      "cid": "K59.0",
+      "especialidade": "gastroenterologia",
+      "novo": false,
+      "sinonimos": [
+        "intestino preso",
+        "constipação"
+      ],
+      "farmacos": [],
+      "doses": [
+        "Frasco pequeno"
+      ],
+      "aviso": "Não é transcrição do guia. Sepse e celulite antigas ficam. Não reescrever."
+    },
+    {
+      "secao": "plantao-base",
+      "lote": "base",
+      "arquivo": "src/data/fichas-base.json",
+      "id": "pancreatite",
+      "nome": "Pancreatite aguda",
+      "cid": "K85",
+      "especialidade": "gastroenterologia",
+      "novo": false,
+      "sinonimos": [
+        "pancreatite"
+      ],
+      "farmacos": [],
+      "doses": [
+        "Sem receita"
+      ],
+      "aviso": "Não é transcrição do guia. Sepse e celulite antigas ficam. Não reescrever."
+    },
+    {
+      "secao": "plantao-base",
+      "lote": "base",
+      "arquivo": "src/data/fichas-base.json",
+      "id": "hda",
+      "nome": "Hemorragia digestiva alta",
+      "cid": "K92.2",
+      "especialidade": "gastroenterologia",
+      "novo": false,
+      "sinonimos": [
+        "hematêmese",
+        "melena",
+        "vômito com sangue"
+      ],
+      "farmacos": [],
+      "doses": [
+        "Sem receita"
+      ],
+      "aviso": "Não é transcrição do guia. Sepse e celulite antigas ficam. Não reescrever."
+    },
+    {
+      "secao": "plantao-base",
+      "lote": "base",
+      "arquivo": "src/data/fichas-base.json",
+      "id": "asma",
+      "nome": "Asma",
+      "cid": "J45",
+      "especialidade": "pneumologia",
+      "novo": false,
+      "sinonimos": [
+        "asma",
+        "chiado",
+        "falta de ar"
+      ],
+      "farmacos": [
+        "salbutamol"
+      ],
+      "doses": [
+        "Conforme o frasco"
+      ],
+      "aviso": "Não é transcrição do guia. Sepse e celulite antigas ficam. Não reescrever."
+    },
+    {
+      "secao": "plantao-base",
+      "lote": "base",
+      "arquivo": "src/data/fichas-base.json",
+      "id": "dpoc",
+      "nome": "Exacerbação da DPOC",
+      "cid": "J44.1",
+      "especialidade": "pneumologia",
+      "novo": false,
+      "sinonimos": [
+        "DPOC",
+        "enfisema",
+        "bronquite crônica"
+      ],
+      "farmacos": [
+        "salbutamol",
+        "prednisona",
+        "amoxicilina"
+      ],
+      "doses": [
+        "Amoxicilina: 15 comprimidos, só se a linha do escarro for usada"
+      ],
+      "aviso": "Não é transcrição do guia. Sepse e celulite antigas ficam. Não reescrever."
+    },
+    {
+      "secao": "plantao-base",
+      "lote": "base",
+      "arquivo": "src/data/fichas-base.json",
+      "id": "enxaqueca",
+      "nome": "Enxaqueca",
+      "cid": "G43",
+      "especialidade": "neurologia",
+      "novo": false,
+      "sinonimos": [
+        "enxaqueca",
+        "migrânea",
+        "dor de cabeça latejante"
+      ],
+      "farmacos": [
+        "ibuprofeno"
+      ],
+      "doses": [
+        "10 comprimidos, para não virar uso diário"
+      ],
+      "aviso": "Não é transcrição do guia. Sepse e celulite antigas ficam. Não reescrever."
+    },
+    {
+      "secao": "plantao-base",
+      "lote": "base",
+      "arquivo": "src/data/fichas-base.json",
+      "id": "avc",
+      "nome": "Acidente vascular cerebral isquêmico",
+      "cid": "I63",
+      "especialidade": "neurologia",
+      "novo": false,
+      "sinonimos": [
+        "AVC",
+        "derrame",
+        "déficit súbito"
+      ],
+      "farmacos": [],
+      "doses": [
+        "Sem receita"
+      ],
+      "aviso": "Não é transcrição do guia. Sepse e celulite antigas ficam. Não reescrever."
+    },
+    {
+      "secao": "plantao-base",
+      "lote": "base",
+      "arquivo": "src/data/fichas-base.json",
+      "id": "vertigem",
+      "nome": "Vertigem periférica",
+      "cid": "H81",
+      "especialidade": "neurologia",
+      "novo": false,
+      "sinonimos": [
+        "vertigem",
+        "labirintite",
+        "tontura rotatória"
+      ],
+      "farmacos": [],
+      "doses": [
+        "Sem receita de benzodiazepínico"
+      ],
+      "aviso": "Não é transcrição do guia. Sepse e celulite antigas ficam. Não reescrever."
+    },
+    {
+      "secao": "plantao-base",
+      "lote": "base",
+      "arquivo": "src/data/fichas-base.json",
+      "id": "delirium",
+      "nome": "Delirium e agitação",
+      "cid": "F05",
+      "especialidade": "neurologia",
+      "novo": false,
+      "sinonimos": [
+        "delirium",
+        "confusão aguda",
+        "agitação"
+      ],
+      "farmacos": [],
+      "doses": [
+        "Sem receita"
+      ],
+      "aviso": "Não é transcrição do guia. Sepse e celulite antigas ficam. Não reescrever."
+    },
+    {
+      "secao": "clinica",
+      "lote": null,
+      "arquivo": "src/data/clinica.ts",
+      "id": "gastro-nausea",
+      "nome": "Náusea e vômito",
+      "cid": "",
+      "especialidade": "clinica",
+      "novo": false,
+      "sinonimos": [],
+      "farmacos": [],
+      "aviso": "Não é o guia. Não levar dose para o plantão."
+    },
+    {
+      "secao": "clinica",
+      "lote": null,
+      "arquivo": "src/data/clinica.ts",
+      "id": "gastro-diarreia",
+      "nome": "Diarreia",
+      "cid": "",
+      "especialidade": "clinica",
+      "novo": false,
+      "sinonimos": [],
+      "farmacos": [],
+      "aviso": "Não é o guia. Não levar dose para o plantão."
+    },
+    {
+      "secao": "clinica",
+      "lote": null,
+      "arquivo": "src/data/clinica.ts",
+      "id": "gastro-hemorragia",
+      "nome": "Hemorragia digestiva",
+      "cid": "",
+      "especialidade": "clinica",
+      "novo": false,
+      "sinonimos": [],
+      "farmacos": [],
+      "aviso": "Não é o guia. Não levar dose para o plantão."
+    },
+    {
+      "secao": "clinica",
+      "lote": null,
+      "arquivo": "src/data/clinica.ts",
+      "id": "gastro-ascite",
+      "nome": "Ascite, PBE e hepatorrenal",
+      "cid": "",
+      "especialidade": "clinica",
+      "novo": false,
+      "sinonimos": [],
+      "farmacos": [],
+      "aviso": "Não é o guia. Não levar dose para o plantão."
+    },
+    {
+      "secao": "clinica",
+      "lote": null,
+      "arquivo": "src/data/clinica.ts",
+      "id": "gastro-varizes",
+      "nome": "Varizes e encefalopatia",
+      "cid": "",
+      "especialidade": "clinica",
+      "novo": false,
+      "sinonimos": [],
+      "farmacos": [],
+      "aviso": "Não é o guia. Não levar dose para o plantão."
+    },
+    {
+      "secao": "clinica",
+      "lote": null,
+      "arquivo": "src/data/clinica.ts",
+      "id": "gastro-disfagia",
+      "nome": "Disfagia e acalásia",
+      "cid": "",
+      "especialidade": "clinica",
+      "novo": false,
+      "sinonimos": [],
+      "farmacos": [],
+      "aviso": "Não é o guia. Não levar dose para o plantão."
+    },
+    {
+      "secao": "clinica",
+      "lote": null,
+      "arquivo": "src/data/clinica.ts",
+      "id": "gastro-rge",
+      "nome": "Refluxo e esofagite",
+      "cid": "",
+      "especialidade": "clinica",
+      "novo": false,
+      "sinonimos": [],
+      "farmacos": [],
+      "aviso": "Não é o guia. Não levar dose para o plantão."
+    },
+    {
+      "secao": "clinica",
+      "lote": null,
+      "arquivo": "src/data/clinica.ts",
+      "id": "gastro-ulcera",
+      "nome": "Úlcera péptica e H. pylori",
+      "cid": "",
+      "especialidade": "clinica",
+      "novo": false,
+      "sinonimos": [],
+      "farmacos": [],
+      "aviso": "Não é o guia. Não levar dose para o plantão."
+    },
+    {
+      "secao": "clinica",
+      "lote": null,
+      "arquivo": "src/data/clinica.ts",
+      "id": "gastro-zes",
+      "nome": "Zollinger-Ellison",
+      "cid": "",
+      "especialidade": "clinica",
+      "novo": false,
+      "sinonimos": [],
+      "farmacos": [],
+      "aviso": "Não é o guia. Não levar dose para o plantão."
+    },
+    {
+      "secao": "clinica",
+      "lote": null,
+      "arquivo": "src/data/clinica.ts",
+      "id": "gastro-dii",
+      "nome": "Doença inflamatória intestinal",
+      "cid": "",
+      "especialidade": "clinica",
+      "novo": false,
+      "sinonimos": [],
+      "farmacos": [],
+      "aviso": "Não é o guia. Não levar dose para o plantão."
+    },
+    {
+      "secao": "clinica",
+      "lote": null,
+      "arquivo": "src/data/clinica.ts",
+      "id": "gastro-sci",
+      "nome": "Cólon irritável",
+      "cid": "",
+      "especialidade": "clinica",
+      "novo": false,
+      "sinonimos": [],
+      "farmacos": [],
+      "aviso": "Não é o guia. Não levar dose para o plantão."
+    },
+    {
+      "secao": "clinica",
+      "lote": null,
+      "arquivo": "src/data/clinica.ts",
+      "id": "gastro-diverticulo",
+      "nome": "Divertículo e diverticulite",
+      "cid": "",
+      "especialidade": "clinica",
+      "novo": false,
+      "sinonimos": [],
+      "farmacos": [],
+      "aviso": "Não é o guia. Não levar dose para o plantão."
+    },
+    {
+      "secao": "clinica",
+      "lote": null,
+      "arquivo": "src/data/clinica.ts",
+      "id": "gastro-isquemia",
+      "nome": "Isquemia mesentérica",
+      "cid": "",
+      "especialidade": "clinica",
+      "novo": false,
+      "sinonimos": [],
+      "farmacos": [],
+      "aviso": "Não é o guia. Não levar dose para o plantão."
+    },
+    {
+      "secao": "clinica",
+      "lote": null,
+      "arquivo": "src/data/clinica.ts",
+      "id": "gastro-biliar",
+      "nome": "Litíase, colecistite e colangite",
+      "cid": "",
+      "especialidade": "clinica",
+      "novo": false,
+      "sinonimos": [],
+      "farmacos": [],
+      "aviso": "Não é o guia. Não levar dose para o plantão."
+    },
+    {
+      "secao": "clinica",
+      "lote": null,
+      "arquivo": "src/data/clinica.ts",
+      "id": "gastro-pancreatite",
+      "nome": "Pancreatite aguda",
+      "cid": "",
+      "especialidade": "clinica",
+      "novo": false,
+      "sinonimos": [],
+      "farmacos": [],
+      "aviso": "Não é o guia. Não levar dose para o plantão."
+    },
+    {
+      "secao": "clinica",
+      "lote": null,
+      "arquivo": "src/data/clinica.ts",
+      "id": "gastro-celiaca",
+      "nome": "Doença celíaca",
+      "cid": "",
+      "especialidade": "clinica",
+      "novo": false,
+      "sinonimos": [],
+      "farmacos": [],
+      "aviso": "Não é o guia. Não levar dose para o plantão."
+    },
+    {
+      "secao": "clinica",
+      "lote": null,
+      "arquivo": "src/data/clinica.ts",
+      "id": "nefro-defs",
+      "nome": "Oligúria, proteinúria, nefrótico",
+      "cid": "",
+      "especialidade": "clinica",
+      "novo": false,
+      "sinonimos": [],
+      "farmacos": [],
+      "aviso": "Não é o guia. Não levar dose para o plantão."
+    },
+    {
+      "secao": "clinica",
+      "lote": null,
+      "arquivo": "src/data/clinica.ts",
+      "id": "nefro-ira",
+      "nome": "Insuficiência renal aguda",
+      "cid": "",
+      "especialidade": "clinica",
+      "novo": false,
+      "sinonimos": [],
+      "farmacos": [],
+      "aviso": "Não é o guia. Não levar dose para o plantão."
+    },
+    {
+      "secao": "clinica",
+      "lote": null,
+      "arquivo": "src/data/clinica.ts",
+      "id": "nefro-drc",
+      "nome": "Doença renal crônica",
+      "cid": "",
+      "especialidade": "clinica",
+      "novo": false,
+      "sinonimos": [],
+      "farmacos": [],
+      "aviso": "Não é o guia. Não levar dose para o plantão."
+    },
+    {
+      "secao": "clinica",
+      "lote": null,
+      "arquivo": "src/data/clinica.ts",
+      "id": "cardio-dor",
+      "nome": "Dor torácica aguda",
+      "cid": "",
+      "especialidade": "clinica",
+      "novo": false,
+      "sinonimos": [],
+      "farmacos": [],
+      "aviso": "Não é o guia. Não levar dose para o plantão."
+    },
+    {
+      "secao": "clinica",
+      "lote": null,
+      "arquivo": "src/data/clinica.ts",
+      "id": "cardio-sincope",
+      "nome": "Síncope",
+      "cid": "",
+      "especialidade": "clinica",
+      "novo": false,
+      "sinonimos": [],
+      "farmacos": [],
+      "aviso": "Não é o guia. Não levar dose para o plantão."
+    },
+    {
+      "secao": "clinica",
+      "lote": null,
+      "arquivo": "src/data/clinica.ts",
+      "id": "cardio-ecg",
+      "nome": "ECG: isquemia e potássio",
+      "cid": "",
+      "especialidade": "clinica",
+      "novo": false,
+      "sinonimos": [],
+      "farmacos": [],
+      "aviso": "Não é o guia. Não levar dose para o plantão."
+    },
+    {
+      "secao": "clinica",
+      "lote": null,
+      "arquivo": "src/data/clinica.ts",
+      "id": "cardio-bradi",
+      "nome": "Bradiarritmia",
+      "cid": "",
+      "especialidade": "clinica",
+      "novo": false,
+      "sinonimos": [],
+      "farmacos": [],
+      "aviso": "Não é o guia. Não levar dose para o plantão."
+    },
+    {
+      "secao": "clinica",
+      "lote": null,
+      "arquivo": "src/data/clinica.ts",
+      "id": "cardio-taqui",
+      "nome": "Taquiarritmia e choque",
+      "cid": "",
+      "especialidade": "clinica",
+      "novo": false,
+      "sinonimos": [],
+      "farmacos": [],
+      "aviso": "Não é o guia. Não levar dose para o plantão."
+    },
+    {
+      "secao": "clinica",
+      "lote": null,
+      "arquivo": "src/data/clinica.ts",
+      "id": "cardio-ic",
+      "nome": "Insuficiência cardíaca",
+      "cid": "",
+      "especialidade": "clinica",
+      "novo": false,
+      "sinonimos": [],
+      "farmacos": [],
+      "aviso": "Não é o guia. Não levar dose para o plantão."
+    },
+    {
+      "secao": "clinica",
+      "lote": null,
+      "arquivo": "src/data/clinica.ts",
+      "id": "cardio-sca",
+      "nome": "Angina, NSTEMI e STEMI",
+      "cid": "",
+      "especialidade": "clinica",
+      "novo": false,
+      "sinonimos": [],
+      "farmacos": [],
+      "aviso": "Não é o guia. Não levar dose para o plantão."
+    },
+    {
+      "secao": "clinica",
+      "lote": null,
+      "arquivo": "src/data/clinica.ts",
+      "id": "cardio-has",
+      "nome": "Hipertensão arterial",
+      "cid": "",
+      "especialidade": "clinica",
+      "novo": false,
+      "sinonimos": [],
+      "farmacos": [],
+      "aviso": "Não é o guia. Não levar dose para o plantão."
+    },
+    {
+      "secao": "clinica",
+      "lote": null,
+      "arquivo": "src/data/clinica.ts",
+      "id": "cardio-disseccao",
+      "nome": "Dissecção de aorta",
+      "cid": "",
+      "especialidade": "clinica",
+      "novo": false,
+      "sinonimos": [],
+      "farmacos": [],
+      "aviso": "Não é o guia. Não levar dose para o plantão."
+    },
+    {
+      "secao": "clinica",
+      "lote": null,
+      "arquivo": "src/data/clinica.ts",
+      "id": "pneumo-hipox",
+      "nome": "Hipoxemia",
+      "cid": "",
+      "especialidade": "clinica",
+      "novo": false,
+      "sinonimos": [],
+      "farmacos": [],
+      "aviso": "Não é o guia. Não levar dose para o plantão."
+    },
+    {
+      "secao": "clinica",
+      "lote": null,
+      "arquivo": "src/data/clinica.ts",
+      "id": "pneumo-asma",
+      "nome": "Asma",
+      "cid": "",
+      "especialidade": "clinica",
+      "novo": false,
+      "sinonimos": [],
+      "farmacos": [],
+      "aviso": "Não é o guia. Não levar dose para o plantão."
+    },
+    {
+      "secao": "clinica",
+      "lote": null,
+      "arquivo": "src/data/clinica.ts",
+      "id": "pneumo-pac",
+      "nome": "Pneumonia da comunidade",
+      "cid": "",
+      "especialidade": "clinica",
+      "novo": false,
+      "sinonimos": [],
+      "farmacos": [],
+      "aviso": "Não é o guia. Não levar dose para o plantão."
+    },
+    {
+      "secao": "clinica",
+      "lote": null,
+      "arquivo": "src/data/clinica.ts",
+      "id": "pneumo-dpoc",
+      "nome": "DPOC",
+      "cid": "",
+      "especialidade": "clinica",
+      "novo": false,
+      "sinonimos": [],
+      "farmacos": [],
+      "aviso": "Não é o guia. Não levar dose para o plantão."
+    },
+    {
+      "secao": "clinica",
+      "lote": null,
+      "arquivo": "src/data/clinica.ts",
+      "id": "pneumo-tep",
+      "nome": "Tromboembolismo pulmonar",
+      "cid": "",
+      "especialidade": "clinica",
+      "novo": false,
+      "sinonimos": [],
+      "farmacos": [],
+      "aviso": "Não é o guia. Não levar dose para o plantão."
+    },
+    {
+      "secao": "clinica",
+      "lote": null,
+      "arquivo": "src/data/clinica.ts",
+      "id": "pneumo-derrame",
+      "nome": "Derrame pleural",
+      "cid": "",
+      "especialidade": "clinica",
+      "novo": false,
+      "sinonimos": [],
+      "farmacos": [],
+      "aviso": "Não é o guia. Não levar dose para o plantão."
+    },
+    {
+      "secao": "clinica",
+      "lote": null,
+      "arquivo": "src/data/clinica.ts",
+      "id": "pneumo-pnx",
+      "nome": "Pneumotórax",
+      "cid": "",
+      "especialidade": "clinica",
+      "novo": false,
+      "sinonimos": [],
+      "farmacos": [],
+      "aviso": "Não é o guia. Não levar dose para o plantão."
+    },
+    {
+      "secao": "clinica",
+      "lote": null,
+      "arquivo": "src/data/clinica.ts",
+      "id": "hemato-anemia",
+      "nome": "Anemia",
+      "cid": "",
+      "especialidade": "clinica",
+      "novo": false,
+      "sinonimos": [],
+      "farmacos": [],
+      "aviso": "Não é o guia. Não levar dose para o plantão."
+    },
+    {
+      "secao": "clinica",
+      "lote": null,
+      "arquivo": "src/data/clinica.ts",
+      "id": "hemato-hemostase",
+      "nome": "Hemostase e plaquetas",
+      "cid": "",
+      "especialidade": "clinica",
+      "novo": false,
+      "sinonimos": [],
+      "farmacos": [],
+      "aviso": "Não é o guia. Não levar dose para o plantão."
+    },
+    {
+      "secao": "clinica",
+      "lote": null,
+      "arquivo": "src/data/clinica.ts",
+      "id": "hemato-neutro",
+      "nome": "Neutropenia",
+      "cid": "",
+      "especialidade": "clinica",
+      "novo": false,
+      "sinonimos": [],
+      "farmacos": [],
+      "aviso": "Não é o guia. Não levar dose para o plantão."
+    },
+    {
+      "secao": "clinica",
+      "lote": null,
+      "arquivo": "src/data/clinica.ts",
+      "id": "hemato-policitemia",
+      "nome": "Policitemia",
+      "cid": "",
+      "especialidade": "clinica",
+      "novo": false,
+      "sinonimos": [],
+      "farmacos": [],
+      "aviso": "Não é o guia. Não levar dose para o plantão."
+    },
+    {
+      "secao": "cardio",
+      "lote": null,
+      "arquivo": "src/data/cardio.ts",
+      "id": "has-diretriz",
+      "nome": "Hipertensão arterial sistêmica",
+      "cid": "I10",
+      "especialidade": "cardio",
+      "novo": false,
+      "sinonimos": [],
+      "farmacos": [],
+      "aviso": "Sem miligrama fechado. Não levar dose para o plantão."
+    },
+    {
+      "secao": "cardio",
+      "lote": null,
+      "arquivo": "src/data/cardio.ts",
+      "id": "icfer-diretriz",
+      "nome": "Insuficiência cardíaca com fração reduzida",
+      "cid": "I50.2",
+      "especialidade": "cardio",
+      "novo": false,
+      "sinonimos": [],
+      "farmacos": [],
+      "aviso": "Sem miligrama fechado. Não levar dose para o plantão."
+    },
+    {
+      "secao": "cardio",
+      "lote": null,
+      "arquivo": "src/data/cardio.ts",
+      "id": "icfep-diretriz",
+      "nome": "Insuficiência cardíaca com fração preservada",
+      "cid": "I50.3",
+      "especialidade": "cardio",
+      "novo": false,
+      "sinonimos": [],
+      "farmacos": [],
+      "aviso": "Sem miligrama fechado. Não levar dose para o plantão."
+    },
+    {
+      "secao": "cardio",
+      "lote": null,
+      "arquivo": "src/data/cardio.ts",
+      "id": "dac-cronica",
+      "nome": "Doença arterial coronariana crônica",
+      "cid": "I25.1",
+      "especialidade": "cardio",
+      "novo": false,
+      "sinonimos": [],
+      "farmacos": [],
+      "aviso": "Sem miligrama fechado. Não levar dose para o plantão."
+    },
+    {
+      "secao": "cardio",
+      "lote": null,
+      "arquivo": "src/data/cardio.ts",
+      "id": "sca-diretriz",
+      "nome": "Síndrome coronariana aguda",
+      "cid": "I21.9",
+      "especialidade": "cardio",
+      "novo": false,
+      "sinonimos": [],
+      "farmacos": [],
+      "aviso": "Sem miligrama fechado. Não levar dose para o plantão."
+    },
+    {
+      "secao": "cardio",
+      "lote": null,
+      "arquivo": "src/data/cardio.ts",
+      "id": "fa-diretriz",
+      "nome": "Fibrilação atrial",
+      "cid": "I48.9",
+      "especialidade": "cardio",
+      "novo": false,
+      "sinonimos": [],
+      "farmacos": [],
+      "aviso": "Sem miligrama fechado. Não levar dose para o plantão."
+    },
+    {
+      "secao": "cardio",
+      "lote": null,
+      "arquivo": "src/data/cardio.ts",
+      "id": "flutter-diretriz",
+      "nome": "Flutter atrial",
+      "cid": "I48.9",
+      "especialidade": "cardio",
+      "novo": false,
+      "sinonimos": [],
+      "farmacos": [],
+      "aviso": "Sem miligrama fechado. Não levar dose para o plantão."
+    },
+    {
+      "secao": "cardio",
+      "lote": null,
+      "arquivo": "src/data/cardio.ts",
+      "id": "tv-diretriz",
+      "nome": "Taquicardia ventricular",
+      "cid": "I47.2",
+      "especialidade": "cardio",
+      "novo": false,
+      "sinonimos": [],
+      "farmacos": [],
+      "aviso": "Sem miligrama fechado. Não levar dose para o plantão."
+    },
+    {
+      "secao": "cardio",
+      "lote": null,
+      "arquivo": "src/data/cardio.ts",
+      "id": "bradi-sinusal",
+      "nome": "Bradicardia sinusal",
+      "cid": "I49.5",
+      "especialidade": "cardio",
+      "novo": false,
+      "sinonimos": [],
+      "farmacos": [],
+      "aviso": "Sem miligrama fechado. Não levar dose para o plantão."
+    },
+    {
+      "secao": "cardio",
+      "lote": null,
+      "arquivo": "src/data/cardio.ts",
+      "id": "bav-total",
+      "nome": "Bloqueio atrioventricular total",
+      "cid": "I44.2",
+      "especialidade": "cardio",
+      "novo": false,
+      "sinonimos": [],
+      "farmacos": [],
+      "aviso": "Sem miligrama fechado. Não levar dose para o plantão."
+    },
+    {
+      "secao": "cardio",
+      "lote": null,
+      "arquivo": "src/data/cardio.ts",
+      "id": "ea-diretriz",
+      "nome": "Estenose aórtica",
+      "cid": "I35.0",
+      "especialidade": "cardio",
+      "novo": false,
+      "sinonimos": [],
+      "farmacos": [],
+      "aviso": "Sem miligrama fechado. Não levar dose para o plantão."
+    },
+    {
+      "secao": "cardio",
+      "lote": null,
+      "arquivo": "src/data/cardio.ts",
+      "id": "im-diretriz",
+      "nome": "Insuficiência mitral",
+      "cid": "I34.0",
+      "especialidade": "cardio",
+      "novo": false,
+      "sinonimos": [],
+      "farmacos": [],
+      "aviso": "Sem miligrama fechado. Não levar dose para o plantão."
+    },
+    {
+      "secao": "cardio",
+      "lote": null,
+      "arquivo": "src/data/cardio.ts",
+      "id": "cmd-diretriz",
+      "nome": "Cardiomiopatia dilatada",
+      "cid": "I42.0",
+      "especialidade": "cardio",
+      "novo": false,
+      "sinonimos": [],
+      "farmacos": [],
+      "aviso": "Sem miligrama fechado. Não levar dose para o plantão."
+    },
+    {
+      "secao": "cardio",
+      "lote": null,
+      "arquivo": "src/data/cardio.ts",
+      "id": "cmh-diretriz",
+      "nome": "Cardiomiopatia hipertrófica",
+      "cid": "I42.1",
+      "especialidade": "cardio",
+      "novo": false,
+      "sinonimos": [],
+      "farmacos": [],
+      "aviso": "Sem miligrama fechado. Não levar dose para o plantão."
+    },
+    {
+      "secao": "cardio",
+      "lote": null,
+      "arquivo": "src/data/cardio.ts",
+      "id": "miocardite-diretriz",
+      "nome": "Miocardite",
+      "cid": "I40.9",
+      "especialidade": "cardio",
+      "novo": false,
+      "sinonimos": [],
+      "farmacos": [],
+      "aviso": "Sem miligrama fechado. Não levar dose para o plantão."
+    },
+    {
+      "secao": "cardio",
+      "lote": null,
+      "arquivo": "src/data/cardio.ts",
+      "id": "pericardite-diretriz",
+      "nome": "Pericardite aguda",
+      "cid": "I30.9",
+      "especialidade": "cardio",
+      "novo": false,
+      "sinonimos": [],
+      "farmacos": [],
+      "aviso": "Sem miligrama fechado. Não levar dose para o plantão."
+    },
+    {
+      "secao": "cardio",
+      "lote": null,
+      "arquivo": "src/data/cardio.ts",
+      "id": "endo-diretriz",
+      "nome": "Endocardite infecciosa",
+      "cid": "I33.0",
+      "especialidade": "cardio",
+      "novo": false,
+      "sinonimos": [],
+      "farmacos": [],
+      "aviso": "Sem miligrama fechado. Não levar dose para o plantão."
+    },
+    {
+      "secao": "cardio",
+      "lote": null,
+      "arquivo": "src/data/cardio.ts",
+      "id": "hp-diretriz",
+      "nome": "Hipertensão pulmonar",
+      "cid": "I27.9",
+      "especialidade": "cardio",
+      "novo": false,
+      "sinonimos": [],
+      "farmacos": [],
+      "aviso": "Sem miligrama fechado. Não levar dose para o plantão."
+    },
+    {
+      "secao": "cardio",
+      "lote": null,
+      "arquivo": "src/data/cardio.ts",
+      "id": "tep-diretriz",
+      "nome": "Tromboembolismo pulmonar",
+      "cid": "I26.9",
+      "especialidade": "cardio",
+      "novo": false,
+      "sinonimos": [],
+      "farmacos": [],
+      "aviso": "Sem miligrama fechado. Não levar dose para o plantão."
+    },
+    {
+      "secao": "cardio",
+      "lote": null,
+      "arquivo": "src/data/cardio.ts",
+      "id": "dislip-diretriz",
+      "nome": "Dislipidemia",
+      "cid": "E78.5",
+      "especialidade": "cardio",
+      "novo": false,
+      "sinonimos": [],
+      "farmacos": [],
+      "aviso": "Sem miligrama fechado. Não levar dose para o plantão."
+    },
+    {
+      "secao": "cardio",
+      "lote": null,
+      "arquivo": "src/data/cardio.ts",
+      "id": "sm-diretriz",
+      "nome": "Síndrome metabólica",
+      "cid": "E88.8",
+      "especialidade": "cardio",
+      "novo": false,
+      "sinonimos": [],
+      "farmacos": [],
+      "aviso": "Sem miligrama fechado. Não levar dose para o plantão."
+    },
+    {
+      "secao": "cardio",
+      "lote": null,
+      "arquivo": "src/data/cardio.ts",
+      "id": "anemia-cardio",
+      "nome": "Anemia ferropriva no contexto cardíaco",
+      "cid": "D50.9",
+      "especialidade": "cardio",
+      "novo": false,
+      "sinonimos": [],
+      "farmacos": [],
+      "aviso": "Sem miligrama fechado. Não levar dose para o plantão."
+    },
+    {
+      "secao": "cardio",
+      "lote": null,
+      "arquivo": "src/data/cardio.ts",
+      "id": "sincope-vv",
+      "nome": "Síncope vasovagal",
+      "cid": "R55",
+      "especialidade": "cardio",
+      "novo": false,
+      "sinonimos": [],
+      "farmacos": [],
+      "aviso": "Sem miligrama fechado. Não levar dose para o plantão."
+    },
+    {
+      "secao": "cardio",
+      "lote": null,
+      "arquivo": "src/data/cardio.ts",
+      "id": "hipotensao-orto",
+      "nome": "Hipotensão ortostática",
+      "cid": "I95.1",
+      "especialidade": "cardio",
+      "novo": false,
+      "sinonimos": [],
+      "farmacos": [],
+      "aviso": "Sem miligrama fechado. Não levar dose para o plantão."
+    },
+    {
+      "secao": "cardio",
+      "lote": null,
+      "arquivo": "src/data/cardio.ts",
+      "id": "dap-diretriz",
+      "nome": "Doença arterial periférica",
+      "cid": "I70.2",
+      "especialidade": "cardio",
+      "novo": false,
+      "sinonimos": [],
+      "farmacos": [],
+      "aviso": "Sem miligrama fechado. Não levar dose para o plantão."
+    },
+    {
+      "secao": "cardio",
+      "lote": null,
+      "arquivo": "src/data/cardio.ts",
+      "id": "aaa-diretriz",
+      "nome": "Aneurisma de aorta abdominal",
+      "cid": "I71.4",
+      "especialidade": "cardio",
+      "novo": false,
+      "sinonimos": [],
+      "farmacos": [],
+      "aviso": "Sem miligrama fechado. Não levar dose para o plantão."
+    },
+    {
+      "secao": "cardio",
+      "lote": null,
+      "arquivo": "src/data/cardio.ts",
+      "id": "fr-diretriz",
+      "nome": "Febre reumática",
+      "cid": "I00",
+      "especialidade": "cardio",
+      "novo": false,
+      "sinonimos": [],
+      "farmacos": [],
+      "aviso": "Sem miligrama fechado. Não levar dose para o plantão."
+    },
+    {
+      "secao": "cardio",
+      "lote": null,
+      "arquivo": "src/data/cardio.ts",
+      "id": "cor-pulmonale",
+      "nome": "Cor pulmonale",
+      "cid": "I27.2",
+      "especialidade": "cardio",
+      "novo": false,
+      "sinonimos": [],
+      "farmacos": [],
+      "aviso": "Sem miligrama fechado. Não levar dose para o plantão."
+    },
+    {
+      "secao": "cardio",
+      "lote": null,
+      "arquivo": "src/data/cardio.ts",
+      "id": "tsv-diretriz",
+      "nome": "Taquicardia supraventricular paroxística",
+      "cid": "I47.1",
+      "especialidade": "cardio",
+      "novo": false,
+      "sinonimos": [],
+      "farmacos": [],
+      "aviso": "Sem miligrama fechado. Não levar dose para o plantão."
+    },
+    {
+      "secao": "nefro",
+      "lote": null,
+      "arquivo": "src/data/nefro.json",
+      "id": "doenca_renal_cronica_3_5",
+      "nome": "Doença renal crônica estágios 3 a 5",
+      "cid": "",
+      "especialidade": "nefrologia",
+      "novo": false,
+      "sinonimos": [],
+      "farmacos": [],
+      "aviso": "Receita não ratificada."
+    },
+    {
+      "secao": "nefro",
+      "lote": null,
+      "arquivo": "src/data/nefro.json",
+      "id": "nefropatia_iga",
+      "nome": "Nefropatia por IgA (doença de Berger)",
+      "cid": "",
+      "especialidade": "nefrologia",
+      "novo": false,
+      "sinonimos": [],
+      "farmacos": [],
+      "aviso": "Receita não ratificada."
+    },
+    {
+      "secao": "nefro",
+      "lote": null,
+      "arquivo": "src/data/nefro.json",
+      "id": "nefropatia_membranosa",
+      "nome": "Nefropatia membranosa",
+      "cid": "",
+      "especialidade": "nefrologia",
+      "novo": false,
+      "sinonimos": [],
+      "farmacos": [],
+      "aviso": "Receita não ratificada."
+    },
+    {
+      "secao": "nefro",
+      "lote": null,
+      "arquivo": "src/data/nefro.json",
+      "id": "sindrome_nefrotica_primaria",
+      "nome": "Síndrome nefrótica primária",
+      "cid": "",
+      "especialidade": "nefrologia",
+      "novo": false,
+      "sinonimos": [],
+      "farmacos": [],
+      "aviso": "Receita não ratificada."
+    },
+    {
+      "secao": "nefro",
+      "lote": null,
+      "arquivo": "src/data/nefro.json",
+      "id": "nefrite_lupica",
+      "nome": "Nefrite lúpica",
+      "cid": "",
+      "especialidade": "nefrologia",
+      "novo": false,
+      "sinonimos": [],
+      "farmacos": [],
+      "aviso": "Receita não ratificada."
+    },
+    {
+      "secao": "nefro",
+      "lote": null,
+      "arquivo": "src/data/nefro.json",
+      "id": "nefrite_intersticial_aguda",
+      "nome": "Nefrite intersticial aguda",
+      "cid": "",
+      "especialidade": "nefrologia",
+      "novo": false,
+      "sinonimos": [],
+      "farmacos": [],
+      "aviso": "Receita não ratificada."
+    },
+    {
+      "secao": "nefro",
+      "lote": null,
+      "arquivo": "src/data/nefro.json",
+      "id": "necrose_tubular_aguda",
+      "nome": "Necrose tubular aguda",
+      "cid": "",
+      "especialidade": "nefrologia",
+      "novo": false,
+      "sinonimos": [],
+      "farmacos": [],
+      "aviso": "Receita não ratificada."
+    },
+    {
+      "secao": "nefro",
+      "lote": null,
+      "arquivo": "src/data/nefro.json",
+      "id": "lesao_renal_aguda_isquemica",
+      "nome": "Lesão renal aguda isquêmica",
+      "cid": "",
+      "especialidade": "nefrologia",
+      "novo": false,
+      "sinonimos": [],
+      "farmacos": [],
+      "aviso": "Receita não ratificada."
+    },
+    {
+      "secao": "nefro",
+      "lote": null,
+      "arquivo": "src/data/nefro.json",
+      "id": "pielonefrite_aguda",
+      "nome": "Pielonefrite aguda",
+      "cid": "",
+      "especialidade": "nefrologia",
+      "novo": false,
+      "sinonimos": [],
+      "farmacos": [],
+      "aviso": "Receita não ratificada."
+    },
+    {
+      "secao": "nefro",
+      "lote": null,
+      "arquivo": "src/data/nefro.json",
+      "id": "litiase_renal_calcica",
+      "nome": "Litíase renal cálcica",
+      "cid": "",
+      "especialidade": "nefrologia",
+      "novo": false,
+      "sinonimos": [],
+      "farmacos": [],
+      "aviso": "Receita não ratificada."
+    },
+    {
+      "secao": "nefro",
+      "lote": null,
+      "arquivo": "src/data/nefro.json",
+      "id": "doenca_policistica_autossomica_dominante",
+      "nome": "Doença renal policística autossômica dominante",
+      "cid": "",
+      "especialidade": "nefrologia",
+      "novo": false,
+      "sinonimos": [],
+      "farmacos": [],
+      "aviso": "Receita não ratificada."
+    },
+    {
+      "secao": "nefro",
+      "lote": null,
+      "arquivo": "src/data/nefro.json",
+      "id": "estenose_arteria_renal",
+      "nome": "Estenose de artéria renal",
+      "cid": "",
+      "especialidade": "nefrologia",
+      "novo": false,
+      "sinonimos": [],
+      "farmacos": [],
+      "aviso": "Receita não ratificada."
+    },
+    {
+      "secao": "nefro",
+      "lote": null,
+      "arquivo": "src/data/nefro.json",
+      "id": "glomeruloesclerose_segmentar_focal",
+      "nome": "Glomeruloesclerose segmentar e focal",
+      "cid": "",
+      "especialidade": "nefrologia",
+      "novo": false,
+      "sinonimos": [],
+      "farmacos": [],
+      "aviso": "Receita não ratificada."
+    },
+    {
+      "secao": "nefro",
+      "lote": null,
+      "arquivo": "src/data/nefro.json",
+      "id": "nefropatia_diabetica",
+      "nome": "Nefropatia diabética",
+      "cid": "",
+      "especialidade": "nefrologia",
+      "novo": false,
+      "sinonimos": [],
+      "farmacos": [],
+      "aviso": "Receita não ratificada."
+    },
+    {
+      "secao": "nefro",
+      "lote": null,
+      "arquivo": "src/data/nefro.json",
+      "id": "nefroesclerose_hipertensiva",
+      "nome": "Nefroesclerose hipertensiva",
+      "cid": "",
+      "especialidade": "nefrologia",
+      "novo": false,
+      "sinonimos": [],
+      "farmacos": [],
+      "aviso": "Receita não ratificada."
+    },
+    {
+      "secao": "nefro",
+      "lote": null,
+      "arquivo": "src/data/nefro.json",
+      "id": "acidose_tubular_renal",
+      "nome": "Acidose tubular renal",
+      "cid": "",
+      "especialidade": "nefrologia",
+      "novo": false,
+      "sinonimos": [],
+      "farmacos": [],
+      "aviso": "Receita não ratificada."
+    },
+    {
+      "secao": "nefro",
+      "lote": null,
+      "arquivo": "src/data/nefro.json",
+      "id": "sindrome_bartter",
+      "nome": "Síndrome de Bartter",
+      "cid": "",
+      "especialidade": "nefrologia",
+      "novo": false,
+      "sinonimos": [],
+      "farmacos": [],
+      "aviso": "Receita não ratificada."
+    },
+    {
+      "secao": "nefro",
+      "lote": null,
+      "arquivo": "src/data/nefro.json",
+      "id": "sindrome_gitelman",
+      "nome": "Síndrome de Gitelman",
+      "cid": "",
+      "especialidade": "nefrologia",
+      "novo": false,
+      "sinonimos": [],
+      "farmacos": [],
+      "aviso": "Receita não ratificada."
+    },
+    {
+      "secao": "nefro",
+      "lote": null,
+      "arquivo": "src/data/nefro.json",
+      "id": "amiloidose_renal",
+      "nome": "Amiloidose renal",
+      "cid": "",
+      "especialidade": "nefrologia",
+      "novo": false,
+      "sinonimos": [],
+      "farmacos": [],
+      "aviso": "Receita não ratificada."
+    },
+    {
+      "secao": "nefro",
+      "lote": null,
+      "arquivo": "src/data/nefro.json",
+      "id": "rim_mieloma",
+      "nome": "Rim de mieloma (nefropatia por cadeias leves)",
+      "cid": "",
+      "especialidade": "nefrologia",
+      "novo": false,
+      "sinonimos": [],
+      "farmacos": [],
+      "aviso": "Receita não ratificada."
+    },
+    {
+      "secao": "nefro",
+      "lote": null,
+      "arquivo": "src/data/nefro.json",
+      "id": "vasculite_anca",
+      "nome": "Vasculite associada a ANCA com acometimento renal",
+      "cid": "",
+      "especialidade": "nefrologia",
+      "novo": false,
+      "sinonimos": [],
+      "farmacos": [],
+      "aviso": "Receita não ratificada."
+    },
+    {
+      "secao": "nefro",
+      "lote": null,
+      "arquivo": "src/data/nefro.json",
+      "id": "sindrome_hemolitico_uremica",
+      "nome": "Síndrome hemolítico-urêmica",
+      "cid": "",
+      "especialidade": "nefrologia",
+      "novo": false,
+      "sinonimos": [],
+      "farmacos": [],
+      "aviso": "Receita não ratificada."
+    },
+    {
+      "secao": "nefro",
+      "lote": null,
+      "arquivo": "src/data/nefro.json",
+      "id": "glomerulonefrite_pos_estreptococica",
+      "nome": "Glomerulonefrite pós-estreptocócica",
+      "cid": "",
+      "especialidade": "nefrologia",
+      "novo": false,
+      "sinonimos": [],
+      "farmacos": [],
+      "aviso": "Receita não ratificada."
+    },
+    {
+      "secao": "nefro",
+      "lote": null,
+      "arquivo": "src/data/nefro.json",
+      "id": "nefropatia_refluxo",
+      "nome": "Nefropatia de refluxo",
+      "cid": "",
+      "especialidade": "nefrologia",
+      "novo": false,
+      "sinonimos": [],
+      "farmacos": [],
+      "aviso": "Receita não ratificada."
+    },
+    {
+      "secao": "nefro",
+      "lote": null,
+      "arquivo": "src/data/nefro.json",
+      "id": "cistinuria",
+      "nome": "Cistinúria",
+      "cid": "",
+      "especialidade": "nefrologia",
+      "novo": false,
+      "sinonimos": [],
+      "farmacos": [],
+      "aviso": "Receita não ratificada."
+    },
+    {
+      "secao": "nefro",
+      "lote": null,
+      "arquivo": "src/data/nefro.json",
+      "id": "hiperaldosteronismo_primario",
+      "nome": "Hiperaldosteronismo primário",
+      "cid": "",
+      "especialidade": "nefrologia",
+      "novo": false,
+      "sinonimos": [],
+      "farmacos": [],
+      "aviso": "Receita não ratificada."
+    },
+    {
+      "secao": "nefro",
+      "lote": null,
+      "arquivo": "src/data/nefro.json",
+      "id": "diabetes_insipido_nefrogenico",
+      "nome": "Diabetes insípido nefrogênico",
+      "cid": "",
+      "especialidade": "nefrologia",
+      "novo": false,
+      "sinonimos": [],
+      "farmacos": [],
+      "aviso": "Receita não ratificada."
+    },
+    {
+      "secao": "nefro",
+      "lote": null,
+      "arquivo": "src/data/nefro.json",
+      "id": "rabdomiolise_com_lra",
+      "nome": "Rabdomiólise com lesão renal aguda",
+      "cid": "",
+      "especialidade": "nefrologia",
+      "novo": false,
+      "sinonimos": [],
+      "farmacos": [],
+      "aviso": "Receita não ratificada."
+    },
+    {
+      "secao": "nefro",
+      "lote": null,
+      "arquivo": "src/data/nefro.json",
+      "id": "nefropatia_contraste",
+      "nome": "Nefropatia induzida por contraste",
+      "cid": "",
+      "especialidade": "nefrologia",
+      "novo": false,
+      "sinonimos": [],
+      "farmacos": [],
+      "aviso": "Receita não ratificada."
+    },
+    {
+      "secao": "nefro",
+      "lote": null,
+      "arquivo": "src/data/nefro.json",
+      "id": "rejeicao_transplante_renal",
+      "nome": "Rejeição de transplante renal",
+      "cid": "",
+      "especialidade": "nefrologia",
+      "novo": false,
+      "sinonimos": [],
+      "farmacos": [],
+      "aviso": "Receita não ratificada."
+    }
+  ]
+}

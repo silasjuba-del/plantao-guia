@@ -1,0 +1,60 @@
+    "receitas": [
+      {
+        "id": "abs.dreno",
+        "porta": "HOSPITAL",
+        "imprimivel": false,
+        "cenario": "Coleção intra-abdominal.",
+        "linhas": [
+          "Solicitar imagem e drenagem.",
+          "Hemocultura se febre.",
+          "Antibiótico venoso só como ponte até o dreno e a cultura, pelo protocolo da CCIH."
+        ],
+        "duracao": "Definida pela cirurgia",
+        "quantidade": "Sem receita de UBS",
+        "ajustes": "Sem dreno, o antibiótico falha.",
+        "alternativa": "Nenhuma.",
+        "farmacos": [],
+        "confianca": "alta"
+      }
+    ]
+  },
+  {
+    "id": "celulite",
+    "especialidade": "infeccao",
+    "nome": "Celulite e erisipela",
+    "cid": "L03",
+    "sinonimos": [
+      "celulite",
+      "erisipela",
+      "infecção de pele"
+    ],
+    "sintomas": [
+      "Placa quente, dolorosa, vermelha",
+      "Erisipela tem borda nítida e acomete mais a derme"
+    ],
+    "diagnostico": "Clínico. Marcar a borda com caneta. Procurar porta de entrada. Purulenta (abscesso) pede abertura. Necrose, bolha hemorrágica, dor desproporcional e crepitação são emergência cirúrgica.",
+    "foco": "Não purulenta, estável: cefalexina por 5 dias. Rever a marca da borda em 48 horas.",
+    "alarmes": [
+      "Sepse, necrose, mão ou face com progressão rápida, imunossupressão"
+    ],
+    "nao_fazer": [
+      "Não usar antibiótico tópico como tratamento de celulite",
+      "Não alongar para 14 dias se a borda recuou em 5"
+    ],
+    "fontes": [
+      "Rename 2024: cefalexina 500 mg",
+      "IDSA de pele: 5 dias na celulite não complicada que melhora"
+    ],
+    "confianca": "media",
+    "receitas": [
+      {
+        "id": "cel.ubs",
+        "porta": "APS",
+        "imprimivel": true,
+        "cenario": "Celulite não purulenta, estável, sem necrose, adulto não gestante.",
+        "linhas": [
+          "Cefalexina 500 mg: 1 comprimido de 6 em 6 horas, por 5 dias.",
+          "Elevar o membro. Tratar a porta de entrada.",
+          "Retorno em 48 horas com a marca da borda."
+        ],
+        "duracao": "5 dias",

@@ -1,0 +1,60 @@
+        ],
+        "duracao": "Semanal, contínuo com data para reavaliar",
+        "quantidade": "4 comprimidos por mês",
+        "ajustes": "Se não tolerar semanal, alendronato 10 mg pela manhã, no mesmo ritual.",
+        "alternativa": "Cálcio em comprimido só se a comida não alcançar e o cálcio sérico for normal.",
+        "farmacos": [
+          "alendronato"
+        ],
+        "confianca": "alta"
+      }
+    ]
+  },
+  {
+    "id": "obesidade",
+    "especialidade": "endocrinologia",
+    "nome": "Obesidade",
+    "cid": "E66",
+    "sinonimos": [
+      "obesidade",
+      "IMC alto"
+    ],
+    "sintomas": [
+      "IMC ≥ 30, ou ≥ 25 com comorbidade, no critério usual do adulto"
+    ],
+    "diagnostico": "Peso, altura, cintura, pressão, glicemia e lipídios. Procurar causa de ganho rápido: hipotireoidismo, corticoide, edema.",
+    "foco": "Comida e movimento são o tratamento do básico. Não há receita pronta de sibutramina, orlistate ou semaglutida neste elenco: não foram confirmados como item livre do componente básico nesta leitura.",
+    "alarmes": [
+      "Dispneia, apneia grave, IMC muito alto com limitação: avaliar serviço de referência"
+    ],
+    "nao_fazer": [
+      "Não prescrever anfetamina nem hormônio tireoidiano para emagrecer"
+    ],
+    "fontes": [
+      "SBD: perda de 5 a 7% do peso na prevenção do diabetes"
+    ],
+    "confianca": "alta",
+    "receitas": [
+      {
+        "id": "obes.vida",
+        "porta": "APS",
+        "imprimivel": false,
+        "cenario": "Obesidade sem descompensação.",
+        "linhas": [
+          "Meta inicial: perder 5 a 7% do peso em meses, não em semanas.",
+          "150 minutos de atividade por semana, conforme a junta permitir.",
+          "Sem fármaco nesta minuta."
+        ],
+        "duracao": "Contínuo",
+        "quantidade": "Sem receita",
+        "ajustes": "Fármaco de obesidade só se um PCDT vigente o entregar. Conferir antes.",
+        "alternativa": "Nenhuma.",
+        "farmacos": [],
+        "confianca": "alta"
+      }
+    ]
+  },
+  {
+    "id": "siadh",
+    "especialidade": "endocrinologia",
+    "nome": "SIADH",

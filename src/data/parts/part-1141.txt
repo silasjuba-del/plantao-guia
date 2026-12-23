@@ -1,0 +1,60 @@
+        "confianca": "media"
+      }
+    ]
+  },
+  {
+    "id": "dislipidemia",
+    "especialidade": "endocrinologia",
+    "nome": "Dislipidemia",
+    "cid": "E78",
+    "sinonimos": [
+      "colesterol",
+      "LDL",
+      "triglicerídeo"
+    ],
+    "sintomas": [
+      "Sem sintoma até o evento",
+      "Xantoma é tardio e raro"
+    ],
+    "diagnostico": "Perfil lipídico em jejum quando se vai decidir estatina. O alvo depende do risco, não de um número único para todo mundo. Prevenção secundária (infarto, AVC, revascularização) tem prioridade.",
+    "foco": "No componente básico a estatina disponível de rotina é a sinvastatina, à noite, 20 a 40 mg. Atorvastatina 40 ou 80 mg, que é alta intensidade, está no componente especializado e não se imprime como básico.",
+    "alarmes": [
+      "Dor muscular intensa com urina escura: suspender e dosar CK"
+    ],
+    "nao_fazer": [
+      "Não usar estatina na gestação",
+      "Não prometer atorvastatina do básico"
+    ],
+    "fontes": [
+      "Rename 2024: atorvastatina no especializado. Sinvastatina 10, 20 e 40 mg no elenco básico habitual."
+    ],
+    "confianca": "media",
+    "receitas": [
+      {
+        "id": "lip.sinva",
+        "porta": "APS",
+        "imprimivel": true,
+        "cenario": "Adulto com indicação de estatina, sem gestação, sem hepatopatia ativa.",
+        "linhas": [
+          "Sinvastatina 20 mg: 1 comprimido à noite.",
+          "Se prevenção secundária e a sinvastatina for a única opção do básico, usar 40 mg à noite e registrar que a alta intensidade depende do componente especializado.",
+          "Transaminase se houver sintoma hepático. CK se houver dor muscular."
+        ],
+        "duracao": "Contínuo",
+        "quantidade": "30 comprimidos",
+        "ajustes": "Não associar a fibrato de rotina.",
+        "alternativa": "Atorvastatina só pelo fluxo do especializado.",
+        "farmacos": [
+          "sinvastatina"
+        ],
+        "confianca": "media"
+      }
+    ]
+  },
+  {
+    "id": "sm",
+    "especialidade": "endocrinologia",
+    "nome": "Síndrome metabólica",
+    "cid": "E88.81",
+    "sinonimos": [
+      "síndrome metabólica",

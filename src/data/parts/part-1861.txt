@@ -1,0 +1,60 @@
+      "Não renovar IBP por um ano sem reavaliar"
+    ],
+    "fontes": [
+      "Rename 2024: omeprazol 20 mg cápsula no básico"
+    ],
+    "confianca": "alta",
+    "receitas": [
+      {
+        "id": "drge.ibp",
+        "porta": "APS",
+        "imprimivel": true,
+        "cenario": "Azia típica, sem alarme, adulto não gestante.",
+        "linhas": [
+          "Omeprazol 20 mg: 1 cápsula pela manhã, em jejum, 30 minutos antes do café, por 4 semanas.",
+          "Elevar a cabeceira. Não deitar nas 2 horas depois de comer.",
+          "Se sumir, suspender. Se voltar ou não ceder, reavaliar antes de alongar até 8 semanas."
+        ],
+        "duracao": "4 semanas, no máximo 8",
+        "quantidade": "28 cápsulas",
+        "ajustes": "Alarme: endoscopia, não repetir a caixa.",
+        "alternativa": "Omeprazol 10 mg se 20 mg der efeito adverso e o quadro for leve.",
+        "farmacos": [
+          "omeprazol"
+        ],
+        "confianca": "alta"
+      }
+    ]
+  },
+  {
+    "id": "hpylori",
+    "especialidade": "gastroenterologia",
+    "nome": "Helicobacter pylori",
+    "cid": "K29.5",
+    "sinonimos": [
+      "H. pylori",
+      "úlcera",
+      "dispepsia"
+    ],
+    "sintomas": [
+      "Dor epigástrica",
+      "Pode ser achado de endoscopia"
+    ],
+    "diagnostico": "Testar e tratar quando houver indicação (úlcera, dispepsia não investigada conforme o fluxo local). Não tratar todo mundo com azia.",
+    "foco": "Esquema concomitante por 14 dias, com os fármacos do básico: omeprazol, amoxicilina e, se o município tiver, claritromicina e metronidazol. A claritromicina não teve a linha confirmada nesta leitura da Rename. Por isso a receita imprimível usa o que está visto e manda conferir os outros dois antes de imprimir o quádruplo.",
+    "alarmes": [
+      "Hematemese, melena, peritonite: hospital"
+    ],
+    "nao_fazer": [
+      "Não usar esquema de 7 dias",
+      "Não repetir claritromicina se já falhou"
+    ],
+    "fontes": [
+      "Duração de 14 dias é o padrão atual dos esquemas. Rename 2024: omeprazol e amoxicilina no básico."
+    ],
+    "confianca": "media",
+    "receitas": [
+      {
+        "id": "hp.conferir",
+        "porta": "APS",
+        "imprimivel": false,

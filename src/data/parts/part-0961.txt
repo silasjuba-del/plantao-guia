@@ -1,0 +1,60 @@
+    ],
+    "fontes": [
+      "Complicação de otite média: drenagem pode ser necessária"
+    ],
+    "confianca": "alta",
+    "receitas": [
+      {
+        "id": "masto.hosp",
+        "porta": "HOSPITAL",
+        "imprimivel": false,
+        "cenario": "Otomastoidite.",
+        "linhas": [
+          "Encaminhar no mesmo dia ao hospital com otorrino.",
+          "Antibiótico venoso lá, não aqui."
+        ],
+        "duracao": "Hospitalar",
+        "quantidade": "Sem receita",
+        "ajustes": "Paralisia facial ou sinal neurológico é emergência.",
+        "alternativa": "Nenhuma.",
+        "farmacos": [],
+        "confianca": "alta"
+      }
+    ]
+  },
+  {
+    "id": "dm2",
+    "especialidade": "endocrinologia",
+    "nome": "Diabetes mellitus tipo 2",
+    "cid": "E11",
+    "sinonimos": [
+      "DM2",
+      "diabetes",
+      "açúcar alto"
+    ],
+    "sintomas": [
+      "Sede, urina em excesso, emagrecimento, visão turva",
+      "Muitas vezes não há sintoma"
+    ],
+    "diagnostico": "Jejum ≥ 126, ou HbA1c ≥ 6,5 com método padronizado, ou 2 horas no teste oral ≥ 200, ou aleatória ≥ 200 com sintomas. Em quem não tem sintoma, repetir. Rastrear a partir dos 35 anos ou antes se houver obesidade e outro fator. Meta usual: HbA1c ≤ 7%, jejum 80 a 130. Idoso frágil: meta mais folgada, evitar hipoglicemia.",
+    "foco": "Medida de vida em todos. Metformina é a primeira linha, titulada até a maior dose tolerada, com teto renal. Se a HbA1c inicial estiver acima de 7,5%, a SBD aceita já associar sulfonilureia para não perder tempo; a preferida é a gliclazida, não a glibenclamida. Dapagliflozina 10 mg só com critério do componente especializado. Insulina NPH à noite quando o oral otimizado falha ou a glicemia está muito alta.",
+    "alarmes": [
+      "Cetoacidose, vômito, sonolência, glicemia muito alta com desidratação: hospital",
+      "Hipoglicemia com sulfonilureia ou insulina"
+    ],
+    "nao_fazer": [
+      "Não começar glibenclamida em idoso ou DRC",
+      "Não manter metformina se TFG < 30 ou em doença aguda desidratante"
+    ],
+    "fontes": [
+      "SBD 2026, capítulo do DM2 no SUS, citando o PCDT de fevereiro de 2026",
+      "Metformina: máximo 1000 mg/dia se TFG < 45 e suspender se < 30",
+      "NPH: 10 UI ou 0,2 UI/kg à noite, ajuste de 2 a 4 UI",
+      "Gliclazida 30 a 120 mg/dia na tabela da SBD 2024"
+    ],
+    "confianca": "alta",
+    "receitas": [
+      {
+        "id": "dm2.metformina",
+        "porta": "APS",
+        "imprimivel": true,

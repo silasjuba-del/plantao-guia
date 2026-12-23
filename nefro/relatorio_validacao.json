@@ -1,0 +1,217 @@
+{
+  "resumo": {
+    "esperadas": 30,
+    "recebidas": 30,
+    "faltando": [],
+    "duplicadas": [],
+    "aprovadas": 18,
+    "parciais": 12,
+    "reprovadas": 0
+  },
+  "itens": [
+    {
+      "id": "doenca_renal_cronica_3_5",
+      "situacao": "aprovado",
+      "erros": [],
+      "avisos": []
+    },
+    {
+      "id": "nefropatia_iga",
+      "situacao": "aprovado",
+      "erros": [],
+      "avisos": []
+    },
+    {
+      "id": "nefropatia_membranosa",
+      "situacao": "aprovado",
+      "erros": [],
+      "avisos": []
+    },
+    {
+      "id": "sindrome_nefrotica_primaria",
+      "situacao": "parcial",
+      "erros": [],
+      "avisos": [
+        "modelo_receita sem principio ativo"
+      ]
+    },
+    {
+      "id": "nefrite_lupica",
+      "situacao": "aprovado",
+      "erros": [],
+      "avisos": []
+    },
+    {
+      "id": "nefrite_intersticial_aguda",
+      "situacao": "aprovado",
+      "erros": [],
+      "avisos": []
+    },
+    {
+      "id": "necrose_tubular_aguda",
+      "situacao": "parcial",
+      "erros": [],
+      "avisos": [
+        "modelo_receita sem principio ativo"
+      ]
+    },
+    {
+      "id": "lesao_renal_aguda_isquemica",
+      "situacao": "parcial",
+      "erros": [],
+      "avisos": [
+        "modelo_receita sem principio ativo"
+      ]
+    },
+    {
+      "id": "pielonefrite_aguda",
+      "situacao": "aprovado",
+      "erros": [],
+      "avisos": []
+    },
+    {
+      "id": "litiase_renal_calcica",
+      "situacao": "aprovado",
+      "erros": [],
+      "avisos": []
+    },
+    {
+      "id": "doenca_policistica_autossomica_dominante",
+      "situacao": "aprovado",
+      "erros": [],
+      "avisos": []
+    },
+    {
+      "id": "estenose_arteria_renal",
+      "situacao": "parcial",
+      "erros": [],
+      "avisos": [
+        "modelo_receita sem principio ativo"
+      ]
+    },
+    {
+      "id": "glomeruloesclerose_segmentar_focal",
+      "situacao": "aprovado",
+      "erros": [],
+      "avisos": []
+    },
+    {
+      "id": "nefropatia_diabetica",
+      "situacao": "aprovado",
+      "erros": [],
+      "avisos": []
+    },
+    {
+      "id": "nefroesclerose_hipertensiva",
+      "situacao": "parcial",
+      "erros": [],
+      "avisos": [
+        "modelo_receita sem principio ativo"
+      ]
+    },
+    {
+      "id": "acidose_tubular_renal",
+      "situacao": "aprovado",
+      "erros": [],
+      "avisos": []
+    },
+    {
+      "id": "sindrome_bartter",
+      "situacao": "aprovado",
+      "erros": [],
+      "avisos": []
+    },
+    {
+      "id": "sindrome_gitelman",
+      "situacao": "aprovado",
+      "erros": [],
+      "avisos": []
+    },
+    {
+      "id": "amiloidose_renal",
+      "situacao": "parcial",
+      "erros": [],
+      "avisos": [
+        "modelo_receita sem principio ativo"
+      ]
+    },
+    {
+      "id": "rim_mieloma",
+      "situacao": "parcial",
+      "erros": [],
+      "avisos": [
+        "modelo_receita sem principio ativo"
+      ]
+    },
+    {
+      "id": "vasculite_anca",
+      "situacao": "aprovado",
+      "erros": [],
+      "avisos": []
+    },
+    {
+      "id": "sindrome_hemolitico_uremica",
+      "situacao": "aprovado",
+      "erros": [],
+      "avisos": []
+    },
+    {
+      "id": "glomerulonefrite_pos_estreptococica",
+      "situacao": "parcial",
+      "erros": [],
+      "avisos": [
+        "modelo_receita sem principio ativo"
+      ]
+    },
+    {
+      "id": "nefropatia_refluxo",
+      "situacao": "aprovado",
+      "erros": [],
+      "avisos": []
+    },
+    {
+      "id": "cistinuria",
+      "situacao": "aprovado",
+      "erros": [],
+      "avisos": []
+    },
+    {
+      "id": "hiperaldosteronismo_primario",
+      "situacao": "parcial",
+      "erros": [],
+      "avisos": [
+        "modelo_receita sem principio ativo"
+      ]
+    },
+    {
+      "id": "diabetes_insipido_nefrogenico",
+      "situacao": "parcial",
+      "erros": [],
+      "avisos": [
+        "modelo_receita sem principio ativo"
+      ]
+    },
+    {
+      "id": "rabdomiolise_com_lra",
+      "situacao": "parcial",
+      "erros": [],
+      "avisos": [
+        "modelo_receita sem principio ativo"
+      ]
+    },
+    {
+      "id": "nefropatia_contraste",
+      "situacao": "parcial",
+      "erros": [],
+      "avisos": [
+        "modelo_receita sem principio ativo"
+      ]
+    },
+    {
+      "id": "rejeicao_transplante_renal",
+      "situacao": "aprovado",
+      "erros": [],
+      "avisos": []
+    }
+  ]
+}

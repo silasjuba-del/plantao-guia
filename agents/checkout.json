@@ -1,0 +1,54 @@
+{
+  "regra": "Um agente, um worktree. Com status aberto, ninguém declara outro.",
+  "status": "livre",
+  "worktree": null,
+  "agente": null,
+  "branch": null,
+  "desde": null,
+  "parou_em": {
+    "lote": "Lote 17",
+    "fichas": 137,
+    "ultima_ficha": "laquetico",
+    "fonte_drive": "1XWTb-a1Q2JOufXHuCU7SJ2S2hVNmLPQX",
+    "nota": "Doses corrigidas pela bula e pelo protocolo brasileiro. Enviando ao GitHub.",
+    "em": "2026-12-23T07:30:44.705Z",
+    "agente": "grok",
+    "worktree": "principal"
+  },
+  "historico": [
+    {
+      "agente": "grok",
+      "worktree": "principal",
+      "branch": "main",
+      "desde": "2026-12-23T04:52:52.620Z",
+      "ate": "2026-12-23T04:53:53.062Z",
+      "parou_em": {
+        "lote": "Lote 17",
+        "fichas": 137,
+        "ultima_ficha": "laquetico",
+        "fonte_drive": "1XWTb-a1Q2JOufXHuCU7SJ2S2hVNmLPQX",
+        "nota": "Lotes 16 e 17 no app. Índice de busca e trava de um worktree. Repo público silasjuba-del/plantao-guia.",
+        "em": "2026-12-23T04:53:18.133Z",
+        "agente": "grok",
+        "worktree": "principal"
+      }
+    },
+    {
+      "agente": "grok",
+      "worktree": "principal",
+      "branch": "main",
+      "desde": "2026-12-23T07:30:44.668Z",
+      "ate": "2026-12-23T07:31:03.935Z",
+      "parou_em": {
+        "lote": "Lote 17",
+        "fichas": 137,
+        "ultima_ficha": "laquetico",
+        "fonte_drive": "1XWTb-a1Q2JOufXHuCU7SJ2S2hVNmLPQX",
+        "nota": "Doses corrigidas pela bula e pelo protocolo brasileiro. Enviando ao GitHub.",
+        "em": "2026-12-23T07:30:44.705Z",
+        "agente": "grok",
+        "worktree": "principal"
+      }
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+    "receitas": [
+      {
+        "id": "icfer.inicio",
+        "porta": "APS",
+        "imprimivel": true,
+        "cenario": "Adulto compensado, PA sistólica em geral ≥ 100 mmHg, K ≤ 5,0, sem congestão importante no dia.",
+        "linhas": [
+          "Maleato de enalapril 5 mg: 1 comprimido de 12 em 12 horas. Alvo usual 10 mg de 12 em 12 horas, dobrando a cada 2 semanas se a pressão e a creatinina permitirem.",
+          "Carvedilol 3,125 mg: 1 comprimido de 12 em 12 horas. Dobrar a cada 2 semanas até 25 mg de 12 em 12 horas se o peso for menor que 85 kg. Se o peso for 85 kg ou mais, o alvo usual é 50 mg de 12 em 12 horas.",
+          "Espironolactona 25 mg: 1 comprimido pela manhã.",
+          "Dosar potássio e creatinina em 1 semana e a cada aumento de dose."
+        ],
+        "duracao": "Uso contínuo, titulação",
+        "quantidade": "Enalapril 5 mg: 60 comprimidos para 30 dias. Carvedilol 3,125 mg: 60 comprimidos. Espironolactona 25 mg: 30 comprimidos.",
+        "ajustes": "Se a PA estiver baixa, começar só o enalapril em 2,5 mg de 12 em 12 horas (meio comprimido de 5 mg, se a bula do produto permitir) e deixar o carvedilol para a semana seguinte.",
+        "alternativa": "Captopril 6,25 a 12,5 mg de 8 em 8 horas no lugar do enalapril quando se quer efeito mais curto. Não juntar os dois.",
+        "farmacos": [
+          "enalapril",
+          "carvedilol",
+          "espironolactona"
+        ],
+        "confianca": "alta"
+      },
+      {
+        "id": "icfer.congestao",
+        "porta": "APS",
+        "imprimivel": true,
+        "cenario": "Mesmo paciente, agora com edema ou ortopneia, ainda capaz de ir à UBS e sem hipotensão.",
+        "linhas": [
+          "Furosemida 40 mg: 1 comprimido pela manhã, além do esquema de base.",
+          "Pesar-se todo dia. Procurar a unidade se ganhar 2 kg em 3 dias ou se a falta de ar piorar."
+        ],
+        "duracao": "Enquanto houver congestão",
+        "quantidade": "30 comprimidos, reavaliar em 7 dias",
+        "ajustes": "Não usar furosemida se o paciente está seco só para baixar a pressão.",
+        "alternativa": "Se não melhorar em 48 horas ou não conseguir deitar, encaminhar.",
+        "farmacos": [
+          "furosemida"
+        ],
+        "confianca": "media"
+      },
+      {
+        "id": "icfer.dapagliflozina",
+        "porta": "CEAF",
+        "imprimivel": false,
+        "cenario": "Adulto, NYHA II a IV, FEVE ≤ 40%, sintomático, já na terapia padrão. Trâmite do componente especializado.",
+        "linhas": [
+          "Dapagliflozina 10 mg: 1 comprimido pela manhã, se o PCDT e os exames exigidos estiverem completos.",
+          "Esta linha não se imprime como receita do componente básico."
+        ],
+        "duracao": "Contínuo, com renovação do componente especializado",
+        "quantidade": "Conforme a autorização",
+        "ajustes": "Suspender em diarreia, vômito, jejum ou cirurgia. Orientar higiene genital.",
+        "alternativa": "Sacubitril/valsartana não entra nesta minuta: exige saída do IECA por 36 horas e critérios próprios de idade, NYHA e BNP.",
+        "farmacos": [
+          "dapagliflozina"
+        ],
+        "confianca": "alta"
+      }
+    ]

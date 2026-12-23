@@ -1,0 +1,60 @@
+    ],
+    "diagnostico": "Ultrassom. É doença cirúrgica. Antibiótico não substitui a colecistectomia precoce.",
+    "foco": "Encaminhar. Jejum relativo até a avaliação. Antibiótico venoso fica no hospital.",
+    "alarmes": [
+      "Icterícia, hipotensão, confusão: pensar colangite",
+      "Defesa abdominal"
+    ],
+    "nao_fazer": [
+      "Não tratar colecistite aguda só com comprimido em casa"
+    ],
+    "fontes": [
+      "Tóquio e prática cirúrgica: colecistectomia precoce na colecistite calculosa aguda"
+    ],
+    "confianca": "alta",
+    "receitas": [
+      {
+        "id": "cole.hospital",
+        "porta": "HOSPITAL",
+        "imprimivel": false,
+        "cenario": "Colecistite aguda.",
+        "linhas": [
+          "Encaminhar para cirurgia no mesmo dia.",
+          "Não redigir antibiótico oral como tratamento definitivo.",
+          "No hospital, o esquema habitual cobre gram-negativo e anaeróbio, por exemplo ceftriaxona associada a metronidazol, até a fonte ser controlada. A dose do metronidazol venoso depende da apresentação do hospital."
+        ],
+        "duracao": "Até a cirurgia",
+        "quantidade": "Sem receita de UBS",
+        "ajustes": "Ajustar ao protocolo da CCIH.",
+        "alternativa": "Nenhuma.",
+        "farmacos": [
+          "ceftriaxona"
+        ],
+        "confianca": "media"
+      }
+    ]
+  },
+  {
+    "id": "abscesso_abd",
+    "especialidade": "infeccao",
+    "nome": "Abscesso abdominal",
+    "cid": "K65",
+    "sinonimos": [
+      "abscesso abdominal",
+      "coleção"
+    ],
+    "sintomas": [
+      "Febre, dor abdominal, massa, íleo"
+    ],
+    "diagnostico": "Imagem. Coleção que comporta dreno não cura com antibiótico isolado.",
+    "foco": "Drenagem percutânea ou cirúrgica mais antibiótico depois da cultura. UBS não trata.",
+    "alarmes": [
+      "Sepse, peritonite"
+    ],
+    "nao_fazer": [
+      "Não prescrever antibiótico oral por 14 dias no lugar do dreno"
+    ],
+    "fontes": [
+      "Controle da fonte é o tratamento"
+    ],
+    "confianca": "alta",

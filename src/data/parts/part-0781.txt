@@ -1,0 +1,60 @@
+    ],
+    "nao_fazer": [
+      "Não iniciar antibiótico oral na UBS antes das hemoculturas se a suspeita for forte e a transferência for imediata"
+    ],
+    "fontes": [
+      "Duke e antibioticoterapia dirigida"
+    ],
+    "confianca": "alta",
+    "receitas": [
+      {
+        "id": "endo.internar",
+        "porta": "HOSPITAL",
+        "imprimivel": false,
+        "cenario": "Suspeita de endocardite.",
+        "linhas": [
+          "Internar. Três pares de hemocultura. Ecocardiograma.",
+          "Avisar a infectologia. Não há receita oral."
+        ],
+        "duracao": "Semanas, venoso, dirigido",
+        "quantidade": "Sem receita",
+        "ajustes": "Prótese e valva nativa não usam o mesmo esquema.",
+        "alternativa": "Nenhuma.",
+        "farmacos": [],
+        "confianca": "alta"
+      }
+    ]
+  },
+  {
+    "id": "fistula",
+    "especialidade": "infeccao",
+    "nome": "Fístula com queixa vaginal",
+    "cid": "N82",
+    "sinonimos": [
+      "fístula retovaginal",
+      "vaginite por fístula",
+      "perda de fezes pela vagina"
+    ],
+    "sintomas": [
+      "Saída de gases ou fezes pela vagina, corrimento fétido, infecção urinária de repetição"
+    ],
+    "diagnostico": "Não é vaginite. Examinar e pensar em fístula retovaginal ou enterovaginal, muitas vezes pós-operatória, obstétrica, actínica ou por doença de Crohn ou tumor.",
+    "foco": "A fístula fecha com correção da causa, não com creme. Antibiótico só se houver celulite ou abscesso. Encaminhar à cirurgia ou à ginecologia. Proteger a pele. Não prescrever metronidazol tópico como tratamento.",
+    "alarmes": [
+      "Abscesso, sepse, obstrução"
+    ],
+    "nao_fazer": [
+      "Não rotular como vaginose e dispensar"
+    ],
+    "fontes": [
+      "A via de tratamento é o fechamento ou a derivação do trânsito, conforme a cirurgia"
+    ],
+    "confianca": "alta",
+    "receitas": [
+      {
+        "id": "fistula.enc",
+        "porta": "ENCAMINHAMENTO",
+        "imprimivel": false,
+        "cenario": "Suspeita de fístula.",
+        "linhas": [
+          "Exame especular e toque. Não presumir vaginite.",

@@ -1,0 +1,60 @@
+        "porta": "APS",
+        "imprimivel": true,
+        "cenario": "Diagnóstico já feito pelo nefrologista, estável, K normal.",
+        "linhas": [
+          "Losartana potássica 50 mg: 1 comprimido pela manhã, se o potássio permitir.",
+          "Furosemida 40 mg pela manhã se houver edema, com peso diário.",
+          "Manter o retorno com o nefrologista. Sem imunossupressor nesta receita."
+        ],
+        "duracao": "Até a revisão do especialista",
+        "quantidade": "30 comprimidos de losartana",
+        "ajustes": "Dosar K e creatinina.",
+        "alternativa": "Albumina muito baixa: discutir anticoagulação com quem acompanha, não iniciar varfarina sozinho nesta ficha.",
+        "farmacos": [
+          "losartana",
+          "furosemida"
+        ],
+        "confianca": "media"
+      }
+    ]
+  },
+  {
+    "id": "uh",
+    "especialidade": "nefrologia",
+    "nome": "Ureterohidronefrose",
+    "cid": "N13.3",
+    "sinonimos": [
+      "hidronefrose",
+      "rim inchado",
+      "obstrução ureteral"
+    ],
+    "sintomas": [
+      "Dor lombar, queda da urina, febre se infectar"
+    ],
+    "diagnostico": "Ultrassom ou tomografia. Rim único, rim transplantado, creatinina em alta, dor incoercível ou febre com obstrução são urgência de descompressão.",
+    "foco": "Descomprimir com cateter duplo J ou nefrostomia. Antibiótico não desobstrui. Se houver infecção, o antibiótico vem junto com a descompressão, no hospital.",
+    "alarmes": [
+      "Febre com obstrução, anúria, rim único"
+    ],
+    "nao_fazer": [
+      "Não tratar cólica obstrutiva infectada com comprimido"
+    ],
+    "fontes": [
+      "Descompressão é o tratamento da obstrução complicada"
+    ],
+    "confianca": "alta",
+    "receitas": [
+      {
+        "id": "uh.descomprimir",
+        "porta": "HOSPITAL",
+        "imprimivel": false,
+        "cenario": "Hidronefrose obstrutiva.",
+        "linhas": [
+          "Imagem e creatinina.",
+          "Se infectada, rim único ou IRA: urologia no mesmo dia para duplo J ou nefrostomia.",
+          "Analgesia com paracetamol enquanto encaminha, se não houver contraindicação. Sem antibiótico oral como tratamento."
+        ],
+        "duracao": "Até descomprimir",
+        "quantidade": "Sem receita de antibiótico",
+        "ajustes": "Cólica simples sem febre e com rim contralateral bom pode seguir o fluxo da urologia do serviço, ainda sem esta receita.",
+        "alternativa": "Nenhuma.",

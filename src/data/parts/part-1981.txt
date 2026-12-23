@@ -1,0 +1,60 @@
+      }
+    ]
+  },
+  {
+    "id": "constipacao",
+    "especialidade": "gastroenterologia",
+    "nome": "Constipação",
+    "cid": "K59.0",
+    "sinonimos": [
+      "intestino preso",
+      "constipação"
+    ],
+    "sintomas": [
+      "Esforço, fezes duras, menos de três evacuações por semana"
+    ],
+    "diagnostico": "Funcional depois de afastar alarme: sangue, anemia, emagrecimento, início depois dos 50 anos sem rastreamento.",
+    "foco": "Fibra e água conforme o coração e o rim permitirem. Óleo mineral consta do básico, mas não é a melhor escolha crônica (aspiração, perda de vitaminas). Usar por curto prazo se for o que existe, nunca deitado.",
+    "alarmes": [
+      "Parada com vômito e distensão: obstrução",
+      "Sangue"
+    ],
+    "nao_fazer": [
+      "Não usar óleo mineral deitado nem por meses"
+    ],
+    "fontes": [
+      "Rename 2024: óleo mineral no básico"
+    ],
+    "confianca": "media",
+    "receitas": [
+      {
+        "id": "constipa.oleo",
+        "porta": "APS",
+        "imprimivel": true,
+        "cenario": "Constipação sem alarme, adulto que deglute bem, sem refluxo grave.",
+        "linhas": [
+          "Óleo mineral: uma colher de sopa à noite, por no máximo 7 dias, sentado, nunca deitado.",
+          "Aumentar fibra na comida.",
+          "Se não resolver ou se houver alarme, investigar. Não renovar o óleo."
+        ],
+        "duracao": "Até 7 dias",
+        "quantidade": "Frasco pequeno",
+        "ajustes": "Risco de aspiração no idoso e em quem tem refluxo. Nesses, não usar.",
+        "alternativa": "Se o município tiver polietilenoglicol, preferir. Não fixo dose porque não vi a apresentação.",
+        "farmacos": [],
+        "confianca": "baixa"
+      }
+    ]
+  },
+  {
+    "id": "pancreatite",
+    "especialidade": "gastroenterologia",
+    "nome": "Pancreatite aguda",
+    "cid": "K85",
+    "sinonimos": [
+      "pancreatite"
+    ],
+    "sintomas": [
+      "Dor epigástrica em faixa, vômito"
+    ],
+    "diagnostico": "Dor mais lipase ou amilase em geral três vezes o limite. Causas frequentes: pedra e álcool. Gravidade pelo exame, não só pela enzima.",

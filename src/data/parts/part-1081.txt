@@ -1,0 +1,60 @@
+        "linhas": [
+          "Dapagliflozina 10 mg: 1 comprimido pela manhã, só depois de cumprir o critério escrito no PCDT.",
+          "Não substitui a metformina por conta própria."
+        ],
+        "duracao": "Conforme a autorização",
+        "quantidade": "Não é receita do básico",
+        "ajustes": "Parar em doença aguda. Orientar infecção genital e cetoacidose.",
+        "alternativa": "Ler o quadro de elegibilidade da SBD 2026 antes de prometer o fármaco.",
+        "farmacos": [
+          "dapagliflozina"
+        ],
+        "confianca": "alta"
+      }
+    ]
+  },
+  {
+    "id": "hipotireoidismo",
+    "especialidade": "endocrinologia",
+    "nome": "Hipotireoidismo",
+    "cid": "E03.9",
+    "sinonimos": [
+      "tireoide baixa",
+      "hipotireoidismo",
+      "TSH alto"
+    ],
+    "sintomas": [
+      "Cansaço, frio, pele seca, constipação, ganho de peso",
+      "Pode ser só laboratorial"
+    ],
+    "diagnostico": "TSH elevado com T4 livre baixo confirma o franco. TSH alto com T4 livre normal é subclínico: tratar se TSH em geral ≥ 10, se houver sintoma, gestação ou tentativa de engravidar. Confirmar em segunda amostra se não houver sintoma.",
+    "foco": "Levotiroxina em jejum. Adulto jovem e saudável: cerca de 1,6 mcg/kg/dia. Idoso ou coronariopata: 12,5 a 25 mcg e subir devagar. Novo TSH em 6 a 8 semanas. Não ajustar antes disso.",
+    "alarmes": [
+      "Mixedema, bradicardia extrema, hipotermia: hospital"
+    ],
+    "nao_fazer": [
+      "Não tomar junto com cálcio, ferro ou café",
+      "Não subir a dose toda semana"
+    ],
+    "fontes": [
+      "Prática de reposição com levotiroxina. Apresentações de 12,5 a 100 mcg constam de elenco do básico."
+    ],
+    "confianca": "media",
+    "receitas": [
+      {
+        "id": "hipot.adulto",
+        "porta": "APS",
+        "imprimivel": true,
+        "cenario": "Hipotireoidismo franco, adulto com menos de 60 anos, sem coronariopatia conhecida, não gestante.",
+        "linhas": [
+          "Levotiroxina sódica: dose inicial próxima de 1,6 mcg por kg, arredondada para a apresentação que existe (25, 50 ou 100 mcg).",
+          "1 comprimido em jejum, com água, 30 a 60 minutos antes do café.",
+          "TSH em 6 a 8 semanas. Não mudar a dose antes."
+        ],
+        "duracao": "Contínuo",
+        "quantidade": "30 comprimidos da apresentação escolhida",
+        "ajustes": "Se 60 anos ou mais, ou angina prévia: começar com 25 mcg, ou 12,5 mcg se houver apresentação, e subir a cada 6 a 8 semanas.",
+        "alternativa": "Separar 4 horas de cálcio, ferro e omeprazol.",
+        "farmacos": [
+          "levotiroxina"
+        ],

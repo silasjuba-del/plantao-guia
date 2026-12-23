@@ -1,0 +1,60 @@
+      "resistência insulínica"
+    ],
+    "sintomas": [
+      "Cintura aumentada, pressão alta, glicemia ou triglicerídeo altos, HDL baixo"
+    ],
+    "diagnostico": "Três ou mais componentes, conforme o critério adotado pelo serviço. Não é uma doença com um comprimido próprio.",
+    "foco": "Tratar cada componente com a ficha correspondente e mudar comida e movimento. Perda de 5 a 7% do peso quando houver sobrepeso.",
+    "alarmes": [
+      "Evento cardiovascular agudo"
+    ],
+    "nao_fazer": [
+      "Não criar uma receita única de síndrome metabólica"
+    ],
+    "fontes": [
+      "SBD 2026: estilo de vida é a base da prevenção do diabetes"
+    ],
+    "confianca": "alta",
+    "receitas": [
+      {
+        "id": "sm.base",
+        "porta": "APS",
+        "imprimivel": false,
+        "cenario": "Síndrome metabólica sem descompensação.",
+        "linhas": [
+          "Caminhada progressiva até 150 minutos por semana.",
+          "Comida com menos ultraprocessado. Não há fármaco desta ficha.",
+          "Abrir as fichas de HAS, DM2 e dislipidemia se cada uma estiver presente."
+        ],
+        "duracao": "Contínuo",
+        "quantidade": "Sem receita própria",
+        "ajustes": "Metformina na prevenção do diabetes só nas situações da SBD, não para todo mundo.",
+        "alternativa": "Nenhuma.",
+        "farmacos": [],
+        "confianca": "alta"
+      }
+    ]
+  },
+  {
+    "id": "vitd",
+    "especialidade": "endocrinologia",
+    "nome": "Deficiência de vitamina D",
+    "cid": "E55",
+    "sinonimos": [
+      "vitamina D baixa",
+      "25-OH"
+    ],
+    "sintomas": [
+      "Em geral sem sintoma",
+      "Dor óssea e fraqueza se a falta for grande"
+    ],
+    "diagnostico": "25-hidroxivitamina D. Abaixo de 20 ng/mL é deficiência na maioria dos consensos. Não dosar em todo mundo sem indicação: osteoporose, queda, má absorção, DRC, idoso institucionalizado, sintoma.",
+    "foco": "Repor colecalciferol e manter. Não fixo ataque de 50.000 UI porque essa apresentação não foi confirmada na Rename nesta leitura. Usar a apresentação que o município dispensa e a dose de manutenção de 800 a 2.000 UI por dia depois da reposição.",
+    "alarmes": [
+      "Cálcio muito baixo com tetania: hospital"
+    ],
+    "nao_fazer": [
+      "Não empilhar cálcio e vitamina D sem olhar o cálcio sérico na DRC"
+    ],
+    "fontes": [
+      "Limiar de 20 ng/mL é o mais usado para deficiência. Apresentação do SUS a conferir no município."

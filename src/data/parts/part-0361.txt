@@ -1,0 +1,60 @@
+  },
+  {
+    "id": "crise_has",
+    "especialidade": "cardiologia",
+    "nome": "Crise hipertensiva",
+    "cid": "I16",
+    "sinonimos": [
+      "urgência hipertensiva",
+      "emergência hipertensiva",
+      "pressão muito alta"
+    ],
+    "sintomas": [
+      "PA muito alta com ou sem dor no peito, falta de ar, déficit, rebaixamento"
+    ],
+    "diagnostico": "Emergência é PA em geral ≥ 180/120 com lesão aguda de órgão. Urgência é o número alto sem essa lesão. O número sozinho não manda baixar a pressão em minutos.",
+    "foco": "Emergência vai ao hospital, com queda controlada. Urgência sem lesão: ambiente calmo, retomar o anti-hipertensivo que o paciente já usa, observar e marcar retorno breve. Não há nifedipina de cápsula para morder.",
+    "alarmes": [
+      "Dor torácica, déficit, dispneia, eclâmpsia, dissecção"
+    ],
+    "nao_fazer": [
+      "Não usar nifedipina de ação rápida",
+      "Não baixar a PA à força em AVC sem protocolo de UTI"
+    ],
+    "fontes": [
+      "Diretriz Brasileira de Hipertensão Arterial 2025"
+    ],
+    "confianca": "alta",
+    "receitas": [
+      {
+        "id": "crise.urgencia",
+        "porta": "APS",
+        "imprimivel": false,
+        "cenario": "PA alta, exame sem lesão aguda, paciente conhecido e já medicado.",
+        "linhas": [
+          "Repetir a medida após 15 minutos, sentado, com manguito certo.",
+          "Se confirmar e não houver lesão, retomar a medicação habitual que ele deixou de tomar e observar.",
+          "Retorno em 24 a 72 horas. Se surgir dor, falta de ar ou déficit, hospital."
+        ],
+        "duracao": "Observação curta",
+        "quantidade": "Sem fármaco novo de ação rápida",
+        "ajustes": "Captopril pode ser usado por quem já tem protocolo local escrito. Não fixo dose aqui.",
+        "alternativa": "Nenhuma cápsula sublingual.",
+        "farmacos": [],
+        "confianca": "alta"
+      }
+    ]
+  },
+  {
+    "id": "pac",
+    "especialidade": "infeccao",
+    "nome": "Pneumonia adquirida na comunidade",
+    "cid": "J18",
+    "sinonimos": [
+      "PAC",
+      "pneumonia",
+      "pulmão"
+    ],
+    "sintomas": [
+      "Tosse, febre, escarro, dor pleurítica, falta de ar",
+      "Confusão no idoso"

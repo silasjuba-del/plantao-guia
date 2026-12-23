@@ -1,0 +1,60 @@
+    "nome": "Empiema pleural",
+    "cid": "J86",
+    "sinonimos": [
+      "empiema",
+      "pus no peito"
+    ],
+    "sintomas": [
+      "Pneumonia que não melhora, febre persistente, derrame"
+    ],
+    "diagnostico": "Toracocentese. Pus, pH baixo ou germe no líquido é empiema. Derrame parapneumônico simples não é empiema.",
+    "foco": "Dreno pleural mais antibiótico. Antibiótico sem dreno não trata empiema.",
+    "alarmes": [
+      "Desconforto respiratório, sepse"
+    ],
+    "nao_fazer": [
+      "Não puncionar e mandar para casa",
+      "Não tratar como pneumonia oral"
+    ],
+    "fontes": [
+      "Drenagem é obrigatória no empiema"
+    ],
+    "confianca": "alta",
+    "receitas": [
+      {
+        "id": "empiema.dreno",
+        "porta": "HOSPITAL",
+        "imprimivel": false,
+        "cenario": "Empiema.",
+        "linhas": [
+          "Internar. Dreno. Cultura do líquido.",
+          "Antibiótico venoso cobrindo coco e anaeróbio, pelo protocolo, até o controle da fonte. A duração segue a cirurgia e a melhora, não um número fixo de comprimidos."
+        ],
+        "duracao": "Hospitalar",
+        "quantidade": "Sem receita",
+        "ajustes": "Sem dreno não há tratamento.",
+        "alternativa": "Nenhuma.",
+        "farmacos": [],
+        "confianca": "alta"
+      }
+    ]
+  },
+  {
+    "id": "otomastoidite",
+    "especialidade": "infeccao",
+    "nome": "Otomastoidite",
+    "cid": "H70",
+    "sinonimos": [
+      "mastoidite",
+      "otomastoidite"
+    ],
+    "sintomas": [
+      "Otalgia, febre, abaulamento retroauricular, orelha deslocada para a frente, depois de otite"
+    ],
+    "diagnostico": "Clínico. Tomografia se dúvida ou complicação. É urgência otorrinolaringológica, com risco de abscesso e de complicação intracraniana.",
+    "foco": "Hospital, antibiótico venoso e avaliação do otorrino no mesmo dia. Não tratar como otite com comprimido.",
+    "alarmes": [
+      "Cefaleia intensa, rigidez, paralisia facial, confusão"
+    ],
+    "nao_fazer": [
+      "Não dar amoxicilina e marcar retorno em uma semana"

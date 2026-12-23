@@ -1,0 +1,60 @@
+          "Encaminhar para quem opera fístula. Cuidado de pele com barreira.",
+          "Metronidazol não fecha fístula."
+        ],
+        "duracao": "Até a avaliação cirúrgica",
+        "quantidade": "Sem antibiótico empírico",
+        "ajustes": "Se houver coleção, vale a ficha de abscesso.",
+        "alternativa": "Nenhuma.",
+        "farmacos": [],
+        "confianca": "alta"
+      }
+    ]
+  },
+  {
+    "id": "colangite",
+    "especialidade": "infeccao",
+    "nome": "Colangite aguda",
+    "cid": "K83.0",
+    "sinonimos": [
+      "colangite",
+      "via biliar infectada"
+    ],
+    "sintomas": [
+      "Dor no hipocôndrio direito, febre, icterícia. Hipotensão e confusão marcam o quadro grave."
+    ],
+    "diagnostico": "Tríade de Charcot não está sempre completa. Gravidade pelos critérios de Tóquio. A fonte é a obstrução da via biliar.",
+    "foco": "Antibiótico venoso e descompressão da via biliar. Não há receita oral definitiva.",
+    "alarmes": [
+      "Hipotensão, confusão, falência de órgão"
+    ],
+    "nao_fazer": [
+      "Não tratar icterícia febril com comprimido em casa"
+    ],
+    "fontes": [
+      "Critérios de Tóquio: antibiótico mais drenagem"
+    ],
+    "confianca": "alta",
+    "receitas": [
+      {
+        "id": "colangite.hosp",
+        "porta": "HOSPITAL",
+        "imprimivel": false,
+        "cenario": "Colangite.",
+        "linhas": [
+          "Hospital no mesmo dia. Hemocultura. Antibiótico venoso que cubra gram-negativo e anaeróbio, pelo protocolo local.",
+          "Descompressão por CPRE ou alternativa se a resposta não for imediata ou se o grau for moderado ou grave."
+        ],
+        "duracao": "Até drenar",
+        "quantidade": "Sem receita de UBS",
+        "ajustes": "A dose não se fixa sem o protocolo da CCIH.",
+        "alternativa": "Nenhuma.",
+        "farmacos": [
+          "ceftriaxona"
+        ],
+        "confianca": "media"
+      }
+    ]
+  },
+  {
+    "id": "empiema",
+    "especialidade": "infeccao",

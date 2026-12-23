@@ -1,0 +1,2 @@
+#!/bin/sh
+node scripts/agent-checkout.mjs verificar

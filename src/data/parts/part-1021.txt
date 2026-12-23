@@ -1,0 +1,60 @@
+        "cenario": "DM2 recém-confirmado, TFG ≥ 45, sem doença aguda, não gestante.",
+        "linhas": [
+          "Cloridrato de metformina 500 mg: 1 comprimido no jantar por 7 dias.",
+          "Se tolerar, 1 comprimido no almoço e 1 no jantar.",
+          "Se a meta não vier, titular até 850 mg de 12 em 12 horas, sem passar de 2 g por dia no total e sem passar de 1000 mg por dia se a TFG estiver entre 30 e 44. Suspender se a TFG for menor que 30.",
+          "HbA1c em 3 meses."
+        ],
+        "duracao": "Contínuo",
+        "quantidade": "Começar com 30 comprimidos de 500 mg e reavaliar a titulação",
+        "ajustes": "Orientar a parar a metformina se houver vômito, diarreia intensa ou contraste.",
+        "alternativa": "Se não tolerar nem 500 mg, não insistir. A apresentação de liberação prolongada da Farmácia Popular pode ser tentada se existir.",
+        "farmacos": [
+          "metformina"
+        ],
+        "confianca": "alta"
+      },
+      {
+        "id": "dm2.su",
+        "porta": "APS",
+        "imprimivel": true,
+        "cenario": "Metformina já na maior dose tolerada e HbA1c ainda acima da meta. Ou HbA1c inicial acima de 7,5%, junto com a metformina.",
+        "linhas": [
+          "Gliclazida 30 mg: 1 comprimido pela manhã, junto com a metformina.",
+          "Pode subir até 120 mg por dia conforme a resposta, em geral a cada 4 semanas.",
+          "Orientar hipoglicemia: tremor, suor, fome. Tomar açúcar e procurar a unidade se repetir."
+        ],
+        "duracao": "Reavaliar em 4 a 12 semanas",
+        "quantidade": "30 comprimidos de 30 mg",
+        "ajustes": "Não usar glibenclamida se o paciente for idoso ou tiver DRC.",
+        "alternativa": "Glibenclamida 2,5 a 5 mg pela manhã só se a gliclazida não existir e o paciente for jovem, com função renal boa. Teto citado: 20 mg/dia.",
+        "farmacos": [
+          "gliclazida"
+        ],
+        "confianca": "alta"
+      },
+      {
+        "id": "dm2.insulina",
+        "porta": "APS",
+        "imprimivel": true,
+        "cenario": "Oral otimizado sem meta, ou glicemia de jejum persistentemente alta, paciente capaz de aplicar e reconhecer hipoglicemia.",
+        "linhas": [
+          "Insulina humana NPH 100 UI/mL: 10 unidades por via subcutânea à noite, ou 0,2 UI por kg se o prescritor preferir calcular pelo peso.",
+          "Medir a glicemia de jejum. Ajustar 2 a 4 unidades a cada poucos dias até o jejum entrar na meta, sem hipoglicemia.",
+          "Manter a metformina se a TFG permitir."
+        ],
+        "duracao": "Contínuo, com ajuste",
+        "quantidade": "Frasco ou tubete conforme a farmácia, mais seringas ou agulhas",
+        "ajustes": "Não iniciar sem alguém que saiba aplicar e sem orientação de hipoglicemia.",
+        "alternativa": "A insulina regular entra depois, se o pós-prandial seguir alto com a NPH já ajustada. Não escrever as duas no primeiro dia.",
+        "farmacos": [
+          "insulina_nph",
+          "metformina"
+        ],
+        "confianca": "alta"
+      },
+      {
+        "id": "dm2.dapa",
+        "porta": "CEAF",
+        "imprimivel": false,
+        "cenario": "Critério do componente especializado ou da Farmácia Popular, conforme a faixa etária e o risco cardiovascular ou renal do PCDT.",

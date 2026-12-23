@@ -1,0 +1,60 @@
+    ],
+    "nao_fazer": [
+      "Não associar IECA e BRA",
+      "Não usar AINE"
+    ],
+    "fontes": [
+      "PCDT de estratégias para atenuar a progressão da DRC, 2024, citado pela SBD",
+      "Diretriz Brasileira de Hipertensão 2025"
+    ],
+    "confianca": "alta",
+    "receitas": [
+      {
+        "id": "drc.ieca",
+        "porta": "APS",
+        "imprimivel": true,
+        "cenario": "DRC com albumina na urina, K normal, não gestante, sem estenose bilateral.",
+        "linhas": [
+          "Losartana potássica 50 mg: 1 comprimido pela manhã.",
+          "Dosar creatinina e potássio em 1 a 2 semanas. Uma subida pequena da creatinina pode ser esperada. Subida grande ou K alto manda reduzir ou suspender.",
+          "Parar anti-inflamatório."
+        ],
+        "duracao": "Contínuo",
+        "quantidade": "30 comprimidos",
+        "ajustes": "Se tosse, enalapril não é a troca: tosse é de IECA. Aqui o fármaco já é BRA.",
+        "alternativa": "Dapagliflozina 10 mg só pelo PCDT, se idade e TFG ou albuminúria estiverem na regra.",
+        "farmacos": [
+          "losartana"
+        ],
+        "confianca": "alta"
+      }
+    ]
+  },
+  {
+    "id": "ira",
+    "especialidade": "nefrologia",
+    "nome": "Injúria renal aguda",
+    "cid": "N17",
+    "sinonimos": [
+      "IRA",
+      "creatinina subiu",
+      "rim agudo"
+    ],
+    "sintomas": [
+      "Queda da urina, edema, ou só o laboratório"
+    ],
+    "diagnostico": "KDIGO: creatinina sobe 0,3 mg/dL em 48 horas, ou 1,5 vez o basal em 7 dias, ou urina < 0,5 mL/kg/h por 6 horas. Separar pré-renal, renal e pós-renal. Ultrassom se houver suspeita de obstrução.",
+    "foco": "Suspender AINE, IECA, BRA, diurético e metformina na doença aguda. Volume se estiver seco. Não usar dopamina. Não usar diurético para 'fazer o rim funcionar'. Obstrução infectada é urgência urológica.",
+    "alarmes": [
+      "K alto, edema de pulmão, anúria, sepse"
+    ],
+    "nao_fazer": [
+      "Não prescrever soro fixo sem examinar o volume",
+      "Não repor potássio na oligúria"
+    ],
+    "fontes": [
+      "KDIGO de injúria renal aguda"
+    ],
+    "confianca": "alta",
+    "receitas": [
+      {

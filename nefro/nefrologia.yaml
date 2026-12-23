@@ -1,0 +1,266 @@
+metadados:
+  especialidade: nefrologia
+  versao_prompt: 1.0.0
+  data: '2026-12-17'
+  total_doencas: 30
+  modo_estrito: true
+doencas:
+- id: doenca_renal_cronica_3_5
+  nome: Doença renal crônica estágios 3 a 5
+- id: nefropatia_iga
+  nome: Nefropatia por IgA (doença de Berger)
+- id: nefropatia_membranosa
+  nome: Nefropatia membranosa
+- id: sindrome_nefrotica_primaria
+  nome: Síndrome nefrótica primária
+- id: nefrite_lupica
+  nome: Nefrite lúpica
+- id: nefrite_intersticial_aguda
+  nome: Nefrite intersticial aguda
+- id: necrose_tubular_aguda
+  nome: Necrose tubular aguda
+- id: lesao_renal_aguda_isquemica
+  nome: Lesão renal aguda isquêmica
+- id: pielonefrite_aguda
+  nome: Pielonefrite aguda
+- id: litiase_renal_calcica
+  nome: Litíase renal cálcica
+- id: doenca_policistica_autossomica_dominante
+  nome: Doença renal policística autossômica dominante
+- id: estenose_arteria_renal
+  nome: Estenose de artéria renal
+- id: glomeruloesclerose_segmentar_focal
+  nome: Glomeruloesclerose segmentar e focal
+- id: nefropatia_diabetica
+  nome: Nefropatia diabética
+- id: nefroesclerose_hipertensiva
+  nome: Nefroesclerose hipertensiva
+- id: acidose_tubular_renal
+  nome: Acidose tubular renal
+- id: sindrome_bartter
+  nome: Síndrome de Bartter
+- id: sindrome_gitelman
+  nome: Síndrome de Gitelman
+- id: amiloidose_renal
+  nome: Amiloidose renal
+- id: rim_mieloma
+  nome: Rim de mieloma (nefropatia por cadeias leves)
+- id: vasculite_anca
+  nome: Vasculite associada a ANCA com acometimento renal
+- id: sindrome_hemolitico_uremica
+  nome: Síndrome hemolítico-urêmica
+- id: glomerulonefrite_pos_estreptococica
+  nome: Glomerulonefrite pós-estreptocócica
+- id: nefropatia_refluxo
+  nome: Nefropatia de refluxo
+- id: cistinuria
+  nome: Cistinúria
+- id: hiperaldosteronismo_primario
+  nome: Hiperaldosteronismo primário
+- id: diabetes_insipido_nefrogenico
+  nome: Diabetes insípido nefrogênico
+- id: rabdomiolise_com_lra
+  nome: Rabdomiólise com lesão renal aguda
+- id: nefropatia_contraste
+  nome: Nefropatia induzida por contraste
+- id: rejeicao_transplante_renal
+  nome: Rejeição de transplante renal
+esquema:
+  $schema: http://json-schema.org/draft-07/schema#
+  title: FichaClinicaNefrologia
+  type: object
+  additionalProperties: false
+  required:
+  - id
+  - especialidade
+  - nome
+  - cid10
+  - secoes
+  - modelo_receita
+  - rastreabilidade
+  properties:
+    id:
+      type: string
+      pattern: ^[a-z0-9_]+$
+    especialidade:
+      const: nefrologia
+    nome:
+      type: string
+      minLength: 3
+    cid10:
+      type:
+      - string
+      - 'null'
+      pattern: ^[A-Z][0-9]{2}(\.[0-9]{1,2})?$
+    secoes:
+      type: object
+      additionalProperties: false
+      required:
+      - definicao
+      - epidemiologia
+      - fisiopatologia
+      - sinais_sintomas
+      - diagnostico
+      - tratamento
+      - complicacoes
+      properties:
+        definicao:
+          $ref: '#/definitions/secao'
+        epidemiologia:
+          $ref: '#/definitions/secao'
+        fisiopatologia:
+          $ref: '#/definitions/secao'
+        sinais_sintomas:
+          $ref: '#/definitions/secao'
+        diagnostico:
+          $ref: '#/definitions/secao'
+        tratamento:
+          $ref: '#/definitions/secao'
+        complicacoes:
+          $ref: '#/definitions/secao'
+    modelo_receita:
+      type: object
+      additionalProperties: false
+      required:
+      - principio_ativo
+      - apresentacao
+      - dose_padrao
+      - via
+      - frequencia
+      - duracao
+      - ajuste_renal
+      - alertas_seguranca
+      - texto_modelo
+      - id_fonte
+      properties:
+        principio_ativo:
+          type:
+          - string
+          - 'null'
+        apresentacao:
+          type:
+          - string
+          - 'null'
+        dose_padrao:
+          type:
+          - string
+          - 'null'
+        via:
+          type:
+          - string
+          - 'null'
+        frequencia:
+          type:
+          - string
+          - 'null'
+        duracao:
+          type:
+          - string
+          - 'null'
+        ajuste_renal:
+          type:
+          - string
+          - 'null'
+        alertas_seguranca:
+          type: array
+          items:
+            type: string
+        texto_modelo:
+          type:
+          - string
+          - 'null'
+        id_fonte:
+          type:
+          - string
+          - 'null'
+    rastreabilidade:
+      type: object
+      additionalProperties: false
+      required:
+      - fontes
+      - metadados_extracao
+      properties:
+        fontes:
+          type: array
+          minItems: 1
+          items:
+            type: object
+            additionalProperties: false
+            required:
+            - id
+            - titulo
+            - editor
+            - url
+            - data_acesso
+            - localizador
+            properties:
+              id:
+                type: string
+                pattern: ^fonte_[0-9]{2}$
+              titulo:
+                type: string
+              editor:
+                type: string
+              url:
+                type: string
+                format: uri
+              data_acesso:
+                type: string
+                format: date
+              versao_diretriz:
+                type:
+                - string
+                - 'null'
+              localizador:
+                type: string
+        metadados_extracao:
+          type: object
+          additionalProperties: false
+          required:
+          - modelo
+          - versao_prompt
+          - gerado_em
+          - status_validacao
+          - revisado_por
+          properties:
+            modelo:
+              type: string
+            versao_prompt:
+              const: 1.0.0
+            gerado_em:
+              type: string
+              format: date-time
+            status_validacao:
+              enum:
+              - completo
+              - parcial
+              - falhou
+            revisado_por:
+              type:
+              - string
+              - 'null'
+            lacunas:
+              type: array
+              items:
+                type: string
+  definitions:
+    secao:
+      type: object
+      additionalProperties: false
+      required:
+      - conteudo
+      - id_fonte
+      properties:
+        conteudo:
+          oneOf:
+          - type: string
+            minLength: 1
+          - type: array
+            items:
+              type: string
+            minItems: 1
+          - type: 'null'
+        id_fonte:
+          type:
+          - string
+          - 'null'

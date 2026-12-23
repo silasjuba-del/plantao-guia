@@ -1,0 +1,60 @@
+    "diagnostico": "Medir osmolaridade, avaliar volume e sódio na urina antes de escolher o soro. Hipovolêmica, euvolêmica (ver SIADH) e hipervolêmica não recebem a mesma receita.",
+    "foco": "Sintoma neurológico é hospital. Não existe uma ampola única.",
+    "alarmes": [
+      "Convulsão, rebaixamento"
+    ],
+    "nao_fazer": [
+      "Não corrigir rápido",
+      "Não prescrever soro fisiológico sem classificar"
+    ],
+    "fontes": [
+      "A classificação precede o soro"
+    ],
+    "confianca": "alta",
+    "receitas": [
+      {
+        "id": "na.classificar",
+        "porta": "HOSPITAL",
+        "imprimivel": false,
+        "cenario": "Sódio baixo.",
+        "linhas": [
+          "Classificar o volume. Ver a ficha de SIADH se estiver euvolêmico.",
+          "Sintoma neurológico: hospital. Sem receita pronta."
+        ],
+        "duracao": "Até classificar",
+        "quantidade": "Sem receita",
+        "ajustes": "Correção rápida lesa a mielina.",
+        "alternativa": "Nenhuma.",
+        "farmacos": [],
+        "confianca": "alta"
+      }
+    ]
+  },
+  {
+    "id": "gnm",
+    "especialidade": "nefrologia",
+    "nome": "Glomerulonefrite membranosa",
+    "cid": "N04.2",
+    "sinonimos": [
+      "membranosa",
+      "síndrome nefrótica"
+    ],
+    "sintomas": [
+      "Edema, urina espumosa, proteinúria na faixa nefrótica"
+    ],
+    "diagnostico": "Proteinúria, albumina baixa, anti-PLA2R quando disponível, biópsia conforme o nefrologista. Afastar causa secundária, inclusive neoplasia no adulto.",
+    "foco": "Suporte: pressão com IECA ou BRA, estatina se indicada, edema com diurético de alça. Imunossupressão (rituximabe ou ciclofosfamida) é decisão do nefrologista, não desta minuta. Risco de trombose sobe quando a albumina está muito baixa: anticoagular é decisão individual, não automática.",
+    "alarmes": [
+      "Trombose, anasarca, creatinina em subida"
+    ],
+    "nao_fazer": [
+      "Não prescrever ciclofosfamida na UBS",
+      "Não anticoagular todo nefrótico por reflexo"
+    ],
+    "fontes": [
+      "Conduta de suporte e encaminhamento. Imunossupressão fora desta minuta."
+    ],
+    "confianca": "alta",
+    "receitas": [
+      {
+        "id": "gnm.suporte",

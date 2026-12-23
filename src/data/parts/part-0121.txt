@@ -1,0 +1,60 @@
+      {
+        "id": "dac.fundo",
+        "porta": "APS",
+        "imprimivel": true,
+        "cenario": "Angina estável já caracterizada, sem dor no momento, não gestante, sem sangramento.",
+        "linhas": [
+          "Sinvastatina 40 mg: 1 comprimido à noite.",
+          "Losartana potássica 50 mg: 1 comprimido pela manhã, se houver hipertensão e o potássio permitir.",
+          "Succinato de metoprolol 50 mg: 1 comprimido pela manhã, se a apresentação de liberação prolongada existir no município e não houver broncoespasmo ativo nem ICFEr descompensada.",
+          "Ácido acetilsalicílico 100 mg: 1 comprimido ao dia somente se essa apresentação for dispensada. Não substituir por 500 mg ao dia.",
+          "Dinitrato de isossorbida 5 mg sublingual: 1 comprimido sentado se a dor de esforço voltar. Se não aliviar em 5 minutos, acionar o SAMU. Não repetir várias vezes em casa."
+        ],
+        "duracao": "Uso contínuo; nitrato só na crise",
+        "quantidade": "30 comprimidos de sinvastatina; nitrato em quantidade pequena, com orientação escrita",
+        "ajustes": "Confirmar no município a existência de AAS 100 mg e de succinato de metoprolol antes de imprimir essas duas linhas.",
+        "alternativa": "Se não houver succinato, atenolol 50 mg pela manhã é a alternativa do básico, sabendo que a evidência pós-infarto é mais fraca.",
+        "farmacos": [
+          "sinvastatina",
+          "losartana",
+          "metoprolol_succinato",
+          "aas",
+          "isossorbida"
+        ],
+        "confianca": "media"
+      }
+    ]
+  },
+  {
+    "id": "icfer",
+    "especialidade": "cardiologia",
+    "nome": "Insuficiência cardíaca com fração de ejeção reduzida",
+    "cid": "I50",
+    "sinonimos": [
+      "ICFEr",
+      "ICFER",
+      "coração fraco",
+      "FEVE reduzida"
+    ],
+    "sintomas": [
+      "Falta de ar aos esforços, ortopneia, edema, cansaço",
+      "Ganho de peso em poucos dias"
+    ],
+    "diagnostico": "Sintomas mais FEVE ≤ 40% no ecocardiograma. O PCDT do SUS trata a terapia padrão e o acesso à dapagliflozina e ao sacubitril/valsartana por critério, não por vontade.",
+    "foco": "Quatro pilares, introduzidos com o paciente compensado: IECA (enalapril ou captopril), betabloqueador com evidência (carvedilol ou succinato de metoprolol, não atenolol), espironolactona e, se cumprir o PCDT, dapagliflozina 10 mg. Furosemida só se houver congestão. Sacubitril/valsartana substitui o IECA, com pausa de 36 horas, e só nos critérios do componente especializado.",
+    "alarmes": [
+      "Falta de ar em repouso, hipotensão, confusão, dor torácica: hospital",
+      "K alto ou creatinina em subida"
+    ],
+    "nao_fazer": [
+      "Não associar IECA e BRA",
+      "Não usar atenolol como betabloqueador desta doença",
+      "Não imprimir sacubitril nem dapagliflozina como item do básico"
+    ],
+    "fontes": [
+      "Portaria Conjunta que aprova o PCDT de ICFEr, 2024",
+      "Conitec: dapagliflozina 10 mg 1 vez ao dia na ICFEr sintomática NYHA II–IV com FEVE ≤ 40% em terapia padrão",
+      "Rename 2024: carvedilol e espironolactona no básico",
+      "Consenso ACC 2024 para doses inicial e alvo"
+    ],
+    "confianca": "alta",
