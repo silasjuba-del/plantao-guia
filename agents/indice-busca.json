@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-27T11:45:33.127Z",
+  "gerado_em": "2026-12-27T21:34:39.782Z",
   "fichas_plantao": 145,
   "contagem": {
     "plantao_lotes": 98,
@@ -1427,7 +1427,7 @@
       ],
       "doses": [
         "1 aplicador cheio ao deitar. Nistatina não repete os 5 g.",
-        "Fluconazol: 1 comprimido. Itraconazol: o cabeçalho diz 2; a linha, 2 a cada 12 horas por 1 dia.",
+        "Fluconazol: 1 comprimido. Itraconazol: 4 comprimidos (400 mg no dia).",
         "1 comprimido de 150 mg em cada tomada.",
         "1 óvulo de 600 mg."
       ]
@@ -1468,7 +1468,7 @@
         "bicarbonato de sódio"
       ],
       "doses": [
-        "30 a 60 g no banho. 15-30g na irrigação, grafia junta do texto."
+        "30 a 60 g no banho. 15 a 30 g na irrigação."
       ]
     },
     {
@@ -1489,7 +1489,7 @@
         "secnidazol"
       ],
       "doses": [
-        "Metronidazol: 5 de 400 mg, ou 8 de 250 mg. Secnidazol: 2 comprimidos. Tinidazol: cabeçalho 1, linha 4."
+        "Dose única: metronidazol 5 de 400 mg ou 8 de 250 mg; tinidazol 4 de 500 mg; secnidazol 2 de 1 g."
       ]
     },
     {
@@ -1510,10 +1510,10 @@
         "fanciclovir"
       ],
       "doses": [
-        "35 de 200 mg fecham 5 tomadas ao dia por 7 dias. 21 de 400 mg fecham 8/8 h por 7 dias. 14 e 21 dos outros não fecham a linha.",
+        "Em 7 dias: aciclovir 35 de 200 mg ou 21 de 400 mg; valaciclovir 28 de 500 mg; fanciclovir 42 de 125 mg.",
         "5 a 10 mg/kg. Sem volume de diluição.",
         "Valaciclovir episódico é 1 g, não os 500 mg da supressão.",
-        "Sem número de comprimidos no cabeçalho.",
+        "Aciclovir 400 mg: 60 comprimidos por mês.",
         "Só aciclovir neste bloco."
       ]
     },
@@ -1583,7 +1583,7 @@
       ],
       "doses": [
         "1 comprimido de cada, no seu horário.",
-        "Morfina: 4 a 5 mL da diluição, não uma dose em mg reescrita."
+        "Morfina: 1 mg por mL depois de diluir."
       ]
     },
     {
@@ -1602,14 +1602,14 @@
       "farmacos": [
         "ceftriaxona",
         "doxiciclina",
+        "levofloxacino",
         "azitromicina",
         "ciprofloxacino",
-        "levofloxacino",
         "dipirona",
         "ibuprofeno"
       ],
       "doses": [
-        "Doxiciclina sem número de comprimidos no cabeçalho. Não calculei a caixa.",
+        "Doxiciclina: 20 comprimidos.",
         "28 comprimidos fecham 12/12 h por 14 dias. 10 fecham 1 ao dia por 10 dias.",
         "1 comprimido."
       ]
@@ -1628,15 +1628,15 @@
         "sangramento uterino"
       ],
       "farmacos": [
-        "estrogênio conjugado",
         "medroxiprogesterona",
+        "anticoncepcional oral combinado",
         "ácido tranexâmico",
-        "naproxeno",
         "ácido mefenâmico",
-        "anticoncepcional oral combinado"
+        "naproxeno",
+        "estrogênio conjugado"
       ],
       "doses": [
-        "Premarin oral impresso 0,65 mg. Tranexâmico oral: 4 comprimidos de 250 mg. Venoso: teto de 600 mg por dose.",
+        "Medroxiprogesterona 10 mg: 42 comprimidos nos 7 dias de ataque.",
         "1 comprimido. O combinado não traz a dose de cada hormônio."
       ]
     },

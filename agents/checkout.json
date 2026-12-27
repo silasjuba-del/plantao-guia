@@ -10,8 +10,8 @@
     "fichas": 145,
     "ultima_ficha": "sca-sem-supra",
     "fonte_drive": "1XWTb-a1Q2JOufXHuCU7SJ2S2hVNmLPQX",
-    "nota": "Nove emergências escritas com fonte, sem selo, à espera do médico. SCA sem supra nova. Total 145.",
-    "em": "2026-12-27T11:45:32.957Z",
+    "nota": "Lote 13 conferido e corrigido com fonte. Total 145.",
+    "em": "2026-12-27T21:34:39.967Z",
     "agente": "claude",
     "worktree": "principal"
   },
@@ -80,6 +80,23 @@
         "fonte_drive": "1XWTb-a1Q2JOufXHuCU7SJ2S2hVNmLPQX",
         "nota": "Nove emergências escritas com fonte, sem selo, à espera do médico. SCA sem supra nova. Total 145.",
         "em": "2026-12-27T11:45:32.957Z",
+        "agente": "claude",
+        "worktree": "principal"
+      }
+    },
+    {
+      "agente": "claude",
+      "worktree": "principal",
+      "branch": "revisao-emergencias",
+      "desde": "2026-12-27T21:34:39.917Z",
+      "ate": "2026-12-27T21:34:40.028Z",
+      "parou_em": {
+        "lote": "Lote 18",
+        "fichas": 145,
+        "ultima_ficha": "sca-sem-supra",
+        "fonte_drive": "1XWTb-a1Q2JOufXHuCU7SJ2S2hVNmLPQX",
+        "nota": "Lote 13 conferido e corrigido com fonte. Total 145.",
+        "em": "2026-12-27T21:34:39.967Z",
         "agente": "claude",
         "worktree": "principal"
       }
