@@ -1,8 +1,8 @@
 {
-  "gerado_em": "2026-12-27T21:34:39.782Z",
-  "fichas_plantao": 145,
+  "gerado_em": "2026-12-27T21:53:46.710Z",
+  "fichas_plantao": 360,
   "contagem": {
-    "plantao_lotes": 98,
+    "plantao_lotes": 313,
     "plantao_base": 47,
     "clinica": 39,
     "cardio": 29,
@@ -11,13 +11,4135 @@
   "itens": [
     {
       "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "icfep",
+      "nome": "Insuficiência cardíaca com fração de ejeção preservada",
+      "cid": "I50.9",
+      "especialidade": "cardiologia",
+      "novo": true,
+      "sinonimos": [
+        "ICFEP",
+        "IC de fração preservada"
+      ],
+      "farmacos": [
+        "espironolactona",
+        "dapagliflozina"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "flutter-atrial",
+      "nome": "Flutter atrial",
+      "cid": "I48.3",
+      "especialidade": "cardiologia",
+      "novo": true,
+      "sinonimos": [],
+      "farmacos": [
+        "metoprolol",
+        "amiodarona",
+        "ibutilida"
+      ],
+      "doses": [
+        "Sem remédio com dose nesta ficha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "sincope-vasovagal-ortostatica-cardiogenica",
+      "nome": "Síncope vasovagal, ortostática e cardiogênica",
+      "cid": "R55",
+      "especialidade": "cardiologia",
+      "novo": true,
+      "sinonimos": [],
+      "farmacos": [
+        "fludrocortisona",
+        "midodrina"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "pericardite-aguda-recorrente",
+      "nome": "Pericardite aguda e recorrente",
+      "cid": "I30.9",
+      "especialidade": "cardiologia",
+      "novo": true,
+      "sinonimos": [
+        "dor torácica pleurítica"
+      ],
+      "farmacos": [
+        "ibuprofeno",
+        "colchicina",
+        "ácido acetilsalicílico"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "derrame-pericardico-tamponamento-cardiaco",
+      "nome": "Derrame pericárdico e tamponamento cardíaco",
+      "cid": "I31.3",
+      "especialidade": "cardiologia",
+      "novo": true,
+      "sinonimos": [
+        "tamponamento",
+        "tríade de Beck"
+      ],
+      "farmacos": [],
+      "doses": [
+        "Sem remédio com dose nesta ficha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "miocardite-aguda",
+      "nome": "Miocardite aguda",
+      "cid": "I40.9",
+      "especialidade": "cardiologia",
+      "novo": true,
+      "sinonimos": [],
+      "farmacos": [],
+      "doses": [
+        "Sem remédio com dose nesta ficha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "estenose-aortica",
+      "nome": "Estenose aórtica",
+      "cid": "I35.0",
+      "especialidade": "cardiologia",
+      "novo": true,
+      "sinonimos": [],
+      "farmacos": [],
+      "doses": [
+        "Sem remédio com dose nesta ficha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "insuficiencia-aortica",
+      "nome": "Insuficiência aórtica",
+      "cid": "I35.1",
+      "especialidade": "cardiologia",
+      "novo": true,
+      "sinonimos": [],
+      "farmacos": [
+        "nifedipino"
+      ],
+      "doses": [
+        "Sem remédio com dose nesta ficha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "estenose-mitral",
+      "nome": "Estenose mitral",
+      "cid": "I05.0",
+      "especialidade": "cardiologia",
+      "novo": true,
+      "sinonimos": [],
+      "farmacos": [
+        "varfarina"
+      ],
+      "doses": [
+        "Sem remédio com dose nesta ficha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "insuficiencia-mitral",
+      "nome": "Insuficiência mitral",
+      "cid": "I34.0",
+      "especialidade": "cardiologia",
+      "novo": true,
+      "sinonimos": [],
+      "farmacos": [],
+      "doses": [
+        "Sem remédio com dose nesta ficha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "cardiomiopatia-dilatada",
+      "nome": "Cardiomiopatia dilatada",
+      "cid": "I42.0",
+      "especialidade": "cardiologia",
+      "novo": true,
+      "sinonimos": [
+        "miocardiopatia dilatada"
+      ],
+      "farmacos": [
+        "espironolactona",
+        "dapagliflozina",
+        "empagliflozina",
+        "metoprolol"
+      ],
+      "doses": [
+        "Sem remédio com dose nesta ficha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "cardiomiopatia-hipertrofica",
+      "nome": "Cardiomiopatia hipertrófica",
+      "cid": "I42.2",
+      "especialidade": "cardiologia",
+      "novo": true,
+      "sinonimos": [
+        "miocardiopatia hipertrófica"
+      ],
+      "farmacos": [
+        "metoprolol",
+        "verapamil"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "cor-pulmonale-cronico",
+      "nome": "Cor pulmonale crônico",
+      "cid": "I27.9",
+      "especialidade": "cardiologia",
+      "novo": true,
+      "sinonimos": [],
+      "farmacos": [
+        "sildenafila"
+      ],
+      "doses": [
+        "Sem remédio com dose nesta ficha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "doenca-arterial-periferica",
+      "nome": "Doença arterial periférica de membros inferiores",
+      "cid": "I73.9",
+      "especialidade": "vascular",
+      "novo": true,
+      "sinonimos": [
+        "DAOP",
+        "claudicação"
+      ],
+      "farmacos": [
+        "clopidogrel",
+        "cilostazol",
+        "atorvastatina",
+        "ácido acetilsalicílico"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "febre-reumatica-aguda",
+      "nome": "Febre reumática aguda",
+      "cid": "I00",
+      "especialidade": "cardiologia",
+      "novo": true,
+      "sinonimos": [
+        "reumatismo infeccioso",
+        "coreia"
+      ],
+      "farmacos": [
+        "penicilina",
+        "prednisona",
+        "ácido acetilsalicílico"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "dpoc-estavel",
+      "nome": "DPOC estável",
+      "cid": "J44.9",
+      "especialidade": "pneumologia",
+      "novo": true,
+      "sinonimos": [],
+      "farmacos": [
+        "tiotrópio",
+        "olodaterol",
+        "salbutamol"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "pneumonia-hospitalar",
+      "nome": "Pneumonia nosocomial e associada à ventilação",
+      "cid": "J15.9",
+      "especialidade": "pneumologia",
+      "novo": true,
+      "sinonimos": [
+        "PAV",
+        "pneumonia hospitalar"
+      ],
+      "farmacos": [
+        "meropenem",
+        "cefepime",
+        "vancomicina"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "pneumonia-aspirativa",
+      "nome": "Pneumonia aspirativa / abscesso pulmonar",
+      "cid": "J69.0",
+      "especialidade": "pneumologia",
+      "novo": true,
+      "sinonimos": [],
+      "farmacos": [
+        "penicilina",
+        "amoxicilina",
+        "clindamicina",
+        "metronidazol",
+        "clavulanato"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "derrame-pleural",
+      "nome": "Derrame pleural",
+      "cid": "J90",
+      "especialidade": "pneumologia",
+      "novo": true,
+      "sinonimos": [],
+      "farmacos": [],
+      "doses": [
+        "Sem remédio com dose nesta ficha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "bronquiectasias-nao-fibrocisticas",
+      "nome": "Bronquiectasias não fibrocísticas",
+      "cid": "J47",
+      "especialidade": "pneumologia",
+      "novo": true,
+      "sinonimos": [],
+      "farmacos": [
+        "azitromicina"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "bronquite-aguda",
+      "nome": "Bronquite aguda",
+      "cid": "J20.9",
+      "especialidade": "pneumologia",
+      "novo": true,
+      "sinonimos": [],
+      "farmacos": [
+        "salbutamol"
+      ],
+      "doses": [
+        "Sem remédio com dose nesta ficha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "sindrome-apneia-obstrutiva-sono",
+      "nome": "Síndrome da apneia obstrutiva do sono",
+      "cid": "G47.3",
+      "especialidade": "pneumologia",
+      "novo": true,
+      "sinonimos": [
+        "SAOS",
+        "apneia do sono"
+      ],
+      "farmacos": [],
+      "doses": [
+        "Sem remédio com dose nesta ficha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "tuberculose-pulmonar",
+      "nome": "Tuberculose pulmonar",
+      "cid": "A15.0",
+      "especialidade": "pneumologia",
+      "novo": true,
+      "sinonimos": [
+        "TB",
+        "BK",
+        "RIPE"
+      ],
+      "farmacos": [
+        "rifampicina",
+        "isoniazida",
+        "pirazinamida",
+        "etambutol",
+        "piridoxina"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "iltb",
+      "nome": "Infecção latente por tuberculose",
+      "cid": "R76.1",
+      "especialidade": "pneumologia",
+      "novo": true,
+      "sinonimos": [
+        "ILTB",
+        "3HP"
+      ],
+      "farmacos": [
+        "rifampicina",
+        "isoniazida",
+        "rifapentina"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "fibrose-pulmonar-idiopatica",
+      "nome": "Fibrose pulmonar idiopática",
+      "cid": "J84.1",
+      "especialidade": "pneumologia",
+      "novo": true,
+      "sinonimos": [
+        "FPI"
+      ],
+      "farmacos": [
+        "pirfenidona",
+        "nintedanibe"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "pneumonite-hipersensibilidade",
+      "nome": "Pneumonite por hipersensibilidade",
+      "cid": "J67.9",
+      "especialidade": "pneumologia",
+      "novo": true,
+      "sinonimos": [],
+      "farmacos": [
+        "prednisona"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "sarcoidose-pulmonar",
+      "nome": "Sarcoidose pulmonar",
+      "cid": "D86.0",
+      "especialidade": "pneumologia",
+      "novo": true,
+      "sinonimos": [],
+      "farmacos": [
+        "prednisona"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "sindrome-desconforto-respiratorio-agudo",
+      "nome": "Síndrome do desconforto respiratório agudo",
+      "cid": "J80",
+      "especialidade": "pneumologia",
+      "novo": true,
+      "sinonimos": [
+        "SDRA",
+        "SARA"
+      ],
+      "farmacos": [],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "insuficiencia-respiratoria-aguda",
+      "nome": "Insuficiência respiratória aguda",
+      "cid": "J96.0",
+      "especialidade": "pneumologia",
+      "novo": true,
+      "sinonimos": [
+        "IRpA"
+      ],
+      "farmacos": [],
+      "doses": [
+        "Sem remédio com dose nesta ficha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "hemoptise",
+      "nome": "Hemoptise",
+      "cid": "R04.2",
+      "especialidade": "pneumologia",
+      "novo": true,
+      "sinonimos": [],
+      "farmacos": [],
+      "doses": [
+        "Sem remédio com dose nesta ficha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "tosse-cronica",
+      "nome": "Tosse crônica",
+      "cid": "R05",
+      "especialidade": "pneumologia",
+      "novo": true,
+      "sinonimos": [],
+      "farmacos": [],
+      "doses": [
+        "Sem remédio com dose nesta ficha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "nodulo-pulmonar-solitario",
+      "nome": "Nódulo pulmonar solitário",
+      "cid": "R91",
+      "especialidade": "pneumologia",
+      "novo": true,
+      "sinonimos": [],
+      "farmacos": [],
+      "doses": [
+        "Sem remédio com dose nesta ficha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "silicose",
+      "nome": "Silicose e outras pneumoconioses",
+      "cid": "J62.8",
+      "especialidade": "pneumologia",
+      "novo": true,
+      "sinonimos": [],
+      "farmacos": [],
+      "doses": [
+        "Sem remédio com dose nesta ficha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "paracoccidioidomicose",
+      "nome": "Paracoccidioidomicose e micoses pulmonares endêmicas",
+      "cid": "B41.0",
+      "especialidade": "pneumologia",
+      "novo": true,
+      "sinonimos": [
+        "PCM",
+        "blastomicose sul-americana"
+      ],
+      "farmacos": [
+        "itraconazol",
+        "anfotericina",
+        "sulfametoxazol",
+        "trimetoprima"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "aspergilose",
+      "nome": "Aspergilose pulmonar",
+      "cid": "B44.0",
+      "especialidade": "pneumologia",
+      "novo": true,
+      "sinonimos": [
+        "ABPA",
+        "aspergiloma"
+      ],
+      "farmacos": [
+        "prednisolona",
+        "itraconazol",
+        "voriconazol"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "fibrose-cistica-no-adulto",
+      "nome": "Fibrose cística no adulto",
+      "cid": "E84.0",
+      "especialidade": "pneumologia",
+      "novo": true,
+      "sinonimos": [],
+      "farmacos": [
+        "dornase"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "hipertensao-pulmonar",
+      "nome": "Hipertensão pulmonar e hipertensão arterial pulmonar (grupo 1)",
+      "cid": "I27.0",
+      "especialidade": "pneumologia",
+      "novo": true,
+      "sinonimos": [
+        "HAP",
+        "HP"
+      ],
+      "farmacos": [
+        "sildenafila",
+        "bosentana",
+        "nifedipino",
+        "anlodipino",
+        "epoprostenol"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "dispepsia-funcional",
+      "nome": "Dispepsia funcional",
+      "cid": "K30",
+      "especialidade": "gastroenterologia",
+      "novo": true,
+      "sinonimos": [],
+      "farmacos": [
+        "omeprazol",
+        "domperidona",
+        "amitriptilina"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "doenca-ulcerosa-peptica",
+      "nome": "Doença ulcerosa péptica",
+      "cid": "K27.9",
+      "especialidade": "gastroenterologia",
+      "novo": true,
+      "sinonimos": [],
+      "farmacos": [
+        "omeprazol"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "sindrome-intestino-irritavel",
+      "nome": "Síndrome do intestino irritável",
+      "cid": "K58.9",
+      "especialidade": "gastroenterologia",
+      "novo": true,
+      "sinonimos": [
+        "SII",
+        "cólon irritável"
+      ],
+      "farmacos": [
+        "amitriptilina",
+        "loperamida",
+        "psyllium"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "doenca-celiaca",
+      "nome": "Doença celíaca",
+      "cid": "K90.0",
+      "especialidade": "gastroenterologia",
+      "novo": true,
+      "sinonimos": [],
+      "farmacos": [],
+      "doses": [
+        "Sem remédio com dose nesta ficha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "retocolite-ulcerativa",
+      "nome": "Retocolite ulcerativa",
+      "cid": "K51.9",
+      "especialidade": "gastroenterologia",
+      "novo": true,
+      "sinonimos": [
+        "RCU",
+        "DII"
+      ],
+      "farmacos": [
+        "prednisona",
+        "mesalazina",
+        "azatioprina",
+        "infliximabe"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "doenca-crohn",
+      "nome": "Doença de Crohn",
+      "cid": "K50.9",
+      "especialidade": "gastroenterologia",
+      "novo": true,
+      "sinonimos": [
+        "DII"
+      ],
+      "farmacos": [
+        "prednisona",
+        "azatioprina",
+        "infliximabe",
+        "adalimumabe"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "pancreatite-cronica",
+      "nome": "Pancreatite crônica",
+      "cid": "K86.1",
+      "especialidade": "gastroenterologia",
+      "novo": true,
+      "sinonimos": [],
+      "farmacos": [
+        "pancrelipase"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "esteatose-hepatica",
+      "nome": "Doença hepática esteatótica associada a disfunção metabólica",
+      "cid": "K76.0",
+      "especialidade": "gastroenterologia",
+      "novo": true,
+      "sinonimos": [
+        "esteatose",
+        "NASH",
+        "MASLD"
+      ],
+      "farmacos": [
+        "pioglitazona",
+        "vitamina e"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "hepatite-a",
+      "nome": "Hepatite A aguda",
+      "cid": "B15.9",
+      "especialidade": "gastroenterologia",
+      "novo": true,
+      "sinonimos": [],
+      "farmacos": [],
+      "doses": [
+        "Sem remédio com dose nesta ficha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "hepatite-b-cronica",
+      "nome": "Hepatite B crônica",
+      "cid": "B18.1",
+      "especialidade": "gastroenterologia",
+      "novo": true,
+      "sinonimos": [
+        "HBV"
+      ],
+      "farmacos": [
+        "tenofovir",
+        "entecavir"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "hepatite-c-cronica",
+      "nome": "Hepatite C crônica",
+      "cid": "B18.2",
+      "especialidade": "gastroenterologia",
+      "novo": true,
+      "sinonimos": [
+        "HCV"
+      ],
+      "farmacos": [
+        "sofosbuvir",
+        "daclatasvir",
+        "velpatasvir",
+        "glecaprevir",
+        "pibrentasvir"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "hepatite-alcoolica-aguda",
+      "nome": "Hepatite alcoólica aguda",
+      "cid": "K70.1",
+      "especialidade": "gastroenterologia",
+      "novo": true,
+      "sinonimos": [],
+      "farmacos": [
+        "prednisolona",
+        "tiamina"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "hepatite-autoimune",
+      "nome": "Hepatite autoimune",
+      "cid": "K75.4",
+      "especialidade": "gastroenterologia",
+      "novo": true,
+      "sinonimos": [],
+      "farmacos": [
+        "prednisona",
+        "azatioprina"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "cirrose-hepatica-compensada",
+      "nome": "Cirrose hepática compensada",
+      "cid": "K74.6",
+      "especialidade": "gastroenterologia",
+      "novo": true,
+      "sinonimos": [],
+      "farmacos": [
+        "propranolol"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "sindrome-hepatorrenal",
+      "nome": "Síndrome hepatorrenal",
+      "cid": "K76.7",
+      "especialidade": "gastroenterologia",
+      "novo": true,
+      "sinonimos": [
+        "SHR"
+      ],
+      "farmacos": [
+        "terlipressina",
+        "albumina"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "insuficiencia-hepatica-aguda-grave",
+      "nome": "Insuficiência hepática aguda grave",
+      "cid": "K72.0",
+      "especialidade": "gastroenterologia",
+      "novo": true,
+      "sinonimos": [
+        "falência hepática aguda"
+      ],
+      "farmacos": [
+        "n-acetilcisteína",
+        "paracetamol"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "clostridioides-difficile",
+      "nome": "Colite por Clostridioides difficile",
+      "cid": "A04.7",
+      "especialidade": "gastroenterologia",
+      "novo": true,
+      "sinonimos": [
+        "colite pseudomembranosa",
+        "CDI"
+      ],
+      "farmacos": [
+        "vancomicina",
+        "metronidazol",
+        "fidaxomicina"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "sindrome-nefrotica",
+      "nome": "Síndrome nefrótica",
+      "cid": "N04.9",
+      "especialidade": "nefrologia",
+      "novo": true,
+      "sinonimos": [],
+      "farmacos": [
+        "prednisona",
+        "losartana"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "nefritica-pos-estreptococica",
+      "nome": "Síndrome nefrítica / glomerulonefrite pós-estreptocócica",
+      "cid": "N00.9",
+      "especialidade": "nefrologia",
+      "novo": true,
+      "sinonimos": [
+        "GNPE",
+        "GNDA"
+      ],
+      "farmacos": [
+        "penicilina"
+      ],
+      "doses": [
+        "Sem remédio com dose nesta ficha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "nefrite-lupica",
+      "nome": "Nefrite lúpica",
+      "cid": "M32.1",
+      "especialidade": "nefrologia",
+      "novo": true,
+      "sinonimos": [],
+      "farmacos": [
+        "prednisona",
+        "micofenolato",
+        "ciclofosfamida",
+        "metilprednisolona",
+        "hidroxicloroquina"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "nefropatia-iga",
+      "nome": "Nefropatia por IgA",
+      "cid": "N02.8",
+      "especialidade": "nefrologia",
+      "novo": true,
+      "sinonimos": [
+        "Berger"
+      ],
+      "farmacos": [
+        "prednisona",
+        "losartana",
+        "metilprednisolona"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "doenca-renal-diabetes",
+      "nome": "Doença renal do diabetes",
+      "cid": "E11.2",
+      "especialidade": "nefrologia",
+      "novo": true,
+      "sinonimos": [],
+      "farmacos": [
+        "dapagliflozina",
+        "losartana"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "itu-complicada-associada-cateter",
+      "nome": "ITU complicada e associada a cateter",
+      "cid": "N39.0",
+      "especialidade": "urologia",
+      "novo": true,
+      "sinonimos": [
+        "cateter vesical",
+        "ITU"
+      ],
+      "farmacos": [
+        "cefepima",
+        "ciprofloxacino"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "prostatite-aguda-cronica",
+      "nome": "Prostatite aguda e crônica",
+      "cid": "N41.0",
+      "especialidade": "urologia",
+      "novo": true,
+      "sinonimos": [],
+      "farmacos": [
+        "ciprofloxacino",
+        "ceftriaxona"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "hpb",
+      "nome": "Hiperplasia prostática benigna",
+      "cid": "N40",
+      "especialidade": "urologia",
+      "novo": true,
+      "sinonimos": [
+        "HPB",
+        "próstata"
+      ],
+      "farmacos": [
+        "tansulosina",
+        "dutasterida",
+        "finasterida"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "hipofosfatemia",
+      "nome": "Hipofosfatemia",
+      "cid": "E83.3",
+      "especialidade": "hidroeletrolitico",
+      "novo": true,
+      "sinonimos": [],
+      "farmacos": [
+        "fosfato"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "acidose-metabolica",
+      "nome": "Acidose metabólica (ânion-gap normal e aumentado)",
+      "cid": "E87.2",
+      "especialidade": "hidroeletrolitico",
+      "novo": true,
+      "sinonimos": [],
+      "farmacos": [
+        "bicarbonato"
+      ],
+      "doses": [
+        "Sem remédio com dose nesta ficha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "alcalose-metabolica",
+      "nome": "Alcalose metabólica",
+      "cid": "E87.3",
+      "especialidade": "hidroeletrolitico",
+      "novo": true,
+      "sinonimos": [],
+      "farmacos": [
+        "acetazolamida"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "acidose-tubular-renal",
+      "nome": "Acidose tubular renal (tipos 1, 2 e 4)",
+      "cid": "N25.8",
+      "especialidade": "nefrologia",
+      "novo": true,
+      "sinonimos": [
+        "ATR"
+      ],
+      "farmacos": [
+        "fludrocortisona",
+        "citrato",
+        "bicarbonato"
+      ],
+      "doses": [
+        "Sem remédio com dose nesta ficha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "nefrite-intersticial-aguda",
+      "nome": "Nefrite intersticial aguda",
+      "cid": "N10",
+      "especialidade": "nefrologia",
+      "novo": true,
+      "sinonimos": [
+        "NIA"
+      ],
+      "farmacos": [
+        "prednisona"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "rabdomiolise-com-risco-renal",
+      "nome": "Rabdomiólise com risco renal",
+      "cid": "M62.8",
+      "especialidade": "nefrologia",
+      "novo": true,
+      "sinonimos": [
+        "CPK alta",
+        "esmagamento"
+      ],
+      "farmacos": [],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "rins-policisticos",
+      "nome": "Doença renal policística autossômica dominante",
+      "cid": "Q61.2",
+      "especialidade": "nefrologia",
+      "novo": true,
+      "sinonimos": [
+        "rins policísticos"
+      ],
+      "farmacos": [
+        "losartana",
+        "tolvaptana"
+      ],
+      "doses": [
+        "Sem remédio com dose nesta ficha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "shu-mat",
+      "nome": "Síndrome hemolítico-urêmica e microangiopatia trombótica",
+      "cid": "D59.3",
+      "especialidade": "nefrologia",
+      "novo": true,
+      "sinonimos": [
+        "SHU",
+        "MAT"
+      ],
+      "farmacos": [
+        "eculizumabe"
+      ],
+      "doses": [
+        "Sem remédio com dose nesta ficha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "disturbio-mineral-osseo-drc",
+      "nome": "Distúrbio mineral e ósseo da DRC",
+      "cid": "N25.0",
+      "especialidade": "nefrologia",
+      "novo": true,
+      "sinonimos": [
+        "DMO-DRC"
+      ],
+      "farmacos": [
+        "sevelâmer",
+        "calcitriol",
+        "cinacalcete"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "dm1",
+      "nome": "Diabetes mellitus tipo 1",
+      "cid": "E10.9",
+      "especialidade": "endocrinologia",
+      "novo": true,
+      "sinonimos": [
+        "DM1",
+        "insulina"
+      ],
+      "farmacos": [
+        "insulina"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "coma-mixedematoso",
+      "nome": "Coma mixedematoso",
+      "cid": "E03.5",
+      "especialidade": "endocrinologia",
+      "novo": true,
+      "sinonimos": [
+        "mixedema"
+      ],
+      "farmacos": [
+        "hidrocortisona",
+        "levotiroxina",
+        "liotironina"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "hipertireoidismo",
+      "nome": "Hipertireoidismo / Doença de Graves",
+      "cid": "E05.0",
+      "especialidade": "endocrinologia",
+      "novo": true,
+      "sinonimos": [
+        "Graves",
+        "tireotoxicose"
+      ],
+      "farmacos": [
+        "propranolol",
+        "metimazol",
+        "propiltiouracil",
+        "iodo"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "crise-tireotoxica",
+      "nome": "Crise tireotóxica",
+      "cid": "E05.5",
+      "especialidade": "endocrinologia",
+      "novo": true,
+      "sinonimos": [
+        "tempestade tireoidiana"
+      ],
+      "farmacos": [
+        "propranolol",
+        "hidrocortisona",
+        "metimazol",
+        "propiltiouracil",
+        "lugol"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "tireoidite-subaguda",
+      "nome": "Tireoidite subaguda (De Quervain) e pós-parto",
+      "cid": "E06.1",
+      "especialidade": "endocrinologia",
+      "novo": true,
+      "sinonimos": [],
+      "farmacos": [
+        "prednisona",
+        "levotiroxina",
+        "AAS"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "nodulo-tireoidiano",
+      "nome": "Nódulo tireoidiano",
+      "cid": "E04.1",
+      "especialidade": "endocrinologia",
+      "novo": true,
+      "sinonimos": [],
+      "farmacos": [
+        "levotiroxina"
+      ],
+      "doses": [
+        "Sem remédio com dose nesta ficha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "hiperparatireoidismo-primario",
+      "nome": "Hiperparatireoidismo primário",
+      "cid": "E21.0",
+      "especialidade": "endocrinologia",
+      "novo": true,
+      "sinonimos": [],
+      "farmacos": [
+        "cinacalcete"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "hipoparatireoidismo",
+      "nome": "Hipoparatireoidismo",
+      "cid": "E20.9",
+      "especialidade": "endocrinologia",
+      "novo": true,
+      "sinonimos": [],
+      "farmacos": [
+        "calcitriol"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "addison",
+      "nome": "Insuficiência adrenal crônica (Addison e secundária)",
+      "cid": "E27.1",
+      "especialidade": "endocrinologia",
+      "novo": true,
+      "sinonimos": [
+        "Addison"
+      ],
+      "farmacos": [
+        "fludrocortisona",
+        "hidrocortisona"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "crise-adrenal-aguda",
+      "nome": "Crise adrenal aguda",
+      "cid": "E27.2",
+      "especialidade": "endocrinologia",
+      "novo": true,
+      "sinonimos": [
+        "crise addisoniana"
+      ],
+      "farmacos": [
+        "hidrocortisona"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "sindrome-cushing",
+      "nome": "Síndrome de Cushing",
+      "cid": "E24.9",
+      "especialidade": "endocrinologia",
+      "novo": true,
+      "sinonimos": [],
+      "farmacos": [
+        "cetoconazol",
+        "metirapona"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "hiperaldosteronismo-primario",
+      "nome": "Hiperaldosteronismo primário",
+      "cid": "E26.0",
+      "especialidade": "endocrinologia",
+      "novo": true,
+      "sinonimos": [
+        "Conn"
+      ],
+      "farmacos": [
+        "espironolactona",
+        "eplerenona"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "feocromocitoma",
+      "nome": "Feocromocitoma / paraganglioma",
+      "cid": "D35.0",
+      "especialidade": "endocrinologia",
+      "novo": true,
+      "sinonimos": [],
+      "farmacos": [
+        "doxazosina",
+        "fenoxibenzamina"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "incidentaloma-adrenal",
+      "nome": "Incidentaloma adrenal",
+      "cid": "D44.1",
+      "especialidade": "endocrinologia",
+      "novo": true,
+      "sinonimos": [],
+      "farmacos": [],
+      "doses": [
+        "Sem remédio com dose nesta ficha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "hiperprolactinemia-prolactinoma",
+      "nome": "Hiperprolactinemia e prolactinoma",
+      "cid": "E22.1",
+      "especialidade": "endocrinologia",
+      "novo": true,
+      "sinonimos": [],
+      "farmacos": [
+        "cabergolina",
+        "bromocriptina"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "acromegalia",
+      "nome": "Acromegalia",
+      "cid": "E22.0",
+      "especialidade": "endocrinologia",
+      "novo": true,
+      "sinonimos": [],
+      "farmacos": [
+        "cabergolina",
+        "octreotida",
+        "pegvisomanto"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "diabetes-insipido",
+      "nome": "Diabetes insípido (deficiência/resistência ao ADH)",
+      "cid": "E23.2",
+      "especialidade": "endocrinologia",
+      "novo": true,
+      "sinonimos": [
+        "deficiência de AVP"
+      ],
+      "farmacos": [
+        "desmopressina"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "sop",
+      "nome": "Síndrome dos ovários policísticos",
+      "cid": "E28.2",
+      "especialidade": "ginecologia",
+      "novo": true,
+      "sinonimos": [
+        "SOP"
+      ],
+      "farmacos": [
+        "espironolactona",
+        "metformina"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "hipogonadismo-masculino",
+      "nome": "Hipogonadismo masculino",
+      "cid": "E29.1",
+      "especialidade": "endocrinologia",
+      "novo": true,
+      "sinonimos": [],
+      "farmacos": [
+        "testosterona"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "chikungunya-zika",
+      "nome": "Chikungunya e Zika",
+      "cid": "A92.0",
+      "especialidade": "infeccao",
+      "novo": true,
+      "sinonimos": [
+        "arbovirose"
+      ],
+      "farmacos": [
+        "dipirona",
+        "paracetamol",
+        "AAS"
+      ],
+      "doses": [
+        "Sem remédio com dose nesta ficha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "febre-amarela",
+      "nome": "Febre amarela",
+      "cid": "A95.9",
+      "especialidade": "infeccao",
+      "novo": true,
+      "sinonimos": [],
+      "farmacos": [
+        "AAS"
+      ],
+      "doses": [
+        "Sem remédio com dose nesta ficha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "malaria",
+      "nome": "Malária (P. vivax e P. falciparum)",
+      "cid": "B54",
+      "especialidade": "infeccao",
+      "novo": true,
+      "sinonimos": [
+        "maleita",
+        "plasmódio"
+      ],
+      "farmacos": [
+        "cloroquina",
+        "tafenoquina",
+        "primaquina",
+        "artesunato",
+        "artemeter",
+        "lumefantrina",
+        "mefloquina"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "leishmaniose-visceral",
+      "nome": "Leishmaniose visceral (calazar)",
+      "cid": "B55.0",
+      "especialidade": "infeccao",
+      "novo": true,
+      "sinonimos": [
+        "calazar"
+      ],
+      "farmacos": [
+        "anfotericina",
+        "antimoniato"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "chagas",
+      "nome": "Doença de Chagas",
+      "cid": "B57.2",
+      "especialidade": "infeccao",
+      "novo": true,
+      "sinonimos": [
+        "tripanossomíase"
+      ],
+      "farmacos": [
+        "benznidazol",
+        "nifurtimox"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "hiv-tarv",
+      "nome": "Infecção pelo HIV (manejo inicial e TARV)",
+      "cid": "B24",
+      "especialidade": "infeccao",
+      "novo": true,
+      "sinonimos": [
+        "aids",
+        "TARV"
+      ],
+      "farmacos": [
+        "rifampicina",
+        "tenofovir",
+        "lamivudina",
+        "dolutegravir"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "pneumocistose",
+      "nome": "Pneumocistose (PCP) no imunossuprimido",
+      "cid": "B59",
+      "especialidade": "infeccao",
+      "novo": true,
+      "sinonimos": [
+        "PCP",
+        "pneumocistose"
+      ],
+      "farmacos": [
+        "prednisona",
+        "sulfametoxazol",
+        "trimetoprima"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "neurotoxoplasmose",
+      "nome": "Neurotoxoplasmose",
+      "cid": "B58.2",
+      "especialidade": "infeccao",
+      "novo": true,
+      "sinonimos": [
+        "toxo cerebral"
+      ],
+      "farmacos": [
+        "sulfametoxazol",
+        "trimetoprima",
+        "sulfadiazina",
+        "pirimetamina",
+        "folínico"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "meningite-viral-criptococica",
+      "nome": "Meningite viral e criptocócica",
+      "cid": "A87.9",
+      "especialidade": "infeccao",
+      "novo": true,
+      "sinonimos": [
+        "criptococo"
+      ],
+      "farmacos": [
+        "anfotericina",
+        "flucitosina",
+        "fluconazol",
+        "aciclovir"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "encefalite-herpetica",
+      "nome": "Encefalite herpética",
+      "cid": "B00.4",
+      "especialidade": "infeccao",
+      "novo": true,
+      "sinonimos": [],
+      "farmacos": [
+        "aciclovir"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "osteomielite-aguda-cronica",
+      "nome": "Osteomielite aguda e crônica",
+      "cid": "M86.9",
+      "especialidade": "infeccao",
+      "novo": true,
+      "sinonimos": [],
+      "farmacos": [
+        "vancomicina",
+        "oxacilina"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "artrite-septica",
+      "nome": "Artrite séptica",
+      "cid": "M00.9",
+      "especialidade": "infeccao",
+      "novo": true,
+      "sinonimos": [],
+      "farmacos": [
+        "vancomicina",
+        "ceftriaxona"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "influenza-covid",
+      "nome": "Influenza e COVID-19",
+      "cid": "J10.1",
+      "especialidade": "infeccao",
+      "novo": true,
+      "sinonimos": [
+        "gripe",
+        "covid"
+      ],
+      "farmacos": [
+        "oseltamivir",
+        "nirmatrelvir",
+        "ritonavir"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "toxoplasmose",
+      "nome": "Toxoplasmose adquirida (imunocompetente e gestante)",
+      "cid": "B58.9",
+      "especialidade": "infeccao",
+      "novo": true,
+      "sinonimos": [],
+      "farmacos": [
+        "sulfadiazina",
+        "pirimetamina",
+        "folínico",
+        "espiramicina"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "candidemia",
+      "nome": "Candidíase mucocutânea e candidemia",
+      "cid": "B37.7",
+      "especialidade": "infeccao",
+      "novo": true,
+      "sinonimos": [],
+      "farmacos": [
+        "fluconazol",
+        "caspofungina"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "parasitoses",
+      "nome": "Parasitoses intestinais mais prevalentes",
+      "cid": "B82.9",
+      "especialidade": "infeccao",
+      "novo": true,
+      "sinonimos": [
+        "verminose",
+        "giárdia",
+        "estrongiloide"
+      ],
+      "farmacos": [
+        "metronidazol",
+        "albendazol",
+        "mebendazol",
+        "ivermectina"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "hanseniase",
+      "nome": "Hanseníase (paucibacilar e multibacilar)",
+      "cid": "A30.9",
+      "especialidade": "infeccao",
+      "novo": true,
+      "sinonimos": [
+        "lepra",
+        "PQT"
+      ],
+      "farmacos": [
+        "rifampicina",
+        "clofazimina",
+        "dapsona"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "raiva-profilaxia",
+      "nome": "Profilaxia pós-exposição à raiva humana",
+      "cid": "Z24.2",
+      "especialidade": "infeccao",
+      "novo": true,
+      "sinonimos": [
+        "mordedura",
+        "antirrábica"
+      ],
+      "farmacos": [
+        "imunoglobulina"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "esporotricose",
+      "nome": "Esporotricose",
+      "cid": "B42.9",
+      "especialidade": "infeccao",
+      "novo": true,
+      "sinonimos": [],
+      "farmacos": [
+        "itraconazol",
+        "anfotericina",
+        "terbinafina"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "ait",
+      "nome": "Ataque isquêmico transitório",
+      "cid": "G45.9",
+      "especialidade": "neurologia",
+      "novo": true,
+      "sinonimos": [
+        "AIT"
+      ],
+      "farmacos": [
+        "AAS"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "avc-hemorragico",
+      "nome": "AVC hemorrágico intraparenquimatoso",
+      "cid": "I61.9",
+      "especialidade": "neurologia",
+      "novo": true,
+      "sinonimos": [
+        "AVCH",
+        "hematoma cerebral"
+      ],
+      "farmacos": [
+        "varfarina",
+        "manitol",
+        "esmolol",
+        "nitroprussiato"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "hemorragia-subaracnoidea",
+      "nome": "Hemorragia subaracnóidea",
+      "cid": "I60.9",
+      "especialidade": "neurologia",
+      "novo": true,
+      "sinonimos": [
+        "HSA",
+        "aneurisma"
+      ],
+      "farmacos": [
+        "nimodipino",
+        "morfina"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "cefaleia-tipo-tensional",
+      "nome": "Cefaleia tipo tensional",
+      "cid": "G44.2",
+      "especialidade": "neurologia",
+      "novo": true,
+      "sinonimos": [],
+      "farmacos": [
+        "ibuprofeno",
+        "paracetamol"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "cefaleia-em-salvas",
+      "nome": "Cefaleia em salvas",
+      "cid": "G44.0",
+      "especialidade": "neurologia",
+      "novo": true,
+      "sinonimos": [
+        "cefaleia de Horton"
+      ],
+      "farmacos": [
+        "verapamil",
+        "sumatriptano"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "epilepsia",
+      "nome": "Epilepsia (crises focais e generalizadas)",
+      "cid": "G40.9",
+      "especialidade": "neurologia",
+      "novo": true,
+      "sinonimos": [],
+      "farmacos": [
+        "levetiracetam",
+        "lamotrigina",
+        "carbamazepina",
+        "valproico",
+        "valproato"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "doenca-parkinson",
+      "nome": "Doença de Parkinson",
+      "cid": "G20",
+      "especialidade": "neurologia",
+      "novo": true,
+      "sinonimos": [],
+      "farmacos": [
+        "levodopa",
+        "carbidopa",
+        "benserazida",
+        "pramipexol",
+        "amantadina"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "doenca-alzheimer",
+      "nome": "Doença de Alzheimer",
+      "cid": "G30.9",
+      "especialidade": "neurologia",
+      "novo": true,
+      "sinonimos": [],
+      "farmacos": [
+        "donepezila",
+        "rivastigmina",
+        "memantina"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "demencia-vascular-outras-demencias",
+      "nome": "Demência vascular e outras demências",
+      "cid": "F01.9",
+      "especialidade": "neurologia",
+      "novo": true,
+      "sinonimos": [],
+      "farmacos": [
+        "donepezila"
+      ],
+      "doses": [
+        "Sem remédio com dose nesta ficha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "neurite-vestibular-aguda",
+      "nome": "Neurite vestibular aguda",
+      "cid": "H81.2",
+      "especialidade": "otorrino",
+      "novo": true,
+      "sinonimos": [],
+      "farmacos": [
+        "prednisona"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "paralisia-bell",
+      "nome": "Paralisia facial periférica (Bell)",
+      "cid": "G51.0",
+      "especialidade": "neurologia",
+      "novo": true,
+      "sinonimos": [
+        "Bell"
+      ],
+      "farmacos": [
+        "prednisona",
+        "aciclovir",
+        "valaciclovir"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "neuralgia-trigemeo",
+      "nome": "Neuralgia do trigêmeo",
+      "cid": "G50.0",
+      "especialidade": "neurologia",
+      "novo": true,
+      "sinonimos": [],
+      "farmacos": [
+        "carbamazepina",
+        "gabapentina"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "sindrome-guillain-barre",
+      "nome": "Síndrome de Guillain-Barré",
+      "cid": "G61.0",
+      "especialidade": "neurologia",
+      "novo": true,
+      "sinonimos": [
+        "SGB"
+      ],
+      "farmacos": [
+        "imunoglobulina"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "miastenia",
+      "nome": "Miastenia gravis (manutenção e crise miastênica)",
+      "cid": "G70.0",
+      "especialidade": "neurologia",
+      "novo": true,
+      "sinonimos": [],
+      "farmacos": [
+        "prednisona",
+        "piridostigmina",
+        "imunoglobulina"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "esclerose-multipla",
+      "nome": "Esclerose múltipla (surto agudo e manejo base)",
+      "cid": "G35",
+      "especialidade": "neurologia",
+      "novo": true,
+      "sinonimos": [
+        "EM"
+      ],
+      "farmacos": [
+        "metilprednisolona"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "polineuropatias-perifericas",
+      "nome": "Polineuropatias periféricas (geral e dolorosa)",
+      "cid": "G62.9",
+      "especialidade": "neurologia",
+      "novo": true,
+      "sinonimos": [],
+      "farmacos": [
+        "amitriptilina",
+        "gabapentina",
+        "pregabalina",
+        "duloxetina"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "sindrome-tunel-carpo",
+      "nome": "Síndrome do túnel do carpo",
+      "cid": "G56.0",
+      "especialidade": "ortopedia",
+      "novo": true,
+      "sinonimos": [],
+      "farmacos": [
+        "prednisona"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "sindrome-compressao-medular-aguda",
+      "nome": "Síndrome de compressão medular aguda",
+      "cid": "G95.2",
+      "especialidade": "neurologia",
+      "novo": true,
+      "sinonimos": [
+        "síndrome da cauda equina"
+      ],
+      "farmacos": [
+        "metilprednisolona",
+        "dexametasona"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "tremor-essencial",
+      "nome": "Tremor essencial",
+      "cid": "G25.0",
+      "especialidade": "neurologia",
+      "novo": true,
+      "sinonimos": [],
+      "farmacos": [
+        "propranolol",
+        "primidona"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "sindrome-das-pernas-inquietas",
+      "nome": "Síndrome das pernas inquietas",
+      "cid": "G25.8",
+      "especialidade": "neurologia",
+      "novo": true,
+      "sinonimos": [],
+      "farmacos": [
+        "pramipexol",
+        "gabapentina"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "trombose-venosa-cerebral",
+      "nome": "Trombose venosa cerebral",
+      "cid": "G08",
+      "especialidade": "neurologia",
+      "novo": true,
+      "sinonimos": [
+        "TVC",
+        "trombose de seio"
+      ],
+      "farmacos": [
+        "enoxaparina",
+        "heparina"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "hidrocefalia-pressao-normal",
+      "nome": "Hidrocefalia de pressão normal",
+      "cid": "G91.2",
+      "especialidade": "neurologia",
+      "novo": true,
+      "sinonimos": [
+        "HPN"
+      ],
+      "farmacos": [],
+      "doses": [
+        "Sem remédio com dose nesta ficha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "hipertensao-intracraniana-idiopatica",
+      "nome": "Hipertensão intracraniana idiopática",
+      "cid": "G93.2",
+      "especialidade": "neurologia",
+      "novo": true,
+      "sinonimos": [
+        "pseudotumor cerebral"
+      ],
+      "farmacos": [
+        "acetazolamida"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "esclerose-lateral-amiotrofica",
+      "nome": "Esclerose lateral amiotrófica",
+      "cid": "G12.2",
+      "especialidade": "neurologia",
+      "novo": true,
+      "sinonimos": [
+        "ELA"
+      ],
+      "farmacos": [
+        "riluzol"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "artrite-reumatoide",
+      "nome": "Artrite reumatoide",
+      "cid": "M06.9",
+      "especialidade": "reumatologia",
+      "novo": true,
+      "sinonimos": [
+        "AR"
+      ],
+      "farmacos": [
+        "prednisona",
+        "adalimumabe",
+        "hidroxicloroquina",
+        "metotrexato",
+        "leflunomida",
+        "ácido fólico"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "lupus-eritematoso-sistemico",
+      "nome": "Lúpus eritematoso sistêmico",
+      "cid": "M32.9",
+      "especialidade": "reumatologia",
+      "novo": true,
+      "sinonimos": [
+        "LES"
+      ],
+      "farmacos": [
+        "prednisona",
+        "micofenolato",
+        "ciclofosfamida",
+        "metilprednisolona",
+        "hidroxicloroquina"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "osteoartrite",
+      "nome": "Osteoartrite (artrose de joelho, quadril e mãos)",
+      "cid": "M19.9",
+      "especialidade": "reumatologia",
+      "novo": true,
+      "sinonimos": [
+        "artrose"
+      ],
+      "farmacos": [
+        "paracetamol",
+        "naproxeno",
+        "tramadol"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "pseudogota",
+      "nome": "Doença por depósito de pirofosfato de cálcio (pseudogota)",
+      "cid": "M11.2",
+      "especialidade": "reumatologia",
+      "novo": true,
+      "sinonimos": [
+        "condrocalcinose"
+      ],
+      "farmacos": [
+        "colchicina",
+        "metilprednisolona",
+        "triancinolona"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "espondiloartrite-axial",
+      "nome": "Espondiloartrite axial / espondilite anquilosante",
+      "cid": "M45",
+      "especialidade": "reumatologia",
+      "novo": true,
+      "sinonimos": [],
+      "farmacos": [
+        "adalimumabe",
+        "naproxeno",
+        "secuquinumabe"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "artrite-psoriasica",
+      "nome": "Artrite psoriásica",
+      "cid": "L40.5",
+      "especialidade": "reumatologia",
+      "novo": true,
+      "sinonimos": [],
+      "farmacos": [
+        "adalimumabe",
+        "metotrexato",
+        "leflunomida",
+        "secuquinumabe",
+        "apremilaste",
+        "ustequinumabe"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "artrite-reativa",
+      "nome": "Artrite reativa",
+      "cid": "M02.9",
+      "especialidade": "reumatologia",
+      "novo": true,
+      "sinonimos": [],
+      "farmacos": [
+        "doxiciclina"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "fibromialgia",
+      "nome": "Fibromialgia",
+      "cid": "M79.7",
+      "especialidade": "reumatologia",
+      "novo": true,
+      "sinonimos": [],
+      "farmacos": [
+        "amitriptilina",
+        "pregabalina",
+        "duloxetina",
+        "ciclobenzaprina"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "sindrome-sjogren",
+      "nome": "Síndrome de Sjögren",
+      "cid": "M35.0",
+      "especialidade": "reumatologia",
+      "novo": true,
+      "sinonimos": [],
+      "farmacos": [
+        "hidroxicloroquina",
+        "pilocarpina",
+        "cevimelina"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "esclerose-sistemica",
+      "nome": "Esclerose sistêmica",
+      "cid": "M34.9",
+      "especialidade": "reumatologia",
+      "novo": true,
+      "sinonimos": [
+        "esclerodermia"
+      ],
+      "farmacos": [
+        "nifedipino",
+        "ciclofosfamida",
+        "captopril"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "polimiosite-dermatomiosite",
+      "nome": "Polimiosite e dermatomiosite",
+      "cid": "M33.9",
+      "especialidade": "reumatologia",
+      "novo": true,
+      "sinonimos": [],
+      "farmacos": [
+        "prednisona",
+        "azatioprina",
+        "metotrexato",
+        "rituximabe"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "polimialgia-reumatica",
+      "nome": "Polimialgia reumática",
+      "cid": "M35.3",
+      "especialidade": "reumatologia",
+      "novo": true,
+      "sinonimos": [],
+      "farmacos": [
+        "prednisona",
+        "metotrexato"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "arterite-celulas-gigantes",
+      "nome": "Arterite de células gigantes (temporal)",
+      "cid": "M31.6",
+      "especialidade": "reumatologia",
+      "novo": true,
+      "sinonimos": [],
+      "farmacos": [
+        "prednisona",
+        "metilprednisolona",
+        "tocilizumabe"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "arterite-takayasu",
+      "nome": "Arterite de Takayasu",
+      "cid": "M31.4",
+      "especialidade": "reumatologia",
+      "novo": true,
+      "sinonimos": [],
+      "farmacos": [
+        "prednisona",
+        "azatioprina",
+        "metotrexato",
+        "tocilizumabe"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "vasculite-anca",
+      "nome": "Vasculites associadas ao ANCA (GPA, MPA, EGPA)",
+      "cid": "M31.3",
+      "especialidade": "reumatologia",
+      "novo": true,
+      "sinonimos": [],
+      "farmacos": [
+        "prednisona",
+        "azatioprina",
+        "ciclofosfamida",
+        "metilprednisolona",
+        "sulfametoxazol",
+        "trimetoprima",
+        "rituximabe"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "poliarterite-nodosa",
+      "nome": "Poliarterite nodosa",
+      "cid": "M30.0",
+      "especialidade": "reumatologia",
+      "novo": true,
+      "sinonimos": [],
+      "farmacos": [
+        "prednisona",
+        "ciclofosfamida"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "doenca-behcet",
+      "nome": "Doença de Behçet",
+      "cid": "M35.2",
+      "especialidade": "reumatologia",
+      "novo": true,
+      "sinonimos": [],
+      "farmacos": [
+        "colchicina",
+        "prednisona",
+        "azatioprina",
+        "ciclosporina"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "sindrome-antifosfolipide",
+      "nome": "Síndrome antifosfolípide",
+      "cid": "D68.6",
+      "especialidade": "reumatologia",
+      "novo": true,
+      "sinonimos": [
+        "SAF"
+      ],
+      "farmacos": [
+        "varfarina",
+        "heparina",
+        "AAS"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "fenomeno-raynaud",
+      "nome": "Fenômeno de Raynaud",
+      "cid": "I73.0",
+      "especialidade": "reumatologia",
+      "novo": true,
+      "sinonimos": [],
+      "farmacos": [
+        "nifedipino"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "doenca-mista-tecido-conjuntivo",
+      "nome": "Doença mista do tecido conjuntivo",
+      "cid": "M35.1",
+      "especialidade": "reumatologia",
+      "novo": true,
+      "sinonimos": [],
+      "farmacos": [
+        "prednisona",
+        "hidroxicloroquina"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "doenca-still-adulto",
+      "nome": "Doença de Still do adulto",
+      "cid": "M06.1",
+      "especialidade": "reumatologia",
+      "novo": true,
+      "sinonimos": [],
+      "farmacos": [
+        "prednisona",
+        "tocilizumabe",
+        "anakinra"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "tendinopatia-bursite",
+      "nome": "Tendinopatias e bursites (ombro, trocantérica, anserina)",
+      "cid": "M75.1",
+      "especialidade": "ortopedia",
+      "novo": true,
+      "sinonimos": [],
+      "farmacos": [],
+      "doses": [
+        "Sem remédio com dose nesta ficha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "epicondilite-lateral-medial",
+      "nome": "Epicondilite lateral e medial",
+      "cid": "M77.1",
+      "especialidade": "ortopedia",
+      "novo": true,
+      "sinonimos": [],
+      "farmacos": [],
+      "doses": [
+        "Sem remédio com dose nesta ficha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "cervicalgia-dorsalgia-miofascial",
+      "nome": "Cervicalgia e dorsalgia miofascial",
+      "cid": "M54.2",
+      "especialidade": "ortopedia",
+      "novo": true,
+      "sinonimos": [],
+      "farmacos": [
+        "ciclobenzaprina"
+      ],
+      "doses": [
+        "Sem remédio com dose nesta ficha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "fasceite-plantar",
+      "nome": "Fasceíte plantar",
+      "cid": "M72.2",
+      "especialidade": "ortopedia",
+      "novo": true,
+      "sinonimos": [],
+      "farmacos": [],
+      "doses": [
+        "Sem remédio com dose nesta ficha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "sindrome-ativacao-macrofagica",
+      "nome": "Síndrome de ativação macrofágica",
+      "cid": "D76.1",
+      "especialidade": "reumatologia",
+      "novo": true,
+      "sinonimos": [
+        "SAM",
+        "HLH"
+      ],
+      "farmacos": [
+        "metilprednisolona",
+        "imunoglobulina",
+        "ciclosporina",
+        "anakinra",
+        "etoposídeo"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "vasculite-iga",
+      "nome": "Vasculite por IgA (púrpura de Henoch-Schönlein)",
+      "cid": "D69.0",
+      "especialidade": "reumatologia",
+      "novo": true,
+      "sinonimos": [
+        "Henoch-Schönlein"
+      ],
+      "farmacos": [],
+      "doses": [
+        "Sem remédio com dose nesta ficha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "vasculite-crioglobulinemica",
+      "nome": "Vasculite crioglobulinêmica",
+      "cid": "D89.1",
+      "especialidade": "reumatologia",
+      "novo": true,
+      "sinonimos": [],
+      "farmacos": [
+        "rituximabe"
+      ],
+      "doses": [
+        "Sem remédio com dose nesta ficha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "policondrite-recidivante",
+      "nome": "Policondrite recidivante",
+      "cid": "M94.1",
+      "especialidade": "reumatologia",
+      "novo": true,
+      "sinonimos": [],
+      "farmacos": [
+        "prednisona",
+        "dapsona",
+        "metotrexato"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "anemia-b12",
+      "nome": "Anemia megaloblástica (deficiência de B12)",
+      "cid": "D51.9",
+      "especialidade": "hematologia",
+      "novo": true,
+      "sinonimos": [
+        "B12",
+        "anemia perniciosa"
+      ],
+      "farmacos": [
+        "cianocobalamina",
+        "ácido fólico",
+        "vitamina b12"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "anemia-folato",
+      "nome": "Anemia por deficiência de ácido fólico",
+      "cid": "D52.9",
+      "especialidade": "hematologia",
+      "novo": true,
+      "sinonimos": [],
+      "farmacos": [
+        "ácido fólico"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "anemia-doenca-cronica",
+      "nome": "Anemia da doença crônica / inflamação",
+      "cid": "D63.8",
+      "especialidade": "hematologia",
+      "novo": true,
+      "sinonimos": [],
+      "farmacos": [],
+      "doses": [
+        "Sem remédio com dose nesta ficha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "anemia-hemolitica-autoimune",
+      "nome": "Anemia hemolítica autoimune",
+      "cid": "D59.1",
+      "especialidade": "hematologia",
+      "novo": true,
+      "sinonimos": [
+        "AHAI"
+      ],
+      "farmacos": [
+        "prednisona",
+        "rituximabe"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "doenca-falciforme",
+      "nome": "Doença falciforme (manutenção e crise álgica)",
+      "cid": "D57.1",
+      "especialidade": "hematologia",
+      "novo": true,
+      "sinonimos": [
+        "anemia falciforme"
+      ],
+      "farmacos": [
+        "morfina",
+        "hidroxiureia",
+        "cetamina"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "talassemias",
+      "nome": "Talassemias (alfa e beta)",
+      "cid": "D56.9",
+      "especialidade": "hematologia",
+      "novo": true,
+      "sinonimos": [],
+      "farmacos": [
+        "deferasirox"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "anemia-aplastica",
+      "nome": "Anemia aplástica",
+      "cid": "D61.9",
+      "especialidade": "hematologia",
+      "novo": true,
+      "sinonimos": [],
+      "farmacos": [
+        "ciclosporina"
+      ],
+      "doses": [
+        "Sem remédio com dose nesta ficha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "pti",
+      "nome": "Trombocitopenia imune primária",
+      "cid": "D69.3",
+      "especialidade": "hematologia",
+      "novo": true,
+      "sinonimos": [
+        "PTI"
+      ],
+      "farmacos": [
+        "prednisona",
+        "imunoglobulina",
+        "dexametasona",
+        "rituximabe"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "ptt",
+      "nome": "Púrpura trombótica trombocitopênica",
+      "cid": "M31.1",
+      "especialidade": "hematologia",
+      "novo": true,
+      "sinonimos": [
+        "PTT"
+      ],
+      "farmacos": [
+        "rituximabe",
+        "caplacizumabe"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "civd",
+      "nome": "Coagulação intravascular disseminada",
+      "cid": "D65",
+      "especialidade": "hematologia",
+      "novo": true,
+      "sinonimos": [
+        "CIVD"
+      ],
+      "farmacos": [],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "hit",
+      "nome": "Trombocitopenia induzida por heparina",
+      "cid": "D75.8",
+      "especialidade": "hematologia",
+      "novo": true,
+      "sinonimos": [
+        "HIT"
+      ],
+      "farmacos": [
+        "heparina",
+        "argatroban",
+        "fondaparinux"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "doenca-von-willebrand",
+      "nome": "Doença de von Willebrand",
+      "cid": "D68.0",
+      "especialidade": "hematologia",
+      "novo": true,
+      "sinonimos": [],
+      "farmacos": [
+        "desmopressina"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "hemofilias",
+      "nome": "Hemofilias A e B",
+      "cid": "D66",
+      "especialidade": "hematologia",
+      "novo": true,
+      "sinonimos": [],
+      "farmacos": [],
+      "doses": [
+        "Sem remédio com dose nesta ficha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "trombofilias-hereditarias",
+      "nome": "Trombofilias hereditárias",
+      "cid": "D68.5",
+      "especialidade": "hematologia",
+      "novo": true,
+      "sinonimos": [],
+      "farmacos": [],
+      "doses": [
+        "Sem remédio com dose nesta ficha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "policitemia-vera",
+      "nome": "Policitemia vera",
+      "cid": "D45",
+      "especialidade": "hematologia",
+      "novo": true,
+      "sinonimos": [],
+      "farmacos": [
+        "hidroxiureia",
+        "ruxolitinibe",
+        "AAS"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "trombocitemia-essencial",
+      "nome": "Trombocitemia essencial",
+      "cid": "D47.3",
+      "especialidade": "hematologia",
+      "novo": true,
+      "sinonimos": [],
+      "farmacos": [
+        "hidroxiureia",
+        "AAS"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "mielofibrose-primaria",
+      "nome": "Mielofibrose primária",
+      "cid": "D47.4",
+      "especialidade": "hematologia",
+      "novo": true,
+      "sinonimos": [],
+      "farmacos": [
+        "hidroxiureia",
+        "ruxolitinibe"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "sindrome-mielodisplasica",
+      "nome": "Síndrome mielodisplásica",
+      "cid": "D46.9",
+      "especialidade": "hematologia",
+      "novo": true,
+      "sinonimos": [
+        "SMD"
+      ],
+      "farmacos": [
+        "azacitidina",
+        "lenalidomida"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "leucemia-linfocitica-cronica",
+      "nome": "Leucemia linfocítica crônica",
+      "cid": "C91.1",
+      "especialidade": "hematologia",
+      "novo": true,
+      "sinonimos": [
+        "LLC"
+      ],
+      "farmacos": [
+        "rituximabe",
+        "bendamustina"
+      ],
+      "doses": [
+        "Sem remédio com dose nesta ficha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "leucemia-mieloide-cronica",
+      "nome": "Leucemia mieloide crônica",
+      "cid": "C92.1",
+      "especialidade": "hematologia",
+      "novo": true,
+      "sinonimos": [
+        "LMC"
+      ],
+      "farmacos": [
+        "imatinibe",
+        "dasatinibe",
+        "bosutinibe"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "leucemias-agudas",
+      "nome": "Leucemias agudas (LMA/LLA)",
+      "cid": "C95.0",
+      "especialidade": "hematologia",
+      "novo": true,
+      "sinonimos": [
+        "LMA",
+        "LLA"
+      ],
+      "farmacos": [],
+      "doses": [
+        "Sem remédio com dose nesta ficha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "linfomas",
+      "nome": "Linfomas (reconhecimento e estadiamento)",
+      "cid": "C85.9",
+      "especialidade": "hematologia",
+      "novo": true,
+      "sinonimos": [],
+      "farmacos": [],
+      "doses": [
+        "Sem remédio com dose nesta ficha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "mieloma-multiplo",
+      "nome": "Mieloma múltiplo (triagem e emergências)",
+      "cid": "C90.0",
+      "especialidade": "hematologia",
+      "novo": true,
+      "sinonimos": [
+        "MM"
+      ],
+      "farmacos": [
+        "dexametasona",
+        "lenalidomida",
+        "bortezomibe",
+        "daratumumabe"
+      ],
+      "doses": [
+        "Sem remédio com dose nesta ficha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "mgus",
+      "nome": "Gamopatia monoclonal de significado indeterminado",
+      "cid": "D47.2",
+      "especialidade": "hematologia",
+      "novo": true,
+      "sinonimos": [
+        "MGUS"
+      ],
+      "farmacos": [],
+      "doses": [
+        "Sem remédio com dose nesta ficha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "sindrome-lise-tumoral",
+      "nome": "Síndrome de lise tumoral",
+      "cid": "E88.3",
+      "especialidade": "hematologia",
+      "novo": true,
+      "sinonimos": [
+        "SLT"
+      ],
+      "farmacos": [
+        "alopurinol",
+        "rasburicase"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "hemocromatose-hereditaria",
+      "nome": "Hemocromatose hereditária",
+      "cid": "E83.1",
+      "especialidade": "hematologia",
+      "novo": true,
+      "sinonimos": [],
+      "farmacos": [
+        "deferasirox"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "reacoes-transfusionais-agudas",
+      "nome": "Reações transfusionais agudas",
+      "cid": "T80.9",
+      "especialidade": "hematologia",
+      "novo": true,
+      "sinonimos": [
+        "TRALI",
+        "TACO"
+      ],
+      "farmacos": [
+        "adrenalina"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "sindrome-hipereosinofilica",
+      "nome": "Síndrome hipereosinofílica",
+      "cid": "D72.1",
+      "especialidade": "hematologia",
+      "novo": true,
+      "sinonimos": [],
+      "farmacos": [
+        "prednisona",
+        "imatinibe",
+        "mepolizumabe"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "transtorno-depressivo-maior",
+      "nome": "Transtorno depressivo maior",
+      "cid": "F32.9",
+      "especialidade": "psiquiatria",
+      "novo": true,
+      "sinonimos": [
+        "depressão"
+      ],
+      "farmacos": [
+        "sertralina",
+        "escitalopram",
+        "fluoxetina",
+        "venlafaxina"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "transtorno-depressivo-persistente",
+      "nome": "Transtorno depressivo persistente (distimia)",
+      "cid": "F34.1",
+      "especialidade": "psiquiatria",
+      "novo": true,
+      "sinonimos": [],
+      "farmacos": [
+        "duloxetina",
+        "sertralina"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "ansiedade-generalizada",
+      "nome": "Transtorno de ansiedade generalizada",
+      "cid": "F41.1",
+      "especialidade": "psiquiatria",
+      "novo": true,
+      "sinonimos": [
+        "TAG"
+      ],
+      "farmacos": [
+        "pregabalina",
+        "sertralina",
+        "escitalopram",
+        "venlafaxina"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "transtorno-ansiedade-social",
+      "nome": "Transtorno de ansiedade social (fobia social)",
+      "cid": "F40.1",
+      "especialidade": "psiquiatria",
+      "novo": true,
+      "sinonimos": [],
+      "farmacos": [
+        "propranolol",
+        "sertralina",
+        "venlafaxina"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "transtorno-obsessivo-compulsivo",
+      "nome": "Transtorno obsessivo-compulsivo",
+      "cid": "F42.9",
+      "especialidade": "psiquiatria",
+      "novo": true,
+      "sinonimos": [
+        "TOC"
+      ],
+      "farmacos": [
+        "sertralina",
+        "fluoxetina",
+        "clomipramina"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "transtorno-estresse-pos-traumatico",
+      "nome": "Transtorno de estresse pós-traumático",
+      "cid": "F43.1",
+      "especialidade": "psiquiatria",
+      "novo": true,
+      "sinonimos": [
+        "TEPT"
+      ],
+      "farmacos": [
+        "sertralina",
+        "venlafaxina",
+        "paroxetina",
+        "prazosina"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "transtorno-adaptacao",
+      "nome": "Transtorno de adaptação",
+      "cid": "F43.2",
+      "especialidade": "psiquiatria",
+      "novo": true,
+      "sinonimos": [],
+      "farmacos": [],
+      "doses": [
+        "Sem remédio com dose nesta ficha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "transtorno-insonia-aguda-cronica",
+      "nome": "Transtorno de insônia aguda e crônica",
+      "cid": "G47.0",
+      "especialidade": "psiquiatria",
+      "novo": true,
+      "sinonimos": [],
+      "farmacos": [
+        "zolpidem",
+        "eszopiclona",
+        "lemborexante",
+        "melatonina"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "bipolar-mania",
+      "nome": "Transtorno afetivo bipolar (episódio maníaco/hipomaníaco)",
+      "cid": "F31.1",
+      "especialidade": "psiquiatria",
+      "novo": true,
+      "sinonimos": [
+        "mania"
+      ],
+      "farmacos": [
+        "valproato",
+        "lítio",
+        "quetiapina",
+        "olanzapina"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "bipolar-depressao",
+      "nome": "Transtorno afetivo bipolar (depressão e manutenção)",
+      "cid": "F31.3",
+      "especialidade": "psiquiatria",
+      "novo": true,
+      "sinonimos": [],
+      "farmacos": [
+        "lamotrigina",
+        "carbamazepina",
+        "valproato",
+        "lítio",
+        "quetiapina",
+        "lurasidona"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "risco-suicidio",
+      "nome": "Avaliação e manejo inicial do risco de suicídio",
+      "cid": "R45.8",
+      "especialidade": "psiquiatria",
+      "novo": true,
+      "sinonimos": [],
+      "farmacos": [
+        "lítio"
+      ],
+      "doses": [
+        "Sem remédio com dose nesta ficha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "tdah-no-adulto",
+      "nome": "TDAH no adulto",
+      "cid": "F90.9",
+      "especialidade": "psiquiatria",
+      "novo": true,
+      "sinonimos": [
+        "TDAH"
+      ],
+      "farmacos": [
+        "metilfenidato",
+        "lisdexanfetamina",
+        "atomoxetina"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "uso-alcool",
+      "nome": "Transtorno por uso de álcool",
+      "cid": "F10.2",
+      "especialidade": "psiquiatria",
+      "novo": true,
+      "sinonimos": [
+        "alcoolismo"
+      ],
+      "farmacos": [
+        "naltrexona",
+        "acamprosato",
+        "dissulfiram",
+        "tiamina"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "encefalopatia-wernicke",
+      "nome": "Encefalopatia de Wernicke",
+      "cid": "E51.2",
+      "especialidade": "psiquiatria",
+      "novo": true,
+      "sinonimos": [
+        "tiamina"
+      ],
+      "farmacos": [
+        "tiamina"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "tabagismo",
+      "nome": "Tabagismo / transtorno por uso de nicotina",
+      "cid": "F17.2",
+      "especialidade": "psiquiatria",
+      "novo": true,
+      "sinonimos": [
+        "cigarro"
+      ],
+      "farmacos": [
+        "nicotina",
+        "bupropiona",
+        "vareniclina"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "dependencia-desmame-benzodiazepinicos",
+      "nome": "Dependência e desmame de benzodiazepínicos",
+      "cid": "F13.2",
+      "especialidade": "psiquiatria",
+      "novo": true,
+      "sinonimos": [],
+      "farmacos": [
+        "diazepam"
+      ],
+      "doses": [
+        "Sem remédio com dose nesta ficha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "uso-opioides",
+      "nome": "Transtorno por uso de opioides e abstinência",
+      "cid": "F11.2",
+      "especialidade": "psiquiatria",
+      "novo": true,
+      "sinonimos": [],
+      "farmacos": [
+        "metadona",
+        "buprenorfina",
+        "clonidina"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "sindrome-serotoninergica",
+      "nome": "Síndrome serotoninérgica",
+      "cid": "T43.2",
+      "especialidade": "psiquiatria",
+      "novo": true,
+      "sinonimos": [
+        "toxicidade serotoninérgica"
+      ],
+      "farmacos": [
+        "ciproeptadina"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "sindrome-neuroleptica-maligna",
+      "nome": "Síndrome neuroléptica maligna",
+      "cid": "G21.0",
+      "especialidade": "psiquiatria",
+      "novo": true,
+      "sinonimos": [
+        "SNM"
+      ],
+      "farmacos": [
+        "bromocriptina",
+        "dantroleno"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "anorexia-nervosa",
+      "nome": "Anorexia nervosa",
+      "cid": "F50.0",
+      "especialidade": "psiquiatria",
+      "novo": true,
+      "sinonimos": [],
+      "farmacos": [
+        "olanzapina"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "bulimia",
+      "nome": "Bulimia nervosa e compulsão alimentar",
+      "cid": "F50.2",
+      "especialidade": "psiquiatria",
+      "novo": true,
+      "sinonimos": [],
+      "farmacos": [
+        "fluoxetina",
+        "topiramato"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "sindrome-esgotamento-profissional",
+      "nome": "Síndrome de esgotamento profissional (burnout)",
+      "cid": "Z73.0",
+      "especialidade": "psiquiatria",
+      "novo": true,
+      "sinonimos": [
+        "burnout"
+      ],
+      "farmacos": [],
+      "doses": [
+        "Sem remédio com dose nesta ficha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "transtorno-sintomas-somaticos",
+      "nome": "Transtorno de sintomas somáticos",
+      "cid": "F45.1",
+      "especialidade": "psiquiatria",
+      "novo": true,
+      "sinonimos": [],
+      "farmacos": [],
+      "doses": [
+        "Sem remédio com dose nesta ficha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "transtorno-personalidade-borderline",
+      "nome": "Transtorno de personalidade borderline",
+      "cid": "F60.3",
+      "especialidade": "psiquiatria",
+      "novo": true,
+      "sinonimos": [],
+      "farmacos": [
+        "quetiapina"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 19",
+      "arquivo": "src/data/lote19.ts",
+      "id": "sindrome-catatonica",
+      "nome": "Síndrome catatônica",
+      "cid": "F20.2",
+      "especialidade": "psiquiatria",
+      "novo": true,
+      "sinonimos": [],
+      "farmacos": [
+        "diazepam",
+        "lorazepam"
+      ],
+      "doses": [
+        "Pela dose e pelo tempo da linha."
+      ]
+    },
+    {
+      "secao": "plantao",
       "lote": "Lote 18",
       "arquivo": "src/data/lote18.ts",
       "id": "pcr",
       "nome": "Parada cardiorrespiratória",
       "cid": "I46.9",
       "especialidade": "emergencia",
-      "novo": true,
+      "novo": false,
       "sinonimos": [
         "PCR",
         "ACLS",
@@ -47,7 +4169,7 @@
       "nome": "Estado de mal epiléptico",
       "cid": "G41",
       "especialidade": "neurologia",
-      "novo": true,
+      "novo": false,
       "sinonimos": [
         "crise convulsiva prolongada",
         "status epilepticus"
@@ -74,7 +4196,7 @@
       "nome": "Meningite bacteriana",
       "cid": "G00",
       "especialidade": "infeccao",
-      "novo": true,
+      "novo": false,
       "sinonimos": [
         "meningococo",
         "rigidez de nuca"
@@ -100,7 +4222,7 @@
       "nome": "Eclâmpsia",
       "cid": "O15",
       "especialidade": "obstetricia",
-      "novo": true,
+      "novo": false,
       "sinonimos": [
         "pré-eclâmpsia grave",
         "sulfato de magnésio"
@@ -125,7 +4247,7 @@
       "nome": "Hemorragia pós-parto",
       "cid": "O72",
       "especialidade": "obstetricia",
-      "novo": true,
+      "novo": false,
       "sinonimos": [
         "atonia uterina",
         "HPP"
@@ -146,7 +4268,7 @@
       "nome": "Politrauma, xABCDE",
       "cid": "T07",
       "especialidade": "emergencia",
-      "novo": true,
+      "novo": false,
       "sinonimos": [
         "trauma",
         "ABCDE",
@@ -167,7 +4289,7 @@
       "nome": "Choque hemorrágico",
       "cid": "R57.1",
       "especialidade": "emergencia",
-      "novo": true,
+      "novo": false,
       "sinonimos": [
         "choque hipovolêmico",
         "transfusão maciça"
@@ -187,7 +4309,7 @@
       "nome": "Síndrome coronariana aguda sem supra de ST",
       "cid": "I20.0",
       "especialidade": "cardiologia",
-      "novo": true,
+      "novo": false,
       "sinonimos": [
         "SCA",
         "síndrome coronariana aguda",
@@ -471,7 +4593,7 @@
         "naloxona"
       ],
       "doses": [
-        "Primeiro bolus: 1 ampola de 0,4 mg. O teto acumulado escrito é 15 mg."
+        "Primeiro bolus: 1 ampola de 0,4 mg. O total antes de rever o diagnóstico é 10 mg."
       ]
     },
     {
@@ -543,7 +4665,7 @@
       ],
       "doses": [
         "4 ampolas de glicose a 50%, sem mililitro da ampola.",
-        "130 mg, sem dizer quantos mililitros de qual apresentação. Propofol 1 mg/kg."
+        "130 mg: 1,3 mL ou 0,65 mL, conforme a ampola. Propofol 1 mg/kg."
       ]
     },
     {
@@ -1048,12 +5170,15 @@
         "penicilina benzatina",
         "doxiciclina",
         "penicilina procaína",
-        "penicilina"
+        "penicilina",
+        "penicilina g cristalina",
+        "ceftriaxona"
       ],
       "doses": [
         "2 ampolas fecham 2.400.000 UI. Uma em cada nádega.",
         "Três vezes 2.400.000 UI fecham 7.200.000 UI.",
-        "2 ampolas. O texto não diz benzatina nessa frase, diz penicilina IM."
+        "2 ampolas. O texto não diz benzatina nessa frase, diz penicilina IM.",
+        "18 a 24 milhões UI por dia."
       ]
     },
     {
@@ -1223,9 +5348,9 @@
         "nalbufina"
       ],
       "doses": [
-        "2 comprimidos, depois 1 de 12/12 h. O parêntese duplo do alopurinol está no texto.",
+        "2 comprimidos, depois 1 de 12/12 h.",
         "De novo: diluir 100 mL, não a ampola em 100 mL. SAF impresso.",
-        "Começa em 100 mg. Sem dose máxima impressa."
+        "Começa em 100 mg. Com rim ruim, começar com 50 mg."
       ]
     },
     {
@@ -1346,10 +5471,13 @@
         "clonazepam",
         "lorazepam",
         "diazepam",
-        "alprazolam"
+        "alprazolam",
+        "paroxetina",
+        "escitalopram"
       ],
       "doses": [
-        "A manutenção do lorazepam, 2 a 3 mg/dia, cabe dentro do máximo de 10 mg/dia. A dose da crise é 0,5 a 2 mg, sem a cada."
+        "A manutenção do lorazepam, 2 a 3 mg/dia, cabe dentro do máximo de 10 mg/dia. A dose da crise é 0,5 a 2 mg, sem a cada.",
+        "30 dias, com retorno marcado."
       ]
     },
     {
@@ -1399,7 +5527,7 @@
       ],
       "doses": [
         "10 a 30 mL do xarope, ou 1 comprimido.",
-        "2 ampolas de 10 mL no periférico. Sem velocidade em mEq por hora."
+        "2 ampolas de 10 mL no periférico. Cada ampola de 10 mL a 10% tem cerca de 13,4 mEq."
       ]
     },
     {
@@ -2067,7 +6195,7 @@
         "lactulose"
       ],
       "doses": [
-        "2 comprimidos de espironolactona. 1 ou 2 de furosemida.",
+        "4 comprimidos de espironolactona 25 mg. 1 de furosemida 40 mg.",
         "Ceftriaxona 2 g por dia. Albumina nos dias 1 e 3."
       ]
     },
@@ -2462,7 +6590,7 @@
         "dapagliflozina"
       ],
       "doses": [
-        "Enalapril 5 mg: 60 comprimidos para 30 dias. Carvedilol 3,125 mg: 60 comprimidos. Espironolactona 25 mg: 30 comprimidos.",
+        "Enalapril 5 mg: 30 comprimidos para 30 dias na dose inicial. Carvedilol 3,125 mg: 60 comprimidos. Espironolactona 25 mg: 30 comprimidos.",
         "30 comprimidos, reavaliar em 7 dias",
         "Conforme a autorização"
       ],

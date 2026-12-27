@@ -211,13 +211,13 @@ export const lote11: Ficha[] = [
     sintomas: ["Sangramento digestivo baixo, no título do capítulo"],
     diagnostico:
       "O capítulo manda estabilizar e garantir a perfusão antes de controlar o sangramento. Atentar para choque. Dieta suspensa. Não descreve colonoscopia nem vasoativo.",
-    foco: "Jejum. Omeprazol 40 mg a cada 12 horas. Ondansetrona 1 ampola em 20 minutos, a cada 8 horas.",
+    foco: "Jejum e estabilizar. Omeprazol só na suspeita de sangramento alto. Ondansetrona 1 ampola em 20 minutos, a cada 8 horas.",
     alarmes: ["Sinais de choque"],
     nao_fazer: [
       "Não oferecer dieta: o livro escreve dieta suspensa",
       "Não copiar terlipressina ou octreotida da hemorragia alta: este capítulo não as traz",
     ],
-    fontes: [FONTE],
+    fontes: ["Omeprazol: não trata sangramento baixo. Conduta padrão, sem leitura de fonte nesta conferência.", FONTE],
     confianca: "alta",
     receitas: [
       {
@@ -228,7 +228,7 @@ export const lote11: Ficha[] = [
         linhas: [
           "Prioridade: estabilização hemodinâmica e perfusão. Controle do sangramento depois.",
           "Dieta suspensa.",
-          "Omeprazol (40 mg/10 mL): 1 ampola (40 mg) a cada 12 horas. Pediatria: 1 mg/kg/dia.",
+          "Omeprazol (40 mg/10 mL): 1 ampola (40 mg) a cada 12 horas, só enquanto houver suspeita de sangramento alto. Não trata o sangramento baixo.",
           "Ondansetrona (4 mg/mL), 1 ampola: diluir em 100 mL de SF 0,9% e administrar em 20 minutos, a cada 8 horas.",
         ],
         duracao: "O capítulo não fixa dias nem manda suspender após exame",
@@ -351,7 +351,7 @@ export const lote11: Ficha[] = [
     sintomas: ["Ascite no título. PBE é outro bloco do mesmo capítulo."],
     diagnostico:
       "Dieta hipossódica e diurético de manhã. Na PBE, ceftriaxona 2 g uma vez ao dia, mais albumina.",
-    foco: "Espironolactona 50 mg de manhã. Furosemida 1 a 2 comprimidos de 40 mg de manhã. PBE: 2 g de ceftriaxona ao dia e albumina no dia 1 e no dia 3.",
+    foco: "Espironolactona 100 mg de manhã. Furosemida 40 mg se precisar somar. PBE: 2 g de ceftriaxona ao dia e albumina no dia 1 e no dia 3.",
     alarmes: [
       "PBE: o guia imprimiu ceftriaxona de 8/8 h. A ficha usa 2 g uma vez ao dia.",
       "Albumina 1,5 g/kg no dia 1 e 1 g/kg no dia 3.",
@@ -360,7 +360,7 @@ export const lote11: Ficha[] = [
       "Não repetir ceftriaxona de 8/8 h na PBE",
       "Não tratar redução de peso, tabaco e chocolate como tratamento da ascite",
     ],
-    fontes: [FONTE, "Contradição no capítulo: título ceftriaxona 1 g e, na linha, 2 g IV a cada 8 horas."],
+    fontes: ["Cleveland Clinic Journal of Medicine 2023, ascite: espironolactona 100 a 200 mg, máximo 400; furosemida 40 mg, máximo 160; albumina 1,5 e 1 g/kg.", FONTE, "Contradição no capítulo: título ceftriaxona 1 g e, na linha, 2 g IV a cada 8 horas."],
     confianca: "media",
     receitas: [
       {
@@ -370,11 +370,11 @@ export const lote11: Ficha[] = [
         cenario: "Ascite. Dieta e diurético.",
         linhas: [
           "Dieta hipossódica.",
-          "Espironolactona 25 mg: 2 comprimidos (50 mg) pela manhã.",
-          "Furosemida 40 mg: 01 a 02 comprimidos de manhã.",
+          "Espironolactona 100 mg pela manhã (4 comprimidos de 25 mg ou 1 de 100 mg). Subir, no mínimo a cada 72 horas, até 400 mg por dia.",
+          "Furosemida 40 mg: 1 comprimido de manhã, na ascite que voltou ou não respondeu. Máximo de 160 mg por dia.",
         ],
         duracao: "O capítulo não fixa dias",
-        quantidade: "2 comprimidos de espironolactona. 1 ou 2 de furosemida.",
+        quantidade: "4 comprimidos de espironolactona 25 mg. 1 de furosemida 40 mg.",
         ajustes: "Via oral, pela manhã.",
         alternativa: "Não calcular outra dose.",
         farmacos: ["espironolactona", "furosemida"],

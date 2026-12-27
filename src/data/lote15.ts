@@ -14,13 +14,13 @@ export const lote15: Ficha[] = [
     sintomas: ["O capítulo não descreve confusão nem convulsão. É uma conta de soro a 3%."],
     diagnostico:
       "Quatro passos para subir o sódio com salina a 3%. A ficha antiga Hiponatremia não é este capítulo. O bloco em que o sódio cai está na hipernatremia.",
-    foco: "Preparar 513 mEq/L, calcular a variação de 1 litro e limitar a 8 a 12 mEq em 24 horas.",
+    foco: "Preparar 513 mEq/L, calcular a variação de 1 litro e limitar a 8 mEq em 24 horas no alto risco e 10 no baixo.",
     alarmes: ["O mesmo cálculo pode ser usado se a intenção for uma variação maior nas 3 primeiras horas"],
     nao_fazer: [
       "Não usar soro glicosado nem salina a 0,45% nesta ficha: isso está no capítulo em que o sódio diminui",
       "Não classificar quem tem exatamente 65 anos: o texto só escreve menor que 65 e maior que 65",
     ],
-    fontes: [FONTE],
+    fontes: ["Diretrizes europeia e americana de hiponatremia (PMC9175607): teto de 10 mEq/L em 24 horas e 18 em 48 horas.", FONTE],
     confianca: "media",
     receitas: [
       {
@@ -34,11 +34,11 @@ export const lote15: Ficha[] = [
           "Água corporal: homem menor de 65 anos, peso × 0,6. Homem maior de 65, peso × 0,5. Mulher menor de 65, peso × 0,5. Mulher maior de 65, peso × 0,45.",
           "Sintoma grave, convulsão ou coma: bolus de 150 mL de salina a 3% em 10 minutos. Pode repetir uma vez se o sintoma continuar.",
           "Alto risco de desmielinização: não passar de 8 mEq/L em 24 horas.",
-          "Passo 3. Fora do bolus, o volume de 24 horas mira 8 mEq/L no alto risco, ou no máximo 10 a 12 mEq/L se o risco for baixo.",
+          "Passo 3. Fora do bolus, o volume de 24 horas mira até 8 mEq/L no alto risco. No risco baixo, não passar de 10 mEq/L em 24 horas nem de 18 em 48 horas.",
           "X é o volume, em mL, a infundir em 24 horas. A mesma conta serve se a meta for uma variação maior nas 3 primeiras horas.",
           "Passo 4. Dividir X pelo número de horas (24 h, 3 h etc.). Essa é a velocidade da bomba.",
         ],
-        duracao: "24 horas na regra de 8 a 12 mEq, ou o prazo que a conta usar.",
+        duracao: "24 horas na regra de 8 a 10 mEq, ou o prazo que a conta usar.",
         quantidade: "890 mL mais 110 mL, ou a metade. Sem mililitro por quilo.",
         ajustes: "A frase do passo 2 sai com que que. A idade de 65 anos não entra em nenhuma linha.",
         alternativa: "",
@@ -104,10 +104,10 @@ export const lote15: Ficha[] = [
     foco: "Se houver fósforo alto, corrigir o fósforo antes do cálcio, para não precipitar.",
     alarmes: ["Hiperfosfatemia associada"],
     nao_fazer: [
-      "Não copiar os 3 a 5 minutos do gluconato da hipercalemia: aqui o tempo é 1 hora, ou 5 a 10 horas",
+      "Não correr em 1 hora quem está em tetania ou convulsão: aqui são 10 minutos",
       "Não escolher uma das duas diluições: o texto não escreve ou",
     ],
-    fontes: [FONTE],
+    fontes: ["Merck Manual, hipocalcemia: gluconato de cálcio 10%, 10 mL EV em 10 minutos na tetania.", FONTE],
     confianca: "media",
     receitas: [
       {
@@ -117,12 +117,13 @@ export const lote15: Ficha[] = [
         cenario: "Sintomática.",
         linhas: [
           "Gluconato de cálcio 10% — ampola de 10 mL.",
-          "Diluir 1 ampola em 50 a 100 mL de SF 0,9% e administrar IV em 1 hora.",
-          "Diluir 5 ampolas em 500 mL de SF 0,9% e administrar IV em 5 a 10 horas.",
+          "Tetania, convulsão ou laringoespasmo: 1 ampola (10 mL) EV em 10 minutos, com monitor. Repetir se o sintoma continuar. Muito cuidado em quem usa digoxina.",
+          "Sintoma leve: diluir 1 ampola em 50 a 100 mL de SF 0,9% e administrar IV em 1 hora.",
+          "Manutenção: diluir 5 ampolas em 500 mL de SF 0,9% e administrar IV em 5 a 10 horas.",
           "Pode repetir até a melhora dos sintomas.",
           "Se houver hiperfosfatemia, corrigi-la primeiro.",
         ],
-        duracao: "1 hora, ou 5 a 10 horas. Repetir até melhorar.",
+        duracao: "10 minutos na forma grave, 1 hora na leve, 5 a 10 horas na manutenção.",
         quantidade: "1 ampola ou 5 ampolas, como as duas linhas imprimem.",
         ajustes: "",
         alternativa: "As duas diluições estão em sequência.",
@@ -156,10 +157,10 @@ export const lote15: Ficha[] = [
     foco: "200 a 500 mL por hora, conforme a tolerância. Pamidronato ou ácido zoledrônico, cada um como impresso.",
     alarmes: ["Tolerância ao volume"],
     nao_fazer: [
-      "Não nomear o diurético de alça: o texto não diz furosemida nem miligrama",
+      "Não dar furosemida antes de repor o volume",
       "Não passar o pamidronato de 4/4 h: a dose é única",
     ],
-    fontes: [FONTE],
+    fontes: ["Merck Manual, hipercalcemia: volume antes e furosemida 20 a 40 mg EV se necessário.", FONTE],
     confianca: "media",
     receitas: [
       {
@@ -169,7 +170,7 @@ export const lote15: Ficha[] = [
         cenario: "Como o capítulo escreve.",
         linhas: [
           "Hidratação venosa vigorosa, 200 a 500 mL/h, conforme a tolerância. Sem o nome do soro.",
-          "Depois de iniciado o volume, pode-se associar diurético de alça para aumentar a eliminação renal de cálcio. Sem fármaco e sem dose.",
+          "Só depois de hidratar e se necessário: furosemida 20 a 40 mg EV a cada 2 a 4 horas, com controle de diurese, potássio e magnésio.",
           "Pamidronato 60 a 90 mg IV em dose única, infundido em 2 a 24 horas. Só repetir depois de 7 dias.",
           "Ou ácido zoledrônico 4 mg IV em 15 minutos, também em dose única.",
         ],
@@ -315,7 +316,7 @@ export const lote15: Ficha[] = [
       "Não encurtar a doxiciclina para 14 dias: o texto diz 15",
       "Não tratar a parceria com o esquema de três semanas se o texto manda uma dose, mesmo sem teste reagente",
     ],
-    fontes: [FONTE],
+    fontes: ["Ministério da Saúde, PCDT IST 2022: neurossífilis e doxiciclina por 30 dias na tardia.", FONTE],
     confianca: "alta",
     receitas: [
       {
@@ -343,6 +344,7 @@ export const lote15: Ficha[] = [
         linhas: [
           "Penicilina benzatina 1.200.000 UI — 2 ampolas (2.400.000 UI).",
           "Aplicar 1 ampola IM em cada nádega, a cada 7 dias, em 3 aplicações (7.200.000 UI).",
+          "Sem benzatina e fora da gestação, no protocolo brasileiro: doxiciclina 100 mg VO de 12 em 12 horas, por 30 dias.",
           "Se não houver benzatina: penicilina procaína 600.000 UI — 1 ampola IM, todos os dias, por 17 a 21 dias.",
           "A fonte impressa dessa alternativa é a diretriz europeia de sífilis de 2020.",
         ],
@@ -369,6 +371,23 @@ export const lote15: Ficha[] = [
         alternativa: "",
         farmacos: ["penicilina"],
         confianca: "alta",
+      },
+      {
+        id: "sifilis.neuro",
+        porta: "HOSPITAL",
+        imprimivel: false,
+        cenario: "Neurossífilis, sífilis do olho ou do ouvido.",
+        linhas: [
+          "Penicilina cristalina 3 a 4 milhões UI EV de 4 em 4 horas (18 a 24 milhões por dia), por 14 dias.",
+          "Alternativa fora da gestação: ceftriaxona 2 g EV, 1 vez ao dia, por 10 a 14 dias.",
+          "Repetir o liquor a cada 6 meses até normalizar.",
+        ],
+        duracao: "14 dias.",
+        quantidade: "18 a 24 milhões UI por dia.",
+        ajustes: "Penicilina cristalina: reduzir no rim ruim, pelo risco de convulsão.",
+        alternativa: "Ceftriaxona, fora da gestação.",
+        farmacos: ["penicilina g cristalina", "ceftriaxona"],
+        confianca: "media",
       },
     ],
   },

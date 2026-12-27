@@ -337,7 +337,7 @@ export const lote16: Ficha[] = [
       "Não confundir alergia à vancomicina com a síndrome do homem vermelho",
       "Não unificar esta piperacilina de 6/6 h com a da pielonefrite",
     ],
-    fontes: [FONTE],
+    fontes: ["UCSF, fasceíte necrosante: clindamicina a cada 8 horas, máximo de 900 mg por dose, suspensa após a melhora.", FONTE],
     confianca: "media",
     receitas: [
       {
@@ -370,6 +370,7 @@ export const lote16: Ficha[] = [
         linhas: [
           "Piperacilina + tazobactan 4,5 g/frasco: administrar 1 frasco EV a cada 6 horas, por 10 a 14 dias.",
           "Ou meropenem 1 g/frasco: 1 frasco EV a cada 8 horas, por 10 a 14 dias. A linha não diz administrar.",
+          "Somar clindamicina 900 mg EV a cada 8 horas, para bloquear a toxina do estreptococo. Parar quando houver melhora clínica. Dispensa se estiver usando linezolida.",
         ],
         duracao: "10 a 14 dias.",
         quantidade: "1 frasco de 4,5 g, ou 1 frasco de 1 g.",

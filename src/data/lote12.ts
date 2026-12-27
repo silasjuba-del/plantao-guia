@@ -275,7 +275,7 @@ export const lote12: Ficha[] = [
     sintomas: ["O capítulo do adulto não descreve sede, hálito nem rebaixamento."],
     diagnostico:
       "O título junta CAD e EHH. O trecho do adulto não separa critério de um e de outro: entra direto na insulina. Só prescrever insulina se o potássio inicial for de 3,5 mEq/L ou mais. Quem usa inibidor de SGLT2 pode ter cetoacidose com glicemia abaixo de 200 mg/dL: pedir cetona e gasometria.",
-    foco: "Potássio antes da insulina. Insulina 0,1 UI/kg/h com K de 3,5 ou mais. Soro na primeira hora. Repor potássio abaixo de 5,0.",
+    foco: "Potássio antes da insulina. Insulina 0,1 UI/kg/h com K de 3,5 ou mais; no hiperosmolar sem cetose, 0,05 e sem ataque. Soro na primeira hora. Repor potássio abaixo de 5,0.",
     alarmes: [
       "Insulina só com potássio de 3,5 mEq/L ou mais",
       "Bomba em acesso periférico calibroso e exclusivo",
@@ -302,6 +302,7 @@ export const lote12: Ficha[] = [
           "Insulina regular 100 UI/mL: diluir 1 mL em SF 0,9% 100 mL. Concentração final 1 UI/mL.",
           "Ataque: 0,1 a 0,15 UI/kg IV.",
           "Manutenção: 0,1 UI/kg/h em BIC.",
+          "Estado hiperosmolar sem acidose e com cetona menor que 3,0 mmol/L: 0,05 UI/kg/h em BIC, SEM ataque.",
           "Exemplo do livro, 70 kg: bolus 7 UI IV e BIC 7 UI/h, ou 7 mL/h.",
           "Glicemia capilar a cada 1 hora. Queda ideal de 50 a 70 mg/dL em 1 hora, ou 50% em 2 horas.",
           "Se a queda passar do ideal, ou se a HGT estiver abaixo de 200 a 250 mg/dL: reduzir para 0,05 U/kg/h e adicionar SG 5 a 10%. Na cetoacidose com glicemia abaixo de 200 mg/dL, a glicose entra desde o início.",
@@ -468,14 +469,14 @@ export const lote12: Ficha[] = [
     foco: "Nitrofurantoína de 6/6 h por 7 dias, ou fosfomicina em dose única, ou sulfametoxazol por 3 a 5 dias, ou clavulanato de 8/8 h.",
     alarmes: [
       "Nitrofurantoína até a 38ª semana na gestante",
-      "Evitar nitrofurantoína se a suspeita for pielonefrite ou se o clearance for menor que 30",
+      "Evitar nitrofurantoína se a suspeita for pielonefrite ou se o clearance for menor que 60",
       "Fenazopiridina muda a cor da urina: avisar antes",
     ],
     nao_fazer: [
       "Não pôr ciprofloxacino como primeira linha desta página: o bizu reserva quinolona para caso complicado ou falha",
       "Não inventar os dias da fenazopiridina: a linha não traz prazo",
     ],
-    fontes: [FONTE],
+    fontes: ["Bula da nitrofurantoína (Macrodantina): 6/6 h, contraindicada com clearance menor que 60 e a partir da 38ª semana.", FONTE],
     confianca: "alta",
     receitas: [
       {
@@ -484,7 +485,7 @@ export const lote12: Ficha[] = [
         imprimivel: true,
         cenario: "Cistite, opções numeradas do capítulo. Uma via, não as quatro juntas.",
         linhas: [
-          "Nitrofurantoína 100 mg: 1 comprimido VO a cada 6 horas, por 7 dias. Pode na gestante até a 38ª semana. Evitar se pielonefrite ou clearance menor que 30.",
+          "Nitrofurantoína 100 mg: 1 comprimido VO a cada 6 horas, por 7 dias. Com comida. Pode na gestante só antes da 38ª semana. Não usar na pielonefrite nem com clearance menor que 60.",
           "Ou fosfomicina 3 g, 1 envelope: diluir em um copo de água e tomar VO em dose única, ao deitar, de preferência depois de urinar.",
           "Ou sulfametoxazol + trimetoprima 800 + 160 mg: 1 comprimido VO a cada 12 horas, por 3 a 5 dias. Pediatria: 40 mg/kg/dia a cada 12 horas, por 7 a 10 dias.",
           "Ou amoxicilina + clavulanato 500 + 125 mg: 1 comprimido VO a cada 8 horas, por 7 a 10 dias. Pediatria: 40 mg/kg/dia a cada 8 horas, por 7 a 10 dias.",
@@ -510,13 +511,13 @@ export const lote12: Ficha[] = [
     sintomas: ["O capítulo não lista febre nem dor lombar. Separa não complicada e complicada com sepse."],
     diagnostico:
       "Alta, pielonefrite. Sem melhora em 48 a 72 horas, procurar obstrução. Gestante, queda do estado geral, complicação ou impossibilidade de via oral: internar.",
-    foco: "Sem sepse e em casa: levofloxacino 750 mg 1 vez ao dia por 7 dias, ou ciprofloxacino de 12/12 h por 10 dias, ou clavulanato. Com sepse, cefepima 2 g de 8/8 h ou de 12/12 h.",
+    foco: "Sem sepse e em casa: levofloxacino 750 mg 1 vez ao dia por 7 dias, ou ciprofloxacino de 12/12 h por 7 dias, ou clavulanato. Com sepse, cefepima 2 g de 8/8 h ou de 12/12 h.",
     alarmes: ["Internar gestante, queda do estado geral, complicação ou quem não tolera via oral", "Reavaliar se não melhorar em 48 a 72 horas"],
     nao_fazer: [
       "Não usar cefepima 1 g de 12/12 h na sepse: a dose é 2 g",
       "Não limpar a linha do meropeném: o impresso é 1 ampola EV de 8/a cada 8 horas",
     ],
-    fontes: [FONTE, "Meropeném: a linha impressa é «1 ampola EV de 8/a cada 8 horas, por 10 a 14 dias»."],
+    fontes: ["Merck Manual e IDSA (resumo AAFP 2026): quinolona por 5 a 7 dias.", FONTE, "Meropeném: a linha impressa é «1 ampola EV de 8/a cada 8 horas, por 10 a 14 dias»."],
     confianca: "media",
     receitas: [
       {
@@ -526,10 +527,10 @@ export const lote12: Ficha[] = [
         cenario: "Não complicada por sepse, em comprimido.",
         linhas: [
           "Levofloxacino 750 mg: 1 comprimido VO uma vez ao dia, por 7 dias.",
-          "Ou ciprofloxacino 500 mg: 1 comprimido VO a cada 12 horas, por 10 dias.",
+          "Ou ciprofloxacino 500 mg: 1 comprimido VO a cada 12 horas, por 7 dias. Alongar só se a resposta for lenta ou houver complicação.",
           "Ou amoxicilina + clavulanato 875 + 125 mg: 1 comprimido VO a cada 12 horas, por 10 a 14 dias. Pediatria: 40 mg/kg/dia a cada 8 horas. Essa linha pediátrica não traz os dias.",
         ],
-        duracao: "7 dias, 10 dias, ou 10 a 14 dias, conforme a opção.",
+        duracao: "7 dias na quinolona, ou 10 a 14 dias no clavulanato.",
         quantidade: "1 comprimido por tomada",
         ajustes: "Via oral.",
         alternativa: "Uma das três.",

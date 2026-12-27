@@ -70,7 +70,7 @@ export const lote10: Ficha[] = [
       "Não tratar instável com infusão",
       "Não continuar a amiodarona se aparecer bloqueio AV",
     ],
-    fontes: [FONTE],
+    fontes: ["Bula da amiodarona IV (DailyMed): 150 mg em 10 minutos, 1 mg/min por 6 horas e 0,5 mg/min por 18 horas.", FONTE],
     confianca: "media",
     receitas: [
       {
@@ -79,14 +79,14 @@ export const lote10: Ficha[] = [
         imprimivel: true,
         cenario: "TV com pulso, hemodinamicamente estável.",
         linhas: [
-          "Como o guia escreve o ataque: amiodarona 150 mg/3 mL, 1 ampola (150 mg).",
-          "Na linha seguinte o mesmo guia manda diluir 2 ampolas (300 mg) em 250 mL de SG 5% e correr em 30 minutos.",
+          "Ataque: amiodarona 150 mg/3 mL, 1 ampola (150 mg) em 100 mL de SG 5%, IV em 10 minutos.",
+          "Se a TV voltar, repetir 150 mg em 10 minutos.",
           "Impregnação: 6 ampolas (900 mg) em 500 mL de SG 5%. BIC 34 mL/h (1 mg/min) nas primeiras 6 horas e 17 mL/h (0,5 mg/min) nas 18 horas seguintes.",
         ],
         duracao: "Ataque no PS e impregnação em 24 horas",
         quantidade: "Até 6 ampolas de amiodarona 150 mg/3 mL na impregnação",
         ajustes:
-          "O guia não fecha 1 ampola (150 mg) com a diluição de 2 ampolas (300 mg). Não escolher um dos números por conta deste app. Conferir a ampola e o protocolo da unidade antes de assinar. Se falhar, CVE sincronizada.",
+          "Vigiar pressão, QT e condução. Se falhar, CVE sincronizada.",
         alternativa: "Instável: cardioversão elétrica sincronizada, sem passar pela infusão.",
         farmacos: ["amiodarona"],
         confianca: "media",
@@ -249,7 +249,7 @@ export const lote10: Ficha[] = [
       "Não vasodilatar antes do betabloqueador",
       "Não tratar como crise hipertensiva comum",
     ],
-    fontes: [FONTE],
+    fontes: ["Bula do nitroprussiato (DailyMed): diluir em SG 5%.", FONTE],
     confianca: "alta",
     receitas: [
       {
@@ -276,7 +276,7 @@ export const lote10: Ficha[] = [
         cenario: "Dor e pressão, depois da frequência controlada.",
         linhas: [
           "Morfina 10 mg/mL: diluir 1 ampola (1 mL) em 9 mL de água destilada. Administrar 2 mL EV na hora, conforme a dor.",
-          "Nitroprussiato 50 mg/2 mL: 1 ampola em 248 mL de SF 0,9% (200 mcg/mL). Começar 5 mL/h e titular pela pressão. Só depois do betabloqueador.",
+          "Nitroprussiato 50 mg/2 mL: 1 ampola em 248 mL de SG 5% (200 mcg/mL), protegido da luz. Começar 5 mL/h e titular pela pressão. Só depois do betabloqueador.",
         ],
         duracao: "Até o bloco ou a transferência",
         quantidade: "1 ampola de morfina 10 mg/mL e 1 de nitroprussiato 50 mg",
@@ -310,7 +310,7 @@ export const lote10: Ficha[] = [
       "Não usar enoxaparina 40 mg como dose terapêutica",
       "Não trombolisar TEP estável por este texto",
     ],
-    fontes: [FONTE],
+    fontes: ["Bula da alteplase (DailyMed): 100 mg em 2 horas só na embolia pulmonar maciça.", FONTE],
     confianca: "alta",
     receitas: [
       {
@@ -334,7 +334,7 @@ export const lote10: Ficha[] = [
         id: "tvp.tepinstavel",
         porta: "PS",
         imprimivel: true,
-        cenario: "TEP instável, quando o guia considera trombólise.",
+        cenario: "SÓ embolia pulmonar com choque ou hipotensão. Nunca na trombose da perna isolada.",
         linhas: [
           "Alteplase 50 mg/50 mL: diluir 2 ampolas (100 mg) em 100 mL de SF 0,9% e infundir em 2 horas. Dose máxima escrita: 1,5 mg/kg.",
           "Ou estreptoquinase: 1.500.000 UI EV em 2 horas.",
@@ -343,7 +343,7 @@ export const lote10: Ficha[] = [
         duracao: "Infusão única de alteplase em 2 horas",
         quantidade: "2 ampolas de alteplase 50 mg, ou o esquema de estreptoquinase",
         ajustes:
-          "Sangramento ativo muda a decisão. O guia não lista aqui as contraindicações da trombólise do infarto. Não transpor sem reler.",
+          "Checar contraindicações antes: sangramento ativo, AVC hemorrágico, AVC isquêmico ou cirurgia de crânio recentes, trauma grave.",
         alternativa: "Estável: anticoagular, não trombolisar.",
         farmacos: ["alteplase", "estreptoquinase"],
         confianca: "media",
@@ -363,13 +363,13 @@ export const lote10: Ficha[] = [
     foco: "Sedação para drenar, cefazolina 2 g na hora, analgesia depois.",
     alarmes: [
       "Desvio de mediastino e choque são pneumotórax hipertensivo: descomprimir, não ficar na sedação",
-      "A conta da escetamina no guia não fecha",
+      "Escetamina 50 mg/mL: o guia imprimiu 5 mg por mL, e são 50 mg",
     ],
     nao_fazer: [
       "Não repetir midazolam ou cetamina sem olhar a resposta",
       "Não assumir que 1 mL de escetamina 50 mg/mL seja 5 mg",
     ],
-    fontes: [FONTE],
+    fontes: ["Descompressão imediata: conduta padrão, sem leitura de fonte nesta conferência.", FONTE],
     confianca: "media",
     receitas: [
       {
@@ -378,9 +378,10 @@ export const lote10: Ficha[] = [
         imprimivel: true,
         cenario: "Sedação e antibiótico no momento da drenagem, como o guia escreve.",
         linhas: [
+          "Hipertensivo: descomprimir na hora, com agulha ou toracostomia digital, sem esperar radiografia e sem esperar sedação. Oxigênio. Depois, drenar.",
           "Midazolam 5 mg/mL: 1 mL (5 mg) IV e acompanhar. Repetir com cautela se agitar.",
-          "Escetamina 50 mg/mL, ampola de 10 mL: o guia manda 1 mL e acompanhar a resposta, repetindo com cautela se agitar.",
-          "O parêntese impresso diz '(5 mg)'. 1 mL de 50 mg/mL é 50 mg. Não fechar essa conta aqui.",
+          "Escetamina 50 mg/mL: 1 mL são 50 mg, não 5 mg. Conferir o volume pelo peso antes de aplicar.",
+          "Repetir a sedação só depois de ver a resposta.",
           "Cefazolina 1 g, 2 frascos: diluir em 20 mL de água destilada e fazer IV na hora.",
         ],
         duracao: "Dose do procedimento",

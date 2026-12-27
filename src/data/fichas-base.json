@@ -172,6 +172,7 @@
       "Não imprimir sacubitril nem dapagliflozina como item do básico"
     ],
     "fontes": [
+      "Revisão de doses na insuficiência cardíaca com fração reduzida (PMC8670639): enalapril 2,5 mg de 12/12 h, alvo de 10 a 20 mg.",
       "Portaria Conjunta que aprova o PCDT de ICFEr, 2024",
       "Conitec: dapagliflozina 10 mg 1 vez ao dia na ICFEr sintomática NYHA II–IV com FEVE ≤ 40% em terapia padrão",
       "Rename 2024: carvedilol e espironolactona no básico",
@@ -185,14 +186,14 @@
         "imprimivel": true,
         "cenario": "Adulto compensado, PA sistólica em geral ≥ 100 mmHg, K ≤ 5,0, sem congestão importante no dia.",
         "linhas": [
-          "Maleato de enalapril 5 mg: 1 comprimido de 12 em 12 horas. Alvo usual 10 mg de 12 em 12 horas, dobrando a cada 2 semanas se a pressão e a creatinina permitirem.",
+          "Maleato de enalapril 5 mg: começar com meio comprimido (2,5 mg) de 12 em 12 horas. Dobrar a cada 2 semanas até 10 a 20 mg de 12 em 12 horas, se pressão, potássio e creatinina permitirem.",
           "Carvedilol 3,125 mg: 1 comprimido de 12 em 12 horas. Dobrar a cada 2 semanas até 25 mg de 12 em 12 horas se o peso for menor que 85 kg. Se o peso for 85 kg ou mais, o alvo usual é 50 mg de 12 em 12 horas.",
           "Espironolactona 25 mg: 1 comprimido pela manhã.",
           "Dosar potássio e creatinina em 1 semana e a cada aumento de dose."
         ],
         "duracao": "Uso contínuo, titulação",
-        "quantidade": "Enalapril 5 mg: 60 comprimidos para 30 dias. Carvedilol 3,125 mg: 60 comprimidos. Espironolactona 25 mg: 30 comprimidos.",
-        "ajustes": "Se a PA estiver baixa, começar só o enalapril em 2,5 mg de 12 em 12 horas (meio comprimido de 5 mg, se a bula do produto permitir) e deixar o carvedilol para a semana seguinte.",
+        "quantidade": "Enalapril 5 mg: 30 comprimidos para 30 dias na dose inicial. Carvedilol 3,125 mg: 60 comprimidos. Espironolactona 25 mg: 30 comprimidos.",
+        "ajustes": "Se a PA estiver baixa, começar só o enalapril e deixar o carvedilol para a semana seguinte.",
         "alternativa": "Captopril 6,25 a 12,5 mg de 8 em 8 horas no lugar do enalapril quando se quer efeito mais curto. Não juntar os dois.",
         "farmacos": [
           "enalapril",
@@ -2081,6 +2082,7 @@
       "Não repetir claritromicina se já falhou"
     ],
     "fontes": [
+      "5º Consenso Brasileiro de H. pylori: bismuto, metronidazol e tetraciclina como primeira escolha. Doses: Portal Afya, resumo do consenso.",
       "Duração de 14 dias é o padrão atual dos esquemas. Rename 2024: omeprazol e amoxicilina no básico."
     ],
     "confianca": "media",
@@ -2093,7 +2095,8 @@
         "linhas": [
           "Não imprimir até confirmar no município: claritromicina 500 mg e metronidazol em comprimido.",
           "Esquema alvo, se os quatro existirem: omeprazol 20 mg de 12 em 12 horas, amoxicilina 1 g (dois comprimidos de 500 mg) de 12 em 12 horas, claritromicina 500 mg de 12 em 12 horas e metronidazol 400 ou 500 mg de 12 em 12 horas, todos por 14 dias.",
-          "Sem claritromicina disponível, não inventar outro macrolídeo. Encaminhar ao fluxo local."
+          "Sem claritromicina disponível, não inventar outro macrolídeo. Encaminhar ao fluxo local.",
+          "Se houver bismuto e tetraciclina, preferir, por 14 dias: omeprazol 40 mg de 12 em 12 horas, subcitrato de bismuto 240 mg de 12 em 12 horas, metronidazol 400 a 500 mg de 6 em 6 horas e tetraciclina 500 mg de 6 em 6 horas."
         ],
         "duracao": "14 dias",
         "quantidade": "Só imprimir quando as apresentações existirem",
@@ -2218,6 +2221,7 @@
       "Não deixar em jejum prolongado se estiver melhorando"
     ],
     "fontes": [
+      "WATERFALL 2022, em Cleveland Clinic Journal of Medicine 2024: soro agressivo aumentou a sobrecarga (20,5% contra 6,3%) sem benefício.",
       "Antibiótico profilático não melhora a pancreatite intersticial"
     ],
     "confianca": "alta",
@@ -2229,6 +2233,7 @@
         "cenario": "Pancreatite aguda.",
         "linhas": [
           "Encaminhar. Analgesia no caminho conforme o serviço.",
+          "Ringer lactato EV 1,5 mL/kg por hora. Antes, 10 mL/kg só se houver falta de volume. Reavaliar com frequência e reduzir se congestionar. Mais cautela no cardiopata, no renal e no cirrótico.",
           "Sem antibiótico de rotina.",
           "A causa biliar pode precisar de CPRE se houver colangite associada."
         ],
@@ -2585,7 +2590,7 @@
         "linhas": [
           "Ibuprofeno 600 mg: 1 comprimido no início da dor. Pode repetir uma vez após 8 horas se precisar.",
           "Máximo 1200 mg no dia nesta minuta.",
-          "Se as crises passarem de 4 por mês, marcar retorno para profilaxia. Sem valproato."
+          "Se as crises passarem de 4 por mês, marcar retorno para profilaxia. Sem valproato. Topiramato não se usa na gestação e reduz o efeito do anticoncepcional oral."
         ],
         "duracao": "Sintomático",
         "quantidade": "10 comprimidos, para não virar uso diário",

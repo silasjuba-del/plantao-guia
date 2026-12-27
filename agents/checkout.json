@@ -1,10 +1,10 @@
 {
   "regra": "Um agente, um worktree. Com status aberto, ninguém declara outro.",
-  "status": "livre",
-  "worktree": null,
-  "agente": null,
-  "branch": null,
-  "desde": null,
+  "status": "aberto",
+  "worktree": "principal",
+  "agente": "claude",
+  "branch": "revisao-emergencias",
+  "desde": "2026-12-27T21:53:56.707Z",
   "parou_em": {
     "lote": "Lote 18",
     "fichas": 145,

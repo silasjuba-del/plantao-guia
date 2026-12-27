@@ -3,7 +3,6 @@ import type { Ficha } from "./types";
 export const lote18: Ficha[] = [
   {
     id: "pcr",
-    novo: true,
     especialidade: "emergencia",
     nome: "Parada cardiorrespiratória",
     cid: "I46.9",
@@ -107,7 +106,6 @@ export const lote18: Ficha[] = [
   },
   {
     id: "estado-de-mal",
-    novo: true,
     especialidade: "neurologia",
     nome: "Estado de mal epiléptico",
     cid: "G41",
@@ -138,6 +136,7 @@ export const lote18: Ficha[] = [
       "Não tratar eclâmpsia como epilepsia comum.",
     ],
     fontes: [
+      "Revisão brasileira de estado de mal epiléptico (Thieme): informa que valproato e lorazepam IV não estão disponíveis no Brasil.",
       "Folha da Ala Vermelha, revisada em 27/12/2026.",
       "Bulas de levetiracetam, valproato e fenitoína injetáveis (FDA).",
       "Fenitoína: a folha usa 20 mg/kg; a bula, 10 a 15 mg/kg. Decidir pelo protocolo da unidade.",
@@ -168,7 +167,7 @@ export const lote18: Ficha[] = [
         cenario: "A crise continua depois do benzodiazepínico. Escolher uma.",
         linhas: [
           "Levetiracetam 60 mg/kg IV, máximo 4.500 mg, em 15 minutos.",
-          "Ou valproato 40 mg/kg IV, máximo 3.000 mg.",
+          "Ou valproato 40 mg/kg IV, máximo 3.000 mg, só se o hospital tiver a ampola. Não usar em gestante.",
           "Ou fenitoína 20 mg/kg IV, no máximo 50 mg/min, com ECG e pressão.",
           "Não parou: via aérea, UTI, midazolam ou propofol contínuo e EEG.",
         ],
@@ -184,7 +183,6 @@ export const lote18: Ficha[] = [
   },
   {
     id: "meningite",
-    novo: true,
     especialidade: "infeccao",
     nome: "Meningite bacteriana",
     cid: "G00",
@@ -264,7 +262,6 @@ export const lote18: Ficha[] = [
   },
   {
     id: "eclampsia",
-    novo: true,
     especialidade: "obstetricia",
     nome: "Eclâmpsia",
     cid: "O15",
@@ -357,7 +354,6 @@ export const lote18: Ficha[] = [
   },
   {
     id: "hpp",
-    novo: true,
     especialidade: "obstetricia",
     nome: "Hemorragia pós-parto",
     cid: "O72",
@@ -419,7 +415,6 @@ export const lote18: Ficha[] = [
   },
   {
     id: "politrauma",
-    novo: true,
     especialidade: "emergencia",
     nome: "Politrauma, xABCDE",
     cid: "T07",
@@ -483,7 +478,6 @@ export const lote18: Ficha[] = [
   },
   {
     id: "choque-hemorragico",
-    novo: true,
     especialidade: "emergencia",
     nome: "Choque hemorrágico",
     cid: "R57.1",
@@ -541,7 +535,6 @@ export const lote18: Ficha[] = [
   },
   {
     id: "sca-sem-supra",
-    novo: true,
     especialidade: "cardiologia",
     nome: "Síndrome coronariana aguda sem supra de ST",
     cid: "I20.0",

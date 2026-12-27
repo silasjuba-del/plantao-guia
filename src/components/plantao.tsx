@@ -309,24 +309,28 @@ function FichaView({
         </Section>
       ) : null}
 
-      <Section titulo="Atenção" tom="alerta">
-        <ul className="flex flex-col gap-2">
-          {ficha.alarmes.map((s) => (
-            <li key={s} className="flex gap-2 text-sm">
-              <TriangleAlert className="mt-0.5 size-4 shrink-0 text-primary" aria-hidden="true" />
-              <span>{s}</span>
-            </li>
-          ))}
-        </ul>
-      </Section>
+      {ficha.alarmes.length > 0 ? (
+        <Section titulo="Atenção" tom="alerta">
+          <ul className="flex flex-col gap-2">
+            {ficha.alarmes.map((s) => (
+              <li key={s} className="flex gap-2 text-sm">
+                <TriangleAlert className="mt-0.5 size-4 shrink-0 text-primary" aria-hidden="true" />
+                <span>{s}</span>
+              </li>
+            ))}
+          </ul>
+        </Section>
+      ) : null}
 
-      <Section titulo="Não fazer">
-        <ul className="flex flex-col gap-1 text-sm text-muted">
-          {ficha.nao_fazer.map((s) => (
-            <li key={s}>{s}</li>
-          ))}
-        </ul>
-      </Section>
+      {ficha.nao_fazer.length > 0 ? (
+        <Section titulo="Não fazer">
+          <ul className="flex flex-col gap-1 text-sm text-muted">
+            {ficha.nao_fazer.map((s) => (
+              <li key={s}>{s}</li>
+            ))}
+          </ul>
+        </Section>
+      ) : null}
 
       <div className="mt-6 flex flex-col gap-3">
         {ficha.receitas.map((r) => (

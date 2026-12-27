@@ -559,10 +559,10 @@ export const lote17: Ficha[] = [
     sinonimos: ["naloxona", "morfina em excesso"],
     sintomas: ["O capítulo não descreve a pupila nem a frequência respiratória."],
     diagnostico: "Naloxona em bolus, com doses crescentes. O texto não escreve a escada numérica.",
-    foco: "0,4 mg EV em bolus. Repetir em doses crescentes a cada 2 a 3 minutos, até 15 mg.",
+    foco: "Ventilar antes de tudo. Naloxona 0,4 mg EV, menos no dependente. Sem resposta após 10 mg, procurar outra causa.",
     alarmes: [],
     nao_fazer: ["Não inventar a sequência 0,4 depois 0,8 depois 2: o texto só diz doses crescentes"],
-    fontes: [FONTE],
+    fontes: ["Bula da naloxona (DailyMed): rever o diagnóstico após 10 mg. StatPearls: 0,04 a 0,1 mg no dependente.", FONTE],
     confianca: "media",
     receitas: [
       {
@@ -573,11 +573,12 @@ export const lote17: Ficha[] = [
         linhas: [
           "Naloxona 0,4 mg/mL, ampola de 1 mL.",
           "0,4 mg EV em bolus.",
-          "Pode repetir em doses crescentes a cada 2 a 3 minutos, até 15 mg.",
+          "Dependente ou uso crônico, ainda respirando: começar com 0,04 a 0,1 mg EV e repetir até respirar bem. Em apneia: 1 a 2 mg EV.",
+          "Pode repetir em doses crescentes a cada 2 a 3 minutos. Sem resposta após 10 mg no total, procurar outra causa.",
         ],
-        duracao: "A cada 2 a 3 minutos, até o teto de 15 mg.",
-        quantidade: "Primeiro bolus: 1 ampola de 0,4 mg. O teto acumulado escrito é 15 mg.",
-        ajustes: "Não há bomba nesta página.",
+        duracao: "A cada 2 a 3 minutos, até 10 mg no total.",
+        quantidade: "Primeiro bolus: 1 ampola de 0,4 mg. O total antes de rever o diagnóstico é 10 mg.",
+        ajustes: "O efeito da naloxona passa antes do efeito do opioide: observar e repetir se voltar a deprimir.",
         alternativa: "",
         farmacos: ["naloxona"],
         confianca: "media",
@@ -688,9 +689,9 @@ export const lote17: Ficha[] = [
     alarmes: ["Refratariedade"],
     nao_fazer: [
       "Não copiar o haloperidol da intoxicação alcoólica",
-      "Não fechar o parêntese da apresentação: o texto abre e não fecha",
+      "Não dar propofol nem fenobarbital sem via aérea e monitor à mão",
     ],
-    fontes: [FONTE],
+    fontes: ["Merck Manual, encefalopatia de Wernicke: tiamina 500 mg EV, 3 vezes ao dia.", FONTE],
     confianca: "media",
     receitas: [
       {
@@ -700,6 +701,7 @@ export const lote17: Ficha[] = [
         cenario: "Base e agitação, iguais na numeração à intoxicação, até o lorazepam.",
         linhas: [
           "Medir a glicemia. Tiamina 100 mg IV antes ou junto da glicose.",
+          "Confusão, alteração dos olhos ou marcha instável (suspeita de Wernicke): tiamina 500 mg EV em 30 minutos, 3 vezes ao dia, por pelo menos 2 dias. Depois 250 mg EV ou IM por dia, por 5 dias.",
           "Glicose só se a glicemia estiver baixa: 4 ampolas de glicose a 50%, ou um frasco de soro glicosado a 5%.",
           "Agitação: diazepam 5 mg/mL, ampola de 2 mL, diluída em 8 mL de água destilada. 5 mL (5 mg) EV, imediatamente.",
           "Ou midazolam 1 mg/mL ou 5 mg/mL: o equivalente a 2 mg IM, imediatamente.",
@@ -718,12 +720,12 @@ export const lote17: Ficha[] = [
         imprimivel: true,
         cenario: "Refratário. Não é o haloperidol.",
         linhas: [
-          "Fenobarbital (100 mg/mL ou 200 mg/mL. O parêntese não fecha.",
-          "Administrar o equivalente a 130 mg, diluído em 100 mL de SF 0,9%, EV, imediatamente.",
+          "Fenobarbital, ampola de 100 mg/mL ou de 200 mg/mL: conferir qual é a da unidade.",
+          "Fenobarbital 130 mg (1,3 mL da de 100 mg/mL ou 0,65 mL da de 200 mg/mL), diluído em 100 mL de SF 0,9%, EV, imediatamente.",
           "Ou propofol 10 mg/mL ou 20 mg/mL: 1 mg/kg EV, lentamente. Pode ir sem diluição.",
         ],
         duracao: "Imediato.",
-        quantidade: "130 mg, sem dizer quantos mililitros de qual apresentação. Propofol 1 mg/kg.",
+        quantidade: "130 mg: 1,3 mL ou 0,65 mL, conforme a ampola. Propofol 1 mg/kg.",
         ajustes: "",
         alternativa: "Propofol.",
         farmacos: ["fenobarbital", "propofol"],
