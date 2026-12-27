@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-27T21:53:46.710Z",
+  "gerado_em": "2026-12-27T22:03:23.418Z",
   "fichas_plantao": 360,
   "contagem": {
     "plantao_lotes": 313,
@@ -711,9 +711,12 @@
       "novo": true,
       "sinonimos": [],
       "farmacos": [
+        "amiodarona",
+        "itraconazol",
         "omeprazol",
         "domperidona",
-        "amitriptilina"
+        "amitriptilina",
+        "cetoconazol"
       ],
       "doses": [
         "Pela dose e pelo tempo da linha."
@@ -828,9 +831,7 @@
       "especialidade": "gastroenterologia",
       "novo": true,
       "sinonimos": [],
-      "farmacos": [
-        "pancrelipase"
-      ],
+      "farmacos": [],
       "doses": [
         "Pela dose e pelo tempo da linha."
       ]
