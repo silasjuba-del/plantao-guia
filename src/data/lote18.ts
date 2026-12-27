@@ -539,4 +539,89 @@ export const lote18: Ficha[] = [
       },
     ],
   },
+  {
+    id: "sca-sem-supra",
+    novo: true,
+    especialidade: "cardiologia",
+    nome: "Síndrome coronariana aguda sem supra de ST",
+    cid: "I20.0",
+    sinonimos: ["SCA", "síndrome coronariana aguda", "IAM sem supra", "NSTEMI", "angina instável"],
+    definicao:
+      "Síndrome coronariana aguda sem supra de ST: placa instável com trombo que em geral não fecha a artéria por completo. Inclui angina instável e infarto sem supra.",
+    epidemiologia:
+      "É a apresentação mais comum da síndrome coronariana que chega ao serviço. O risco nas horas seguintes sobe com idade, troponina, alteração do ECG e instabilidade.",
+    fisiopatologia:
+      "Ruptura de placa, trombo suboclusivo, embolização distal e vasoconstrição. A isquemia é sobretudo subendocárdica: o ST desce, inverte a T, ou o ECG chega normal.",
+    sintomas: [
+      "Dor anginosa em repouso, prolongada, ou em crescendo em quem já tinha angina.",
+      "Equivalentes: dispneia, epigastralgia, sudorese, náusea — sobretudo idoso, mulher e diabético.",
+      "Instabilidade: edema, hipotensão, arritmia, dor que não cede.",
+    ],
+    diagnostico:
+      "ECG em 10 minutos e de novo se a dor mudar: infra de ST, T invertida ou normal. Troponina seriada, nunca uma só. Dissecção se afasta antes de anticoagular.",
+    foco: "AAS, anticoagulante e a hora do cateterismo. Nunca fibrinolítico.",
+    alarmes: [
+      "Cateterismo imediato: dor que não cede, choque, arritmia grave, insuficiência cardíaca ou ST que muda",
+      "Dor migratória, pulso ou PA assimétricos: dissecção",
+    ],
+    nao_fazer: [
+      "Não dar fibrinolítico sem supra (ou equivalente verdadeiro).",
+      "Não anticoagular dissecção de aorta.",
+      "Não empilhar ticagrelor e clopidogrel.",
+    ],
+    fontes: [
+      "Folha da Ala Vermelha, conferida em 27/12/2026. Rascunho: falta a aprovação do médico.",
+      "AAS, ticagrelor, prasugrel e clopidogrel: ACC/AHA 2025.",
+      "Heparina 60 a 70 U/kg, fondaparinux, nitroglicerina e morfina: Manual Merck.",
+      "Enoxaparina e ticagrelor, rim e fígado: bulas (FDA).",
+    ],
+    confianca: "media",
+    receitas: [
+      {
+        id: "sca.base",
+        porta: "HOSPITAL",
+        imprimivel: true,
+        cenario: "Na chegada.",
+        linhas: [
+          "AAS 200 a 300 mg VO, mastigado. Depois 75 a 100 mg/dia.",
+          "Enoxaparina 1 mg/kg SC de 12/12 h.",
+          "Ou heparina 60 a 70 U/kg IV (máximo 5.000 U) e 12 a 15 U/kg/h (máximo 1.000 U/h), se o cateterismo for imediato.",
+          "Ou fondaparinux 2,5 mg SC por dia, se não vai para cateterismo.",
+          "Dor ou PA alta: nitroglicerina IV a partir de 5 mcg/min.",
+          "Estatina de alta intensidade. Betabloqueador VO se não houver contraindicação.",
+        ],
+        duracao: "Anticoagulante até a revascularização ou a estabilização, no mínimo 2 dias.",
+        quantidade: "",
+        ajustes:
+          "Rim, ClCr abaixo de 30: enoxaparina 1 mg/kg SC de 24/24 h. Anticoagulante contraindicado com sangramento ativo ou plaquetopenia por heparina. Nitrato: não usar com PAS abaixo de 90, infarto de VD, sildenafila há menos de 24 h ou tadalafila há menos de 48 h.",
+        alternativa: "",
+        farmacos: [
+          "ácido acetilsalicílico",
+          "enoxaparina",
+          "heparina",
+          "fondaparinux",
+          "nitroglicerina",
+        ],
+        confianca: "media",
+      },
+      {
+        id: "sca.p2y12",
+        porta: "HOSPITAL",
+        imprimivel: true,
+        cenario: "Segundo antiagregante: escolher um só.",
+        linhas: [
+          "Estratégia invasiva: ticagrelor 180 mg VO, depois 90 mg de 12/12 h.",
+          "Prasugrel 60 mg VO só com a anatomia conhecida, depois 10 mg/dia.",
+          "Conservadora ou sem ticagrelor: clopidogrel 300 a 600 mg VO, depois 75 mg/dia. 600 mg se há ICP prevista.",
+        ],
+        duracao: "Em geral 12 meses.",
+        quantidade: "",
+        ajustes:
+          "Ticagrelor: sem ajuste renal; evitar na insuficiência hepática grave; contraindicado com hemorragia intracraniana prévia ou sangramento ativo; causa dispneia e bradicardia. Prasugrel: contraindicado com AVC ou AIT prévio; evitar com 75 anos ou mais ou menos de 60 kg.",
+        alternativa: "",
+        farmacos: ["ticagrelor", "prasugrel", "clopidogrel"],
+        confianca: "media",
+      },
+    ],
+  },
 ];

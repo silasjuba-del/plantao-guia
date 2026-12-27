@@ -1,8 +1,8 @@
 {
-  "gerado_em": "2026-12-27T04:42:25.025Z",
-  "fichas_plantao": 144,
+  "gerado_em": "2026-12-27T11:45:33.127Z",
+  "fichas_plantao": 145,
   "contagem": {
-    "plantao_lotes": 97,
+    "plantao_lotes": 98,
     "plantao_base": 47,
     "clinica": 39,
     "cardio": 29,
@@ -176,6 +176,34 @@
         "ácido tranexâmico",
         "hemocomponentes",
         "gluconato de cálcio"
+      ],
+      "doses": []
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 18",
+      "arquivo": "src/data/lote18.ts",
+      "id": "sca-sem-supra",
+      "nome": "Síndrome coronariana aguda sem supra de ST",
+      "cid": "I20.0",
+      "especialidade": "cardiologia",
+      "novo": true,
+      "sinonimos": [
+        "SCA",
+        "síndrome coronariana aguda",
+        "IAM sem supra",
+        "NSTEMI",
+        "angina instável"
+      ],
+      "farmacos": [
+        "ácido acetilsalicílico",
+        "enoxaparina",
+        "heparina",
+        "fondaparinux",
+        "nitroglicerina",
+        "ticagrelor",
+        "prasugrel",
+        "clopidogrel"
       ],
       "doses": []
     },
@@ -1057,7 +1085,7 @@
       "doses": [
         "Paracetamol 750 mg, não 750 g.",
         "Ondansetrona aqui é 4 mg/2 mL, não 4 mg/mL.",
-        "20a% fica como impresso. Hematócito também. Vasoativa sem fármaco."
+        "Pelo peso, em cada fase."
       ]
     },
     {
@@ -2110,11 +2138,12 @@
       "farmacos": [
         "glicose",
         "glucagon",
-        "tiamina"
+        "tiamina",
+        "octreotida"
       ],
       "doses": [
-        "4 ampolas de glicose a 50%. Glucagon 1 a 2 mg.",
-        "Pelo peso, na faixa da idade"
+        "Glicose 50%, ampola de 10 mL = 5 g. O guia usa 4 ampolas = 20 g.",
+        "Pelo peso e pela idade."
       ]
     },
     {
@@ -2476,13 +2505,23 @@
         "IAM",
         "infarto",
         "ataque cardíaco",
-        "síndrome coronariana aguda",
-        "SCA",
         "dor torácica",
-        "dor no peito"
+        "dor no peito",
+        "IAM com supra",
+        "STEMI"
       ],
       "farmacos": [
-        "aas"
+        "aas",
+        "ácido acetilsalicílico",
+        "nitroglicerina",
+        "morfina",
+        "ticagrelor",
+        "prasugrel",
+        "clopidogrel",
+        "heparina",
+        "tenecteplase",
+        "alteplase",
+        "enoxaparina"
       ],
       "doses": [
         "Não é receita para casa"
@@ -2503,9 +2542,15 @@
         "emergência hipertensiva",
         "pressão muito alta"
       ],
-      "farmacos": [],
+      "farmacos": [
+        "nitroprussiato de sódio",
+        "esmolol",
+        "metoprolol",
+        "nitroglicerina"
+      ],
       "doses": [
-        "Sem fármaco novo de ação rápida"
+        "Sem fármaco novo de ação rápida",
+        "1 frasco de 50 mg por bolsa de 250 mL."
       ],
       "aviso": "Não é transcrição do guia. Sepse e celulite antigas ficam. Não reescrever."
     },
@@ -3228,7 +3273,14 @@
         "melena",
         "vômito com sangue"
       ],
-      "farmacos": [],
+      "farmacos": [
+        "pantoprazol",
+        "eritromicina",
+        "concentrado de hemácias",
+        "terlipressina",
+        "octreotida",
+        "ceftriaxona"
+      ],
       "doses": [
         "Sem receita"
       ],
@@ -3249,10 +3301,16 @@
         "falta de ar"
       ],
       "farmacos": [
-        "salbutamol"
+        "salbutamol",
+        "ipratrópio",
+        "prednisona",
+        "hidrocortisona",
+        "metilprednisolona",
+        "sulfato de magnésio"
       ],
       "doses": [
-        "Conforme o frasco"
+        "Conforme o frasco",
+        "Sulfato de magnésio 50%: 4 mL = 2 g, diluir antes de infundir."
       ],
       "aviso": "Não é transcrição do guia. Sepse e celulite antigas ficam. Não reescrever."
     },
@@ -3273,7 +3331,13 @@
       "farmacos": [
         "salbutamol",
         "prednisona",
-        "amoxicilina"
+        "amoxicilina",
+        "ipratrópio",
+        "metilprednisolona",
+        "clavulanato",
+        "azitromicina",
+        "doxiciclina",
+        "levofloxacino"
       ],
       "doses": [
         "Amoxicilina: 15 comprimidos, só se a linha do escarro for usada"
@@ -3316,9 +3380,15 @@
         "derrame",
         "déficit súbito"
       ],
-      "farmacos": [],
+      "farmacos": [
+        "tenecteplase",
+        "alteplase",
+        "ácido acetilsalicílico",
+        "clopidogrel"
+      ],
       "doses": [
-        "Sem receita"
+        "Sem receita",
+        "Tenecteplase: menos de 60 kg, 15 mg; 60 a 69 kg, 17,5 mg; 70 a 79 kg, 20 mg; 80 a 89 kg, 22,5 mg; 90 kg ou mais, 25 mg."
       ],
       "aviso": "Não é transcrição do guia. Sepse e celulite antigas ficam. Não reescrever."
     },

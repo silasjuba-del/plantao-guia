@@ -317,28 +317,47 @@
       "IAM",
       "infarto",
       "ataque cardíaco",
-      "síndrome coronariana aguda",
-      "SCA",
       "dor torácica",
-      "dor no peito"
+      "dor no peito",
+      "IAM com supra",
+      "STEMI"
     ],
+    "definicao": "Necrose aguda do miocárdio por oclusão coronária, vista no ECG como supra de ST ou equivalente. A reperfusão não espera a troponina.",
+    "epidemiologia": "Causa maior de morte súbita no adulto. Mais frequente com idade, tabagismo, diabetes, hipertensão e coronariopatia prévia. No idoso, na mulher e no diabético a dor típica falta mais vezes.",
+    "fisiopatologia": "Ruptura ou erosão de placa com trombo oclusivo. A isquemia transmural eleva o ST. O tempo sem fluxo decide quanto músculo se perde. A coronária direita proximal pode derrubar o ventrículo direito.",
     "sintomas": [
-      "Dor ou aperto no peito em repouso, prolongada",
-      "Suor, náusea, falta de ar, irradiação para braço ou mandíbula"
+      "Dor torácica opressiva, em aperto ou queimação, em geral acima de 20 minutos, com irradiação para braço, mandíbula ou dorso.",
+      "Sudorese fria, náusea, dispneia, palidez ou sensação de morte.",
+      "Equivalente isquêmico: dispneia, síncope, epigastralgia ou fadiga súbita — mais comum em idoso, mulher e diabético.",
+      "Instabilidade: hipotensão, choque, edema agudo, arritmia ou síncope.",
+      "Infarto de ventrículo direito: supra em V4R, hipotensão que piora com nitrato, turgência jugular com pulmão limpo."
     ],
-    "diagnostico": "ECG em até 10 minutos onde houver desfibrilador e quem saiba ler. Supra de ST é transferência imediata. Esta ficha não trombolisa.",
-    "foco": "Acionar o SAMU. Se não houver alergia nem sangramento ativo, ácido acetilsalicílico 200 a 300 mg para mastigar enquanto o transporte chega. O restante do tratamento é hospitalar.",
+    "diagnostico": "ECG em até 10 minutos. Supra de ST em duas derivações contíguas, ou bloqueio de ramo esquerdo novo com clínica típica, decide a reperfusão sem esperar troponina. Na UBS: transferência imediata, sem trombolisar. No hospital: ICP em até 90 minutos, ou até 120 se precisar transferir. Se não couber, fibrinolítico em até 30 minutos.",
+    "foco": "AAS 200 a 300 mg mastigado e reperfusão pelo relógio. Na UBS: AAS e SAMU.",
     "alarmes": [
-      "Parada, hipotensão, edema agudo de pulmão"
+      "Parada, hipotensão, edema agudo de pulmão",
+      "Supra em V4R, hipotensão e pulmão limpo: infarto de ventrículo direito, sem nitrato",
+      "Dor que volta depois da reperfusão é reoclusão até prova em contrário"
     ],
     "nao_fazer": [
       "Não aplicar trombolítico na UBS sem protocolo escrito e sem ECG",
-      "Não reter o paciente para completar exames"
+      "Não reter o paciente para completar exames",
+      "Não esperar troponina para reperfundir um supra claro.",
+      "Não oxigenar quem está confortável com saturação boa.",
+      "Não dar nitrato no infarto de VD nem depois de sildenafil.",
+      "Não usar a dose de alteplase do AVC neste cenário."
     ],
     "fontes": [
-      "Via aberta do infarto: tempo até a reperfusão. Rename não transforma a UBS em sala de hemodinâmica."
+      "Via aberta do infarto: tempo até a reperfusão. Rename não transforma a UBS em sala de hemodinâmica.",
+      "Folha da Ala Vermelha, conferida em 27/12/2026. Rascunho: falta a aprovação do médico.",
+      "AAS, P2Y12, oxigênio e tempos: diretriz ACC/AHA 2025 de síndrome coronariana aguda.",
+      "Heparina na ICP, 70 a 100 U/kg: ACC/AHA 2025. A folha trazia 60 U/kg, que é a dose com fibrinolítico.",
+      "Tenecteplase, alteplase, clopidogrel, enoxaparina e heparina com fibrinolítico: diretriz ESC 2023, tabela suplementar S10.",
+      "Contraindicações ao fibrinolítico: revisão de infarto com supra, PMC8128486.",
+      "Nitroglicerina e morfina: Manual Merck.",
+      "Enoxaparina e ticagrelor no rim e no fígado: bulas (FDA)."
     ],
-    "confianca": "alta",
+    "confianca": "media",
     "receitas": [
       {
         "id": "iam.samu",
@@ -359,6 +378,78 @@
           "aas"
         ],
         "confianca": "alta"
+      },
+      {
+        "id": "iam.hospital",
+        "porta": "HOSPITAL",
+        "imprimivel": true,
+        "cenario": "Todo infarto com supra, na chegada.",
+        "linhas": [
+          "AAS 200 a 300 mg VO, mastigado, se ainda não recebeu. Depois 75 a 100 mg/dia.",
+          "Oxigênio só se a SpO2 estiver abaixo de 90%.",
+          "Dor, hipertensão ou congestão: nitroglicerina 0,4 mg SL, até 3 doses, ou IV a partir de 5 mcg/min, subindo aos poucos.",
+          "Dor que não cede ao nitrato: morfina 2 a 4 mg IV.",
+          "Estatina de alta intensidade na internação. Betabloqueador VO em 24 h se não houver congestão, choque, bloqueio ou broncoespasmo."
+        ],
+        "duracao": "AAS contínuo.",
+        "quantidade": "",
+        "ajustes": "Nitrato: não usar com PAS abaixo de 90, infarto de VD, sildenafila há menos de 24 h ou tadalafila há menos de 48 h. Causa hipotensão e cefaleia. Morfina: atrasa o efeito do antiagregante oral e deprime a respiração.",
+        "alternativa": "Alergia verdadeira ao AAS: discutir com a hemodinâmica.",
+        "farmacos": [
+          "ácido acetilsalicílico",
+          "nitroglicerina",
+          "morfina"
+        ],
+        "confianca": "media"
+      },
+      {
+        "id": "iam.icp",
+        "porta": "HOSPITAL",
+        "imprimivel": true,
+        "cenario": "Vai para ICP primária.",
+        "linhas": [
+          "AAS mais um segundo antiagregante, nunca dois: ticagrelor 180 mg VO, depois 90 mg de 12/12 h.",
+          "Ou prasugrel 60 mg VO, depois 10 mg/dia (5 mg se menos de 60 kg ou 75 anos ou mais).",
+          "Ou clopidogrel 600 mg VO, depois 75 mg/dia.",
+          "Heparina não fracionada 70 a 100 U/kg IV em bolus, guiada pelo TCA na sala."
+        ],
+        "duracao": "Antiagregação dupla em geral por 12 meses.",
+        "quantidade": "",
+        "ajustes": "Rim: ticagrelor sem ajuste. Fígado: ticagrelor, evitar na insuficiência grave. Ticagrelor: contraindicado com hemorragia intracraniana prévia ou sangramento ativo; causa dispneia e bradicardia; não associar a claritromicina, cetoconazol, rifampicina, fenitoína ou carbamazepina. Prasugrel: contraindicado com AVC ou AIT prévio.",
+        "alternativa": "",
+        "farmacos": [
+          "ticagrelor",
+          "prasugrel",
+          "clopidogrel",
+          "heparina"
+        ],
+        "confianca": "media"
+      },
+      {
+        "id": "iam.fibrinolise",
+        "porta": "HOSPITAL",
+        "imprimivel": true,
+        "cenario": "ICP não cabe no tempo e não há contraindicação.",
+        "linhas": [
+          "Tenecteplase IV, bolus único de 5 a 10 s: menos de 60 kg, 30 mg; 60 a 69 kg, 35 mg; 70 a 79 kg, 40 mg; 80 a 89 kg, 45 mg; 90 kg ou mais, 50 mg. A partir de 75 anos: metade da dose.",
+          "Ou alteplase: 15 mg IV em bolus, depois 0,75 mg/kg em 30 min (máximo 50 mg), depois 0,5 mg/kg em 60 min (máximo 35 mg). Não é a dose do AVC.",
+          "Clopidogrel VO: 300 mg até 75 anos; 75 mg acima de 75 anos. Depois 75 mg/dia.",
+          "Enoxaparina com menos de 75 anos: 30 mg IV e, 15 min depois, 1 mg/kg SC de 12/12 h (máximo 100 mg nas duas primeiras). Com 75 anos ou mais: sem bolus, 0,75 mg/kg SC de 12/12 h (máximo 75 mg nas duas primeiras).",
+          "Ou heparina 60 U/kg IV (máximo 4.000 U) e 12 U/kg/h (máximo 1.000 U/h).",
+          "Transferir para hemodinâmica depois da infusão. Supra ou dor que não cede: ICP de resgate."
+        ],
+        "duracao": "Enoxaparina até a revascularização ou a alta, no máximo 8 dias.",
+        "quantidade": "",
+        "ajustes": "Contraindicação absoluta ao fibrinolítico: hemorragia intracraniana prévia, tumor ou malformação vascular cerebral, AVC isquêmico há menos de 3 meses, trauma grave de crânio ou face há menos de 3 meses, cirurgia de crânio ou coluna há menos de 2 meses, suspeita de dissecção, sangramento ativo e hipertensão grave que não cede. Rim, ClCr abaixo de 30: enoxaparina 1 mg/kg SC de 24/24 h. Fígado: doença hepática grave contraindica a tenecteplase. Efeitos: sangramento, inclusive cerebral, e arritmia de reperfusão.",
+        "alternativa": "Contraindicação: transferir para ICP mesmo fora do tempo ideal.",
+        "farmacos": [
+          "tenecteplase",
+          "alteplase",
+          "clopidogrel",
+          "enoxaparina",
+          "heparina"
+        ],
+        "confianca": "media"
       }
     ]
   },
@@ -372,22 +463,37 @@
       "emergência hipertensiva",
       "pressão muito alta"
     ],
+    "definicao": "Elevação acentuada da pressão com lesão aguda de órgão-alvo: encéfalo, coração, aorta, rim, retina ou gravidez. Sem lesão aguda é urgência, não esta folha.",
+    "epidemiologia": "Atinge sobretudo quem já tem hipertensão mal controlada. A emergência verdadeira é minoria entre as pressões altas do plantão.",
+    "fisiopatologia": "A autorregulação se rompe, o endotélio deixa passar líquido e a isquemia de órgão aparece. Baixar demais, de uma vez, rouba perfusão de um leito que já se adaptou à pressão alta.",
     "sintomas": [
-      "PA muito alta com ou sem dor no peito, falta de ar, déficit, rebaixamento"
+      "PA muito alta com lesão aguda: encefalopatia (cefaleia, vômito, confusão, convulsão, papiledema), EAP, SCA, dissecção, eclâmpsia, AVC.",
+      "Urgência hipertensiva é número alto sem lesão aguda: dói menos no relógio e não pede infusão às cegas.",
+      "Dissecção: dor torácica ou dorsal lancinante, déficit de pulso, PA diferente entre os braços, déficit neurológico."
     ],
-    "diagnostico": "Emergência é PA em geral ≥ 180/120 com lesão aguda de órgão. Urgência é o número alto sem essa lesão. O número sozinho não manda baixar a pressão em minutos.",
-    "foco": "Emergência vai ao hospital, com queda controlada. Urgência sem lesão: ambiente calmo, retomar o anti-hipertensivo que o paciente já usa, observar e marcar retorno breve. Não há nifedipina de cápsula para morder.",
+    "diagnostico": "Emergência é pressão muito alta, em geral a partir de 180/120, com lesão aguda de órgão. Sem lesão é urgência, e não se infunde nada. Medir de novo com manguito certo e nos dois braços se houver dor torácica. A lesão escolhe a droga e a meta.",
+    "foco": "Com lesão: hospital, droga venosa e queda controlada. Sem lesão: retomar o anti-hipertensivo e marcar retorno.",
     "alarmes": [
-      "Dor torácica, déficit, dispneia, eclâmpsia, dissecção"
+      "Dor torácica, déficit, dispneia, eclâmpsia, dissecção",
+      "Dor lancinante, pulso ou PA diferente entre os braços: dissecção",
+      "Cefaleia, vômito e confusão: encefalopatia"
     ],
     "nao_fazer": [
       "Não usar nifedipina de ação rápida",
-      "Não baixar a PA à força em AVC sem protocolo de UTI"
+      "Não baixar a PA à força em AVC sem protocolo de UTI",
+      "Não usar nifedipina sublingual.",
+      "Não tratar urgência assintomática com infusão de emergência.",
+      "Não derrubar a PA do AVC isquêmico fora das exceções."
     ],
     "fontes": [
-      "Diretriz Brasileira de Hipertensão Arterial 2025"
+      "Diretriz Brasileira de Hipertensão Arterial 2025",
+      "Folha da Ala Vermelha, conferida em 27/12/2026. Rascunho: falta a aprovação do médico.",
+      "Metas e doses de nitroprussiato, esmolol, metoprolol, hidralazina e nitroglicerina: posicionamento luso-brasileiro de emergências hipertensivas, 2020 (PMC9744343).",
+      "Nitroprussiato e esmolol, diluição, rim, fígado e contraindicações: bulas (FDA).",
+      "Labetalol: o posicionamento de 2020 lista como disponível no Brasil; a FEBRASGO 2020 e a diretriz brasileira de 2025 dizem que não. Ficou fora da receita até o médico decidir.",
+      "Meta na encefalopatia: a folha trazia 20 a 25% em 1 hora; a ficha usa 10 a 15%, do posicionamento de 2020."
     ],
-    "confianca": "alta",
+    "confianca": "media",
     "receitas": [
       {
         "id": "crise.urgencia",
@@ -405,6 +511,68 @@
         "alternativa": "Nenhuma cápsula sublingual.",
         "farmacos": [],
         "confianca": "alta"
+      },
+      {
+        "id": "crise.encefalopatia",
+        "porta": "HOSPITAL",
+        "imprimivel": true,
+        "cenario": "Encefalopatia hipertensiva.",
+        "linhas": [
+          "Meta: baixar a PAM 10 a 15% na primeira hora e no máximo 25% no primeiro dia.",
+          "Nitroprussiato de sódio IV em bomba: começar com 0,3 mcg/kg/min e subir a cada 5 min. Máximo 10 mcg/kg/min, por até 10 min.",
+          "Diluir 50 mg em 250 mL de SG 5% (200 mcg/mL). Proteger da luz.",
+          "PA contínua ou a cada 5 min."
+        ],
+        "duracao": "Até a meta, com troca para via oral.",
+        "quantidade": "1 frasco de 50 mg por bolsa de 250 mL.",
+        "ajustes": "Rim: risco de tiocianato; no anúrico, até 1 mcg/kg/min na infusão prolongada. Fígado: cautela, pelo cianeto. Efeitos: hipotensão, náusea, cianeto (acidose, confusão). Contraindicado na coarctação de aorta e na atrofia óptica de Leber; cautela na hipertensão intracraniana.",
+        "alternativa": "Labetalol, só se a farmácia tiver: 20 a 80 mg IV a cada 10 min, máximo 300 mg em 24 h. Não usar em asma, bloqueio ou IC descompensada.",
+        "farmacos": [
+          "nitroprussiato de sódio"
+        ],
+        "confianca": "media"
+      },
+      {
+        "id": "crise.disseccao",
+        "porta": "HOSPITAL",
+        "imprimivel": true,
+        "cenario": "Dissecção de aorta.",
+        "linhas": [
+          "Meta: FC abaixo de 60 e PAS de 100 a 120 mmHg. Primeiro a frequência, depois o vasodilatador.",
+          "Esmolol 500 mcg/kg IV em 1 min, depois 50 mcg/kg/min. Subir até 300 mcg/kg/min.",
+          "Ou metoprolol 5 mg IV a cada 10 min, até 20 mg.",
+          "Se a PAS seguir alta com FC abaixo de 60: somar nitroprussiato, na dose da encefalopatia.",
+          "Analgesia e cirurgia vascular ou cardíaca já."
+        ],
+        "duracao": "Até o tratamento definitivo.",
+        "quantidade": "",
+        "ajustes": "Esmolol: sem ajuste no rim ou no fígado. Betabloqueador contraindicado em bradicardia grave, bloqueio maior que 1º grau, choque e IC descompensada; cautela na asma. Efeitos: hipotensão e bradicardia.",
+        "alternativa": "",
+        "farmacos": [
+          "esmolol",
+          "metoprolol",
+          "nitroprussiato de sódio"
+        ],
+        "confianca": "media"
+      },
+      {
+        "id": "crise.coracao",
+        "porta": "HOSPITAL",
+        "imprimivel": true,
+        "cenario": "Edema agudo de pulmão ou isquemia coronária.",
+        "linhas": [
+          "Nitroglicerina IV: começar com 5 mcg/min e subir a cada poucos minutos, conforme dor e PA.",
+          "Edema agudo: furosemida IV e ventilação não invasiva, na ficha própria.",
+          "Isquemia: seguir a ficha do infarto ou da SCA sem supra."
+        ],
+        "duracao": "Até controlar.",
+        "quantidade": "",
+        "ajustes": "Não usar com PAS abaixo de 90, infarto de VD, sildenafila há menos de 24 h ou tadalafila há menos de 48 h. Efeitos: cefaleia, hipotensão e tolerância.",
+        "alternativa": "",
+        "farmacos": [
+          "nitroglicerina"
+        ],
+        "confianca": "media"
       }
     ]
   },
@@ -2083,21 +2251,35 @@
       "melena",
       "vômito com sangue"
     ],
+    "definicao": "Sangramento do tubo digestivo acima do ângulo de Treitz, visto como hematêmese, vômito em borra de café ou melena.",
+    "epidemiologia": "Úlcera e variz de hipertensão portal lideram as causas graves. Anti-inflamatório e anticoagulante aumentam a úlcera. A cirrose muda a droga e o antibiótico.",
+    "fisiopatologia": "A artéria da úlcera ou a variz rota perde sangue para o tubo. A hipovolemia segue o mesmo caminho do choque hemorrágico. O sangue no intestino também eleva a amônia de quem tem cirrose.",
     "sintomas": [
-      "Vômito de sangue ou borra de café, fezes negras, tontura"
+      "Hematêmese, melena, ou enterorragia com instabilidade (sangue alto passa rápido).",
+      "Tontura ao sentar, taquicardia, hipotensão, pele fria.",
+      "Estigmas de cirrose (ascite, aranhas, icterícia, esplenomegalia) mudam a folha para varizes."
     ],
-    "diagnostico": "É emergência. Estabilidade, acesso, tipagem. IBP venoso e endoscopia são do hospital. Não há receita de cápsula para casa no sangramento ativo.",
-    "foco": "SAMU ou urgência. Suspender anti-inflamatório e anticoagulante até a avaliação, registrando o que foi suspenso.",
+    "diagnostico": "Hematêmese, borra de café, melena, ou enterorragia com instabilidade. A hemoglobina da chegada pode estar normal. Sinais de cirrose mudam a conduta para varizes. Endoscopia em até 24 horas; na suspeita de varizes, em até 12 horas, depois de estabilizar. Na UBS: urgência, jejum e sem omeprazol para casa.",
+    "foco": "Dois acessos, tipagem, transfusão restritiva e endoscopia. Varizes: terlipressina e ceftriaxona já.",
     "alarmes": [
-      "Hipotensão, síncope, hematêmese volumosa"
+      "Hipotensão, síncope, hematêmese volumosa",
+      "Hematêmese maciça com rebaixamento: proteger a via aérea",
+      "Taquicardia nova ou queda da hemoglobina: ressangrou"
     ],
     "nao_fazer": [
-      "Não dar omeprazol em casa e dispensar"
+      "Não dar omeprazol em casa e dispensar",
+      "Não transfundir até normalizar a hemoglobina.",
+      "Não passar sonda só para 'confirmar'.",
+      "Não esquecer antibiótico na cirrose."
     ],
     "fontes": [
-      "Via de sangramento alto é hospitalar"
+      "Via de sangramento alto é hospitalar",
+      "Folha da Ala Vermelha, conferida em 27/12/2026. Rascunho: falta a aprovação do médico.",
+      "Transfusão, eritromicina, bomba de prótons e hora da endoscopia: ACG 2021.",
+      "Varizes, ceftriaxona, transfusão e endoscopia: ESGE 2022.",
+      "Terlipressina: bula britânica (SmPC). Octreotida: revisão PMC11216663."
     ],
-    "confianca": "alta",
+    "confianca": "media",
     "receitas": [
       {
         "id": "hda.samu",
@@ -2115,6 +2297,53 @@
         "alternativa": "Nenhuma.",
         "farmacos": [],
         "confianca": "alta"
+      },
+      {
+        "id": "hda.ulcera",
+        "porta": "HOSPITAL",
+        "imprimivel": true,
+        "cenario": "Todo sangramento alto; úlcera é o mais provável.",
+        "linhas": [
+          "Dois acessos calibrosos, tipagem e reserva. Cristaloide só para perfundir até o sangue chegar.",
+          "Hemácias se Hb abaixo de 7 g/dL, ou abaixo de 8 se houver doença cardiovascular.",
+          "Pantoprazol 80 mg IV em bolus.",
+          "Após endoscopia com lesão de alto risco: 8 mg/h IV por 72 h, ou 40 mg IV de 12/12 h a 6/6 h por 3 dias.",
+          "Eritromicina 250 mg IV em 20 a 30 min, de 20 a 90 min antes da endoscopia."
+        ],
+        "duracao": "Dose alta por 3 dias, depois bomba de prótons 2 vezes ao dia até 14 dias.",
+        "quantidade": "",
+        "ajustes": "Pantoprazol: sem ajuste renal. Eritromicina: não usar com QT longo nem com droga que interage; causa náusea. Anticoagulante: suspender e reverter conforme a droga.",
+        "alternativa": "Pantoprazol antes da endoscopia é opcional: a ACG não recomenda a favor nem contra.",
+        "farmacos": [
+          "pantoprazol",
+          "eritromicina",
+          "concentrado de hemácias"
+        ],
+        "confianca": "media"
+      },
+      {
+        "id": "hda.varizes",
+        "porta": "HOSPITAL",
+        "imprimivel": true,
+        "cenario": "Cirrose ou suspeita de varizes.",
+        "linhas": [
+          "Terlipressina 2 mg IV de 4/4 h. Peso abaixo de 50 kg ou efeito adverso: 1 mg de 4/4 h.",
+          "Ou octreotida 50 mcg IV em bolus e 50 mcg/h.",
+          "Ceftriaxona 1 g IV por dia, por até 7 dias.",
+          "Hemácias se Hb abaixo de 7 g/dL, alvo de 7 a 9.",
+          "Endoscopia em até 12 h. Confirmou varizes: suspender a bomba de prótons.",
+          "Alto risco ou falha: TIPS."
+        ],
+        "duracao": "Droga vasoativa por 2 a 5 dias. A bula da terlipressina limita a 48 h.",
+        "quantidade": "",
+        "ajustes": "Terlipressina: contraindicada na gestação; causa isquemia cardíaca, intestinal e de pele, hiponatremia, bradicardia, QT longo e edema pulmonar. Vigiar ECG, saturação e sódio. Coronariopata: preferir octreotida. Não dar plasma nem ácido tranexâmico para corrigir o INR.",
+        "alternativa": "Alergia grave a cefalosporina: definir com a CCIH.",
+        "farmacos": [
+          "terlipressina",
+          "octreotida",
+          "ceftriaxona"
+        ],
+        "confianca": "media"
       }
     ]
   },
@@ -2128,20 +2357,34 @@
       "chiado",
       "falta de ar"
     ],
+    "definicao": "Crise de asma com broncoespasmo intenso, fala entrecortada, uso de musculatura acessória ou queda da saturação. A crise que silencia o murmúrio é pior, não melhor.",
+    "epidemiologia": "Causa comum de ida ao serviço. Grave de verdade é a que já intubou, usou corticoide recente, chega tarde ou não responde à primeira hora.",
+    "fisiopatologia": "Broncoconstrição, edema de mucosa e tampão de muco prendem o ar. O aprisionamento aumenta a pressão intratorácica, cai o retorno venoso e pode surgir pulso paradoxal ou parada por hiperinsuflação.",
     "sintomas": [
-      "Chiado, aperto, tosse, piora à noite ou com esforço"
+      "Chiado, aperto, tosse, piora à noite ou com esforço",
+      "Dispneia, sibilos, fala entrecortada, tiragem, SpO2 caindo.",
+      "Gravidade: não completa frases, FR > 30, FC > 120, SpO2 < 90%, pulso paradoxal.",
+      "Quase fatal: silêncio auscultatório, exaustão, confusão, cianose, bradycardia — a crise 'que melhorou o chiado' pode ser a que parou de ventilar."
     ],
-    "diagnostico": "Clínico. Crise grave com fala entrecortada e saturação baixa é urgência. O tratamento de fundo é corticoide inalatório, não só a bombinha de resgate.",
-    "foco": "Resgate com salbutamol. Manutenção com o corticoide inalatório que o município dispensa. Não fixo microgramas porque não reli o frasco na Rename nesta sessão. Corticoide oral não é tratamento de fundo.",
+    "diagnostico": "Clínico. Crise grave: não completa frases, FR acima de 30, FC acima de 120, SpO2 abaixo de 90% ou uso de musculatura acessória. Tórax silencioso, confusão ou exaustão é quase fatal. PaCO2 normal na crise forte já é falência. Fora da crise, o tratamento de fundo é o corticoide inalatório.",
+    "foco": "Na crise: salbutamol, ipratrópio e corticoide na primeira hora. Fora dela: corticoide inalatório.",
     "alarmes": [
-      "Fala entrecortada, saturação baixa, silêncio auscultatório"
+      "Fala entrecortada, saturação baixa, silêncio auscultatório",
+      "Exaustão, confusão ou tórax silencioso: preparar a intubação"
     ],
     "nao_fazer": [
       "Não tratar asma só com salbutamol todo dia",
-      "Não manter prednisona como controlador"
+      "Não manter prednisona como controlador",
+      "Não sedar o asmático em crise.",
+      "Não chamar de melhora o silêncio auscultatório com exaustão.",
+      "Não atrasar corticoide esperando 'ver se o spray resolve'."
     ],
     "fontes": [
-      "GINA: corticoide inalatório é a base. Apresentação local a conferir."
+      "GINA: corticoide inalatório é a base. Apresentação local a conferir.",
+      "Folha da Ala Vermelha, conferida em 27/12/2026. Rascunho: falta a aprovação do médico.",
+      "Salbutamol, ipratrópio, prednisona e metilprednisolona: Manual Merck.",
+      "Prednisolona, hidrocortisona e magnésio: BTS/SIGN 158.",
+      "Alvo de oxigênio: as fontes divergem. BTS/SIGN usa 94 a 98%, Merck acima de 90%. A folha traz 93 a 95%, que não confirmei em fonte aberta."
     ],
     "confianca": "media",
     "receitas": [
@@ -2163,6 +2406,33 @@
           "salbutamol"
         ],
         "confianca": "baixa"
+      },
+      {
+        "id": "asma.crise",
+        "porta": "HOSPITAL",
+        "imprimivel": true,
+        "cenario": "Crise moderada ou grave, adulto.",
+        "linhas": [
+          "Oxigênio para SpO2 de 93 a 95%.",
+          "Salbutamol spray com espaçador: 4 a 10 jatos a cada 20 min, 3 vezes. Ou nebulização 2,5 a 5 mg a cada 20 min, 3 vezes.",
+          "Crise grave: somar ipratrópio 0,5 mg nebulizado a cada 20 min, 3 vezes.",
+          "Prednisona ou prednisolona 40 a 50 mg VO na primeira hora.",
+          "Não engole: hidrocortisona 100 mg IV de 6/6 h, ou metilprednisolona 40 a 80 mg/dia IV.",
+          "Não respondeu na primeira hora: sulfato de magnésio 2 g IV em 20 min, dose única."
+        ],
+        "duracao": "Corticoide por 5 a 7 dias, sem desmame.",
+        "quantidade": "Sulfato de magnésio 50%: 4 mL = 2 g, diluir antes de infundir.",
+        "ajustes": "Salbutamol: tremor, taquicardia e queda do potássio. Corticoide: hiperglicemia. Magnésio: hipotensão e fraqueza; na insuficiência renal acumula, vigiar reflexo e respiração.",
+        "alternativa": "Sem espaçador: nebulização.",
+        "farmacos": [
+          "salbutamol",
+          "ipratrópio",
+          "prednisona",
+          "hidrocortisona",
+          "metilprednisolona",
+          "sulfato de magnésio"
+        ],
+        "confianca": "media"
       }
     ]
   },
@@ -2176,20 +2446,35 @@
       "enfisema",
       "bronquite crônica"
     ],
+    "definicao": "Piora aguda da dispneia, da tosse ou do escarro em quem tem doença pulmonar obstrutiva crônica, além da variação do dia a dia.",
+    "epidemiologia": "Quase sempre em tabagista ou ex-tabagista de longa data. Infecção, poluição e abandono do inalador são gatilhos frequentes. A hipoxemia crônica já vem de casa em parte desses doentes.",
+    "fisiopatologia": "A limitação do fluxo piora, o ar fica preso e o diafragma trabalha em desvantagem. O oxigênio em excesso pode derrubar o drive e piorar a hipercapnia em quem retém CO2.",
     "sintomas": [
-      "Falta de ar acima do habitual, mais escarro ou escarro purulento, em quem fuma ou fumou"
+      "Piora da dispneia, do volume ou da purulência do escarro em quem tem DPOC.",
+      "Sibilos, tiragem, fala curta, sonolência — sonolência é CO2 até prova em contrário.",
+      "Cianose, uso de acessórios, FR alta ou, pior, FR que cai com esgotamento."
     ],
-    "diagnostico": "Separar exacerbação de pneumonia e de insuficiência cardíaca. Gravidade pela fala, saturação e esforço.",
-    "foco": "Salbutamol de resgate. Prednisona ou prednisolona 40 mg pela manhã por 5 dias, sem desmame, se a apresentação existir. Antibiótico só se houver aumento da purulência do escarro, além da dispneia. Amoxicilina é o Access.",
+    "diagnostico": "Clínico: piora da dispneia, da tosse ou do escarro além do dia a dia. Separar de pneumonia, insuficiência cardíaca e pneumotórax. Gasometria se houver sonolência, esforço ou SpO2 baixa: pH abaixo de 7,35 com PaCO2 acima de 45 pede ventilação não invasiva.",
+    "foco": "Oxigênio no alvo de 88 a 92%, broncodilatador, prednisona 40 mg por 5 dias. Antibiótico só com critério.",
     "alarmes": [
-      "Saturação baixa, confusão, cianose"
+      "Saturação baixa, confusão, cianose",
+      "Sonolência é CO2 alto até prova em contrário",
+      "pH que piora com ventilação não invasiva: intubar"
     ],
     "nao_fazer": [
       "Não alongar corticoide",
-      "Não dar antibiótico em todo chiado"
+      "Não dar antibiótico em todo chiado",
+      "Não mirar saturação de 100%.",
+      "Não sedar para adaptar VNI.",
+      "Não esquecer pneumotórax se a dor for súbita e o murmúrio unilateral."
     ],
     "fontes": [
-      "GOLD: corticoide oral por 5 dias na exacerbação. Rename: amoxicilina 500 mg."
+      "GOLD: corticoide oral por 5 dias na exacerbação. Rename: amoxicilina 500 mg.",
+      "Folha da Ala Vermelha, conferida em 27/12/2026. Rascunho: falta a aprovação do médico.",
+      "Oxigênio, prednisona, antibióticos e ventilação não invasiva: protocolo CAEP 2025 de exacerbação de DPOC.",
+      "Critério de antibiótico e ipratrópio: Manual Merck.",
+      "Amoxicilina com clavulanato 500/125 mg: Anvisa, Antimicrobianos na prática clínica (APS). A Anvisa associa macrolídeo; o CAEP usa um antibiótico só.",
+      "Salbutamol em jatos: da folha; as fontes abertas não trazem o número na DPOC."
     ],
     "confianca": "media",
     "receitas": [
@@ -2212,6 +2497,54 @@
           "salbutamol",
           "prednisona",
           "amoxicilina"
+        ],
+        "confianca": "media"
+      },
+      {
+        "id": "dpoc.hospital",
+        "porta": "HOSPITAL",
+        "imprimivel": true,
+        "cenario": "Exacerbação moderada ou grave.",
+        "linhas": [
+          "Oxigênio por Venturi 24 a 28%, alvo de SpO2 de 88 a 92%.",
+          "Salbutamol 4 a 10 jatos com espaçador, ou 2,5 a 5 mg nebulizado, a cada 20 min, 3 vezes. Depois conforme a resposta.",
+          "Ipratrópio 0,5 mg nebulizado junto, depois de 6/6 h.",
+          "Prednisona 40 mg VO por dia, por 5 dias. Não engole: metilprednisolona 32 mg IV por dia.",
+          "Ventilação não invasiva se pH abaixo de 7,35 com PaCO2 acima de 45 mmHg."
+        ],
+        "duracao": "Corticoide por 5 dias, sem desmame.",
+        "quantidade": "",
+        "ajustes": "Sem ajuste renal. Nebulizar com ar comprimido se retém CO2. Ventilação não invasiva: não usar com vômito, rebaixamento profundo, choque ou parada iminente. Efeitos: taquicardia, tremor, hiperglicemia; ipratrópio, retenção urinária e glaucoma.",
+        "alternativa": "",
+        "farmacos": [
+          "salbutamol",
+          "ipratrópio",
+          "prednisona",
+          "metilprednisolona"
+        ],
+        "confianca": "media"
+      },
+      {
+        "id": "dpoc.antibiotico",
+        "porta": "HOSPITAL",
+        "imprimivel": true,
+        "cenario": "Escarro mais purulento com mais dispneia ou mais volume, ou ventilação.",
+        "linhas": [
+          "Amoxicilina com clavulanato 500/125 mg VO de 8/8 h, ou 875/125 mg de 12/12 h, por 5 dias.",
+          "Ou azitromicina 500 mg VO por dia, por 5 dias.",
+          "Ou doxiciclina 200 mg VO na primeira dose e 100 mg de 12/12 h, por 5 dias.",
+          "Risco de Pseudomonas: levofloxacino 750 mg por dia, por 5 dias."
+        ],
+        "duracao": "5 dias.",
+        "quantidade": "",
+        "ajustes": "Rim: levofloxacino se ajusta pelo clearance; amoxicilina com clavulanato, conferir na bula se ClCr abaixo de 30. Fígado: clavulanato pode causar hepatite colestática. Azitromicina e levofloxacino prolongam o QT.",
+        "alternativa": "O nome final é o da CCIH do hospital.",
+        "farmacos": [
+          "amoxicilina",
+          "clavulanato",
+          "azitromicina",
+          "doxiciclina",
+          "levofloxacino"
         ],
         "confianca": "media"
       }
@@ -2275,22 +2608,38 @@
       "derrame",
       "déficit súbito"
     ],
+    "definicao": "Déficit neurológico focal de instalação súbita por isquemia do encéfalo, até que a imagem afaste hemorragia.",
+    "epidemiologia": "Principal causa de déficit agudo no adulto. Sobe com idade, hipertensão, fibrilação atrial, diabetes e tabagismo. A hora de início decide se ainda há trombólise.",
+    "fisiopatologia": "Oclusão arterial deixa um núcleo infartado e uma penumbra que ainda pode ser salva. Cada minuto sem fluxo amplia o núcleo. A hemorragia, se for tratada como isquemia, sangra mais.",
     "sintomas": [
-      "Face torta, braço fraco, fala enrolada, de instalação súbita"
+      "Déficit focal súbito: boca torta, fala enrolada, braço que cai, perda visual, ataxia aguda.",
+      "Hora em que foi visto bem pela última vez — não a hora em que acharam.",
+      "Cefaleia explosiva e vômito no início pesam para hemorragia, mas não decidem sem imagem."
     ],
-    "diagnostico": "Tempo de início. Hospital com tomografia. AAS só depois de excluir hemorragia. Esta ficha não trombolisa e não leva AAS para casa na hora H.",
-    "foco": "SAMU. Não baixar a pressão na UBS. Não dar AAS antes da imagem.",
+    "diagnostico": "Hora em que foi visto bem pela última vez. Glicemia capilar na chegada: menos de 60 mg/dL se corrige antes de tudo. Tomografia sem contraste antes de trombolítico ou AAS. Na UBS: anotar a hora e SAMU, sem AAS e sem anti-hipertensivo. No hospital: trombólise até 4,5 horas do início se o déficit incapacita.",
+    "foco": "Hora do início, glicemia, tomografia e trombólise. Na UBS: SAMU.",
     "alarmes": [
-      "Rebaixamento, convulsão"
+      "Rebaixamento, convulsão",
+      "Oclusão de grande vaso: chamar a trombectomia sem segurar a trombólise",
+      "Cefaleia, vômito ou sonolência na infusão: parar e repetir a tomografia"
     ],
     "nao_fazer": [
       "Não dar AAS antes da tomografia",
-      "Não reter para 'ver se passa'"
+      "Não reter para 'ver se passa'",
+      "Não dar AAS antes da TC.",
+      "Não usar a tabela de alteplase do IAM.",
+      "Não baixar PA moderada fora de trombólise.",
+      "Não oferecer água antes da triagem de deglutição."
     ],
     "fontes": [
-      "Janela de reperfusão. Hemorragia precisa ser excluída."
+      "Janela de reperfusão. Hemorragia precisa ser excluída.",
+      "Folha da Ala Vermelha, conferida em 27/12/2026. Rascunho: falta a aprovação do médico.",
+      "Tenecteplase e alteplase, dose e janela: diretriz AHA/ASA 2026 e bula do Metalyse (EMA).",
+      "Alteplase e exclusões: PCDT de AVC isquêmico agudo, Ministério da Saúde e Conitec.",
+      "PA e AAS: Manual Merck e posicionamento luso-brasileiro de 2020.",
+      "Clopidogrel no AVC menor: AHA/ASA 2026, 21 dias. A dose de ataque não aparece na parte que li."
     ],
-    "confianca": "alta",
+    "confianca": "media",
     "receitas": [
       {
         "id": "avc.samu",
@@ -2307,6 +2656,49 @@
         "alternativa": "Nenhuma.",
         "farmacos": [],
         "confianca": "alta"
+      },
+      {
+        "id": "avc.trombolise",
+        "porta": "HOSPITAL",
+        "imprimivel": true,
+        "cenario": "Déficit incapacitante, até 4,5 h, tomografia sem sangue.",
+        "linhas": [
+          "PA antes: abaixo de 185/110. Depois, por 24 h: até 180/105.",
+          "Tenecteplase 0,25 mg/kg IV em bolus único de 5 a 10 s, máximo 25 mg.",
+          "Ou alteplase 0,9 mg/kg IV, máximo 90 mg: 10% em 1 min e o resto em 60 min. Não é a dose do infarto.",
+          "PA acima do limite: esmolol, metoprolol ou nitroprussiato IV, nas doses da crise hipertensiva.",
+          "Nenhum antiagregante ou anticoagulante por 24 h. Neurológico a cada 15 min na infusão e na hora seguinte."
+        ],
+        "duracao": "Dose única. Vigilância de 24 h.",
+        "quantidade": "Tenecteplase: menos de 60 kg, 15 mg; 60 a 69 kg, 17,5 mg; 70 a 79 kg, 20 mg; 80 a 89 kg, 22,5 mg; 90 kg ou mais, 25 mg.",
+        "ajustes": "Não trombolisar: hemorragia intracraniana atual ou prévia, sangramento digestivo ou urinário há menos de 21 dias, plaquetas abaixo de 100.000, INR acima de 1,7, TTPA acima de 40 s, heparina em dose plena há menos de 24 h, anticoagulante direto há menos de 48 h, endocardite, dissecção de aorta, PA que não baixa de 185/110. Usar também a lista do serviço. Efeito: hemorragia cerebral.",
+        "alternativa": "Fora da janela: imagem avançada e trombectomia com a neurologia.",
+        "farmacos": [
+          "tenecteplase",
+          "alteplase"
+        ],
+        "confianca": "media"
+      },
+      {
+        "id": "avc.sem_trombolise",
+        "porta": "HOSPITAL",
+        "imprimivel": true,
+        "cenario": "Não vai trombolisar e a tomografia não tem sangue.",
+        "linhas": [
+          "AAS 200 a 300 mg VO nas primeiras 48 h, depois de testar a deglutição. Por sonda ou via retal se não engole.",
+          "AVC menor (NIHSS até 5) ou AIT de alto risco, sem fonte cardíaca: AAS mais clopidogrel 75 mg/dia por 21 dias.",
+          "Não baixar a PA, salvo se passar de 220/120: cair cerca de 15% em 24 h.",
+          "Glicemia de 140 a 180 mg/dL. Cabeceira, oxigênio só se houver hipóxia e nada por boca até testar."
+        ],
+        "duracao": "AAS contínuo. Dupla antiagregação só por 21 dias.",
+        "quantidade": "",
+        "ajustes": "AAS: alergia e sangramento ativo. Clopidogrel: sangramento ativo. Fibrilação atrial pede anticoagulação depois, não na chegada.",
+        "alternativa": "",
+        "farmacos": [
+          "ácido acetilsalicílico",
+          "clopidogrel"
+        ],
+        "confianca": "media"
       }
     ]
   },
