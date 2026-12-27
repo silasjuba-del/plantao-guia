@@ -144,6 +144,10 @@ export const lote10: Ficha[] = [
     nome: "Insuficiência cardíaca aguda e edema de pulmão",
     cid: "I50.1",
     sinonimos: ["ICAD", "EAP", "SCAPE", "FOSPE", "edema agudo de pulmão"],
+    revisado: "2026-12-27",
+    definicao: "Edema agudo de pulmão cardiogênico: alagamento alveolar súbito por pressão alta na capilar pulmonar, quase sempre por falência aguda da bomba esquerda.",
+    epidemiologia: "Descompensação frequente da insuficiência cardíaca. Dispara com crise hipertensiva, isquemia, arritmia, excesso de sal ou de soro, e abandono de diurético.",
+    fisiopatologia: "A pressão diastólica final do ventrículo esquerdo sobe, o líquido atravessa o alvéolo e o trabalho respiratório explode. Hipóxia e catecolamina fecham um ciclo de mais pressão e mais congestão.",
     sintomas: [
       "Dispneia súbita, ortopneia, estertor",
       "Hipertensão no SCAPE ou congestão no FOSPE",
@@ -161,7 +165,11 @@ export const lote10: Ficha[] = [
       "Não dar furosemida oral na hipervolemia aguda: a absorção é imprevisível",
       "Não usar o bolus de Tridil do SCAPE no paciente hipervolêmico",
     ],
-    fontes: [FONTE],
+    fontes: [
+      FONTE,
+      "Furosemida na insuficiência cardíaca aguda: 1 a 2 vezes a dose oral de casa; 20 a 40 mg em quem nunca usou (protocolo ENACT-HF). Bula da furosemida injetável 10 mg/mL.",
+      "O guia trazia a metade da dose oral. Corrigido na revisão.",
+    ],
     confianca: "alta",
     receitas: [
       {
@@ -192,14 +200,14 @@ export const lote10: Ficha[] = [
         imprimivel: true,
         cenario: "FOSPE: congestão, insuficiência cardíaca descompensada com volume.",
         linhas: [
-          "Furosemida 20 mg/2 mL IV. Ataque 1,0 a 1,5 mg/kg.",
-          "Se já usa furosemida, a dose venosa equivale à metade da oral do guia (exemplo do livro: 40 mg VO = 20 mg IV).",
+          "Furosemida 20 mg/2 mL IV (10 mg/mL).",
+          "Se já usa furosemida, o ataque venoso é de 1 a 2 vezes a dose oral diária (exemplo: 40 mg/dia VO = 40 a 80 mg IV). Quem nunca usou: 20 a 40 mg IV.",
           "Manutenção pela volemia, peso em jejum, diurese e sede.",
           "Tridil na hipervolemia: começar 5 mL/h da mesma diluição (50 mg em 240 mL de SF) e titular pela pressão e pela clínica. Sem bolus.",
         ],
         duracao: "Ataque no PS; manutenção conforme diurese",
-        quantidade: "Furosemida 20 mg/2 mL conforme o peso",
-        ajustes: "Baixa perfusão: dobutamina, receita à parte.",
+        quantidade: "Furosemida 20 mg/2 mL: 1 a 4 ampolas, conforme a dose de casa",
+        ajustes: "Baixa perfusão: dobutamina, receita à parte. Furosemida: contraindicada na anúria e no coma ou pré-coma hepático. Infundir até 4 mg/min, ou 2,5 mg/min se a creatinina passar de 5 mg/dL. Vigiar potássio, sódio, pressão e audição.",
         alternativa: "Perfil frio e congesto precisa de inotrópico, não só de diurético.",
         farmacos: ["furosemida", "nitroglicerina"],
         confianca: "alta",

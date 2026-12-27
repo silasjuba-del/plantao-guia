@@ -280,7 +280,22 @@ function FichaView({
         {rotulo(ficha.especialidade)} · {ficha.cid}
       </p>
       <h1 className="mt-1 font-display text-3xl leading-tight font-semibold">{ficha.nome}</h1>
+      {ficha.revisado ? (
+        <p className="mt-2 inline-block rounded-full border-2 border-primary px-3 py-1 text-base font-bold text-fg">
+          Revisado em {ficha.revisado.split("-").reverse().join("/")}
+        </p>
+      ) : null}
       <p className="mt-3 text-base text-fg">{ficha.diagnostico}</p>
+
+      {ficha.definicao ? (
+        <Section titulo="A doença">
+          <dl className="grid gap-3 text-base text-fg">
+            <Dado rotulo="Definição" valor={ficha.definicao} />
+            <Dado rotulo="Epidemiologia" valor={ficha.epidemiologia ?? ""} />
+            <Dado rotulo="Fisiopatologia" valor={ficha.fisiopatologia ?? ""} />
+          </dl>
+        </Section>
+      ) : null}
 
       {quadro.length > 0 ? (
         <Section titulo="Quadro">

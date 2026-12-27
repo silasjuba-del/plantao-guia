@@ -285,7 +285,7 @@ export const lote15: Ficha[] = [
         cenario: "Como o capítulo escreve.",
         linhas: [
           "Interromper medicação que contenha magnésio e ajustar a dieta para reduzir o íon.",
-          "Furosemida, ampola de 20 mg/mL. Infundir 0,5 a 1 mg/kg IV a cada 4 horas, conforme a tolerância.",
+          "Furosemida, ampola de 20 mg/2 mL (10 mg/mL). Infundir 0,5 a 1 mg/kg IV a cada 4 horas, conforme a tolerância.",
           "Se grave ou sintomática: gluconato de cálcio 10%, ampola de 10 mL. Diluir 1 ampola em 50 a 100 mL de SF 0,9% e administrar EV em 3 a 5 minutos.",
           "Repetir até a melhora dos sintomas.",
           "Se refratária: inciar terapia de substituição renal.",

@@ -1,8 +1,8 @@
 {
-  "gerado_em": "2026-12-23T04:53:10.094Z",
-  "fichas_plantao": 137,
+  "gerado_em": "2026-12-27T04:42:25.025Z",
+  "fichas_plantao": 144,
   "contagem": {
-    "plantao_lotes": 90,
+    "plantao_lotes": 97,
     "plantao_base": 47,
     "clinica": 39,
     "cardio": 29,
@@ -11,13 +11,183 @@
   "itens": [
     {
       "secao": "plantao",
+      "lote": "Lote 18",
+      "arquivo": "src/data/lote18.ts",
+      "id": "pcr",
+      "nome": "Parada cardiorrespiratória",
+      "cid": "I46.9",
+      "especialidade": "emergencia",
+      "novo": true,
+      "sinonimos": [
+        "PCR",
+        "ACLS",
+        "FV",
+        "AESP",
+        "assistolia"
+      ],
+      "farmacos": [
+        "epinefrina",
+        "amiodarona",
+        "lidocaína",
+        "cloreto de cálcio",
+        "gluconato de cálcio",
+        "bicarbonato de sódio",
+        "sulfato de magnésio"
+      ],
+      "doses": [
+        "Epinefrina: 1 ampola de 1 mg/mL por dose.",
+        "Amiodarona 150 mg/3 mL: 2 ampolas na primeira dose."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 18",
+      "arquivo": "src/data/lote18.ts",
+      "id": "estado-de-mal",
+      "nome": "Estado de mal epiléptico",
+      "cid": "G41",
+      "especialidade": "neurologia",
+      "novo": true,
+      "sinonimos": [
+        "crise convulsiva prolongada",
+        "status epilepticus"
+      ],
+      "farmacos": [
+        "diazepam",
+        "midazolam",
+        "glicose",
+        "tiamina",
+        "levetiracetam",
+        "valproato",
+        "fenitoína"
+      ],
+      "doses": [
+        "Diazepam 1 ampola de 10 mg/2 mL.",
+        "Pelo peso."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 18",
+      "arquivo": "src/data/lote18.ts",
+      "id": "meningite",
+      "nome": "Meningite bacteriana",
+      "cid": "G00",
+      "especialidade": "infeccao",
+      "novo": true,
+      "sinonimos": [
+        "meningococo",
+        "rigidez de nuca"
+      ],
+      "farmacos": [
+        "dexametasona",
+        "ceftriaxona",
+        "ampicilina",
+        "vancomicina",
+        "aciclovir",
+        "rifampicina",
+        "ciprofloxacino"
+      ],
+      "doses": [
+        "Pelo peso no aciclovir e na vancomicina."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 18",
+      "arquivo": "src/data/lote18.ts",
+      "id": "eclampsia",
+      "nome": "Eclâmpsia",
+      "cid": "O15",
+      "especialidade": "obstetricia",
+      "novo": true,
+      "sinonimos": [
+        "pré-eclâmpsia grave",
+        "sulfato de magnésio"
+      ],
+      "farmacos": [
+        "sulfato de magnésio",
+        "gluconato de cálcio",
+        "hidralazina",
+        "nifedipina"
+      ],
+      "doses": [
+        "Ampola de 10 mL a 50% = 5 g.",
+        "2 ampolas de 5 g no ataque IM, uma por nádega.",
+        "Hidralazina 20 mg/mL: 1 ampola em 19 mL de água = 1 mg/mL."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 18",
+      "arquivo": "src/data/lote18.ts",
+      "id": "hpp",
+      "nome": "Hemorragia pós-parto",
+      "cid": "O72",
+      "especialidade": "obstetricia",
+      "novo": true,
+      "sinonimos": [
+        "atonia uterina",
+        "HPP"
+      ],
+      "farmacos": [
+        "ocitocina",
+        "ácido tranexâmico",
+        "misoprostol",
+        "metilergometrina"
+      ],
+      "doses": []
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 18",
+      "arquivo": "src/data/lote18.ts",
+      "id": "politrauma",
+      "nome": "Politrauma, xABCDE",
+      "cid": "T07",
+      "especialidade": "emergencia",
+      "novo": true,
+      "sinonimos": [
+        "trauma",
+        "ABCDE",
+        "ATLS"
+      ],
+      "farmacos": [
+        "ácido tranexâmico"
+      ],
+      "doses": [
+        "Ácido tranexâmico 2 g no total."
+      ]
+    },
+    {
+      "secao": "plantao",
+      "lote": "Lote 18",
+      "arquivo": "src/data/lote18.ts",
+      "id": "choque-hemorragico",
+      "nome": "Choque hemorrágico",
+      "cid": "R57.1",
+      "especialidade": "emergencia",
+      "novo": true,
+      "sinonimos": [
+        "choque hipovolêmico",
+        "transfusão maciça"
+      ],
+      "farmacos": [
+        "ácido tranexâmico",
+        "hemocomponentes",
+        "gluconato de cálcio"
+      ],
+      "doses": []
+    },
+    {
+      "secao": "plantao",
       "lote": "Lote 17",
       "arquivo": "src/data/lote17.ts",
       "id": "escabiose",
       "nome": "Escabiose",
       "cid": "B86",
       "especialidade": "dermatologia",
-      "novo": true,
+      "novo": false,
       "sinonimos": [
         "sarna",
         "ivermectina"
@@ -38,7 +208,7 @@
       "nome": "Herpes simples da pele",
       "cid": "B00.1",
       "especialidade": "dermatologia",
-      "novo": true,
+      "novo": false,
       "sinonimos": [
         "herpes labial do fim do livro"
       ],
@@ -57,7 +227,7 @@
       "nome": "Dermatite atópica",
       "cid": "L20.9",
       "especialidade": "dermatologia",
-      "novo": true,
+      "novo": false,
       "sinonimos": [
         "eczema"
       ],
@@ -76,7 +246,7 @@
       "nome": "Pitiríase versicolor",
       "cid": "B36.0",
       "especialidade": "dermatologia",
-      "novo": true,
+      "novo": false,
       "sinonimos": [
         "ptiríase",
         "pano branco"
@@ -99,7 +269,7 @@
       "nome": "Pé diabético",
       "cid": "E11.6",
       "especialidade": "infeccao",
-      "novo": true,
+      "novo": false,
       "sinonimos": [
         "pé infectado"
       ],
@@ -121,7 +291,7 @@
       "nome": "Anafilaxia",
       "cid": "T78.2",
       "especialidade": "alergia",
-      "novo": true,
+      "novo": false,
       "sinonimos": [
         "choque anafilático",
         "adrenalina"
@@ -147,7 +317,7 @@
       "nome": "Alergias",
       "cid": "T78.4",
       "especialidade": "alergia",
-      "novo": true,
+      "novo": false,
       "sinonimos": [
         "anti-histamínico"
       ],
@@ -177,7 +347,7 @@
       "nome": "Descontaminação na intoxicação",
       "cid": "T50.9",
       "especialidade": "toxicologia",
-      "novo": true,
+      "novo": false,
       "sinonimos": [
         "carvão ativado",
         "lavagem gástrica"
@@ -199,7 +369,7 @@
       "nome": "Intoxicação por paracetamol",
       "cid": "T39.1",
       "especialidade": "toxicologia",
-      "novo": true,
+      "novo": false,
       "sinonimos": [
         "acetilcisteína",
         "NAC"
@@ -220,17 +390,20 @@
       "nome": "Organofosforado e carbamato",
       "cid": "T60.0",
       "especialidade": "toxicologia",
-      "novo": true,
+      "novo": false,
       "sinonimos": [
         "carbamato",
         "atropina",
         "colinérgico"
       ],
       "farmacos": [
-        "atropina"
+        "atropina",
+        "pralidoxima",
+        "diazepam"
       ],
       "doses": [
-        "1 a 2 ampolas por bolus."
+        "1 a 2 ampolas por bolus.",
+        "1 a 2 g no ataque."
       ]
     },
     {
@@ -241,7 +414,7 @@
       "nome": "Intoxicação por cocaína",
       "cid": "T40.5",
       "especialidade": "toxicologia",
-      "novo": true,
+      "novo": false,
       "sinonimos": [
         "cocaína"
       ],
@@ -261,7 +434,7 @@
       "nome": "Intoxicação por opioide",
       "cid": "T40.2",
       "especialidade": "toxicologia",
-      "novo": true,
+      "novo": false,
       "sinonimos": [
         "naloxona",
         "morfina em excesso"
@@ -281,7 +454,7 @@
       "nome": "Intoxicação por benzodiazepínico",
       "cid": "T42.4",
       "especialidade": "toxicologia",
-      "novo": true,
+      "novo": false,
       "sinonimos": [
         "flumazenil"
       ],
@@ -300,7 +473,7 @@
       "nome": "Intoxicação alcoólica",
       "cid": "T51.0",
       "especialidade": "toxicologia",
-      "novo": true,
+      "novo": false,
       "sinonimos": [
         "embriaguez aguda"
       ],
@@ -326,7 +499,7 @@
       "nome": "Abstinência alcoólica",
       "cid": "F10.3",
       "especialidade": "toxicologia",
-      "novo": true,
+      "novo": false,
       "sinonimos": [
         "delirium tremens"
       ],
@@ -353,7 +526,7 @@
       "nome": "Mordedura",
       "cid": "T14.1",
       "especialidade": "infeccao",
-      "novo": true,
+      "novo": false,
       "sinonimos": [
         "mordida de animal"
       ],
@@ -383,7 +556,7 @@
       "nome": "Acidente botrópico",
       "cid": "T63.0",
       "especialidade": "toxicologia",
-      "novo": true,
+      "novo": false,
       "sinonimos": [
         "jararaca",
         "urutu"
@@ -395,7 +568,7 @@
         "clavulanato"
       ],
       "doses": [
-        "4, 8 ou 12 ampolas. Vinte mililitros batem com ampola de 5 mL, não com o frasco de 10 mL."
+        "3, 6 ou 12 frascos. O guia trazia 4, 8 e 12. O PCDT de 2025 usa 3, 6 e 12."
       ]
     },
     {
@@ -406,7 +579,7 @@
       "nome": "Acidente crotálico",
       "cid": "T63.0",
       "especialidade": "toxicologia",
-      "novo": true,
+      "novo": false,
       "sinonimos": [
         "cascavel"
       ],
@@ -426,16 +599,15 @@
       "nome": "Acidente elapídico",
       "cid": "T63.0",
       "especialidade": "toxicologia",
-      "novo": true,
+      "novo": false,
       "sinonimos": [
         "coral verdadeira"
       ],
       "farmacos": [
-        "soro antielapídico",
-        "soro antibotrópico-laquético"
+        "soro antielapídico"
       ],
       "doses": [
-        "10 frascos, 150 mg. A alternativa é 10 ampolas, 50 mL."
+        "5 frascos no moderado, 10 no grave."
       ]
     },
     {
@@ -446,7 +618,7 @@
       "nome": "Acidente laquético",
       "cid": "T63.0",
       "especialidade": "toxicologia",
-      "novo": true,
+      "novo": false,
       "sinonimos": [
         "surucucu",
         "lachesis"
@@ -507,7 +679,7 @@
         "azitromicina"
       ],
       "doses": [
-        "1 comprimido em cada esquema do adulto. A amoxicilina do adulto está em dias, não em horas.",
+        "1 comprimido em cada esquema do adulto. Amoxicilina de 8/8 h.",
         "O cabeçalho da ceftriaxona é 1 g. A linha pede 2 ampolas, 2 g.",
         "2 comprimidos de doxiciclina, ou 1 de azitromicina."
       ]
@@ -783,7 +955,7 @@
         "ácido zoledrônico"
       ],
       "doses": [
-        "Zoledrônico sem volume de diluição."
+        "60 a 90 mg, uma vez."
       ]
     },
     {
@@ -883,7 +1055,7 @@
         "crioprecipitado"
       ],
       "doses": [
-        "O paracetamol de marca não está nesta página. O número impresso é 750 g.",
+        "Paracetamol 750 mg, não 750 g.",
         "Ondansetrona aqui é 4 mg/2 mL, não 4 mg/mL.",
         "20a% fica como impresso. Hematócito também. Vasoativa sem fármaco."
       ]
@@ -972,7 +1144,7 @@
       ],
       "doses": [
         "1 ampola de cada no adulto. Dipirona sem intervalo neste bloco.",
-        "1 comprimido. O paracetamol de marca está impresso 750 g, não 750 mg.",
+        "Um comprimido do esquema escolhido. Paracetamol 750 mg, não 750 g.",
         "Dramin é 1 ampola, sem miligrama impresso. Flancox fica o nome do texto.",
         "Dipirona venosa: a ampola é de 2 mL, sem dizer quantos mL aplicar. Morfina: diluir e administrar lentamente, sem mL da dose."
       ]
@@ -1074,7 +1246,7 @@
       ],
       "doses": [
         "0,4 mL de 5 mg/mL são 2 mg. 0,5 mL são 2,5 mg. A linha também diz 2 a 4 mg. A ficha não escolhe.",
-        "Midazolam: 0,5 da ampola, não 0,5 mL reescrito. Diazepam sem diluição."
+        "Midazolam: meia ampola de 3 mL, 7,5 mg. A ampola não é de 1 mL."
       ]
     },
     {
@@ -1082,11 +1254,12 @@
       "lote": "Lote 14",
       "arquivo": "src/data/lote14.ts",
       "id": "sindrome-psicotica-mista",
-      "nome": "Síndrome psicótica — misto ou hiperativo",
-      "cid": "F29",
+      "nome": "Delirium misto ou hiperativo",
+      "cid": "F05",
       "especialidade": "psiquiatria",
       "novo": false,
       "sinonimos": [
+        "delirium",
         "misto ou hiperativo"
       ],
       "farmacos": [
@@ -1175,9 +1348,9 @@
         "furosemida"
       ],
       "doses": [
-        "1 ampola de 10 mL em 50 a 100 mL.",
+        "3 ampolas de 10 mL.",
         "Insulina: 10 UI. Sem miligrama por gota no fenoterol nem no salbutamol.",
-        "Sorcal 30 g. Lokelma 5 g. Furosemida em mg/kg, sem mililitro da ampola."
+        "Resina 15 g por tomada. Lokelma 10 g na correção."
       ]
     },
     {
@@ -1454,8 +1627,6 @@
       ],
       "farmacos": [
         "dipirona",
-        "bromoprida",
-        "metoclopramida",
         "ondansetrona",
         "simeticona",
         "cloreto de sódio",
@@ -1482,8 +1653,7 @@
       "farmacos": [
         "dipirona",
         "tramadol",
-        "domperidona",
-        "bromoprida",
+        "ondansetrona",
         "omeprazol",
         "ceftriaxona",
         "metronidazol",
@@ -1870,7 +2040,7 @@
       ],
       "doses": [
         "2 comprimidos de espironolactona. 1 ou 2 de furosemida.",
-        "Não fechar a ceftriaxona sem reler as duas linhas"
+        "Ceftriaxona 2 g por dia. Albumina nos dias 1 e 3."
       ]
     },
     {
@@ -1888,8 +2058,7 @@
       "farmacos": [
         "dipirona",
         "tramadol",
-        "domperidona",
-        "bromoprida",
+        "ondansetrona",
         "ceftriaxona",
         "metronidazol",
         "amoxicilina + clavulanato"
@@ -1922,7 +2091,7 @@
       ],
       "doses": [
         "1 comprimido de cada, a cada 12 horas",
-        "Cefepima 2 g por dose. Vancomicina 1 g a 2 g, via impressa oral."
+        "Cefepima 2 g por dose. Vancomicina em mg/kg, venosa."
       ]
     },
     {
@@ -2009,7 +2178,7 @@
         "adrenalina"
       ],
       "doses": [
-        "Atropina até 3 ampolas de 1 mg"
+        "Atropina até 3 mg, não 3 ampolas de 1 mg."
       ]
     },
     {
@@ -2035,7 +2204,7 @@
       ],
       "doses": [
         "1 ampola de nitroglicerina 50 mg/10 mL",
-        "Furosemida 20 mg/2 mL conforme o peso",
+        "Furosemida 20 mg/2 mL: 1 a 4 ampolas, conforme a dose de casa",
         "2 a 4 ampolas de dobutamina 250 mg/20 mL"
       ]
     },
@@ -2307,7 +2476,10 @@
         "IAM",
         "infarto",
         "ataque cardíaco",
-        "síndrome coronariana aguda"
+        "síndrome coronariana aguda",
+        "SCA",
+        "dor torácica",
+        "dor no peito"
       ],
       "farmacos": [
         "aas"
