@@ -2,6 +2,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { useMemo, useState, type FormEvent } from "react";
 import { Globe, Search } from "lucide-react";
 import { fichas } from "@/data/catalog";
+import { buscarNome } from "@/motor/motor";
 import { pesquisarWeb, type PesquisaWeb } from "@/lib/pesquisa-web";
 
 function textoLimpo(texto: string) {
@@ -20,18 +21,7 @@ function Pesquisa() {
   const [busy, setBusy] = useState(false);
   const [resultado, setResultado] = useState<PesquisaWeb | null>(null);
 
-  const locais = useMemo(() => {
-    const termo = pedido.trim().toLowerCase();
-    if (termo.length < 3) return [];
-    return fichas
-      .filter((f) =>
-        [f.nome, f.cid, f.foco, ...f.sinonimos, ...f.receitas.flatMap((r) => r.farmacos)]
-          .join(" ")
-          .toLowerCase()
-          .includes(termo),
-      )
-      .slice(0, 5);
-  }, [pedido]);
+  const locais = useMemo(() => buscarNome(fichas, pedido).slice(0, 5), [pedido]);
 
   async function buscar(e: FormEvent) {
     e.preventDefault();
@@ -58,7 +48,8 @@ function Pesquisa() {
       <p className="text-xs font-semibold tracking-[0.18em] text-primary uppercase">Fora do guia</p>
       <h1 className="mt-1 font-display text-3xl leading-tight font-semibold">Pesquisa web</h1>
       <p className="mt-2 text-sm text-muted">
-        Uma busca por vez. O que voltar da web não é prescrição e não substitui a ficha. Dose só vale se a fonte citada disser.
+        Uma busca por vez. O que voltar da web não é prescrição e não substitui a ficha. Dose só
+        vale se a fonte citada disser.
       </p>
 
       <form onSubmit={buscar} className="mt-4 flex flex-col gap-2">
@@ -83,7 +74,9 @@ function Pesquisa() {
 
       {locais.length > 0 ? (
         <section className="mt-6">
-          <h2 className="text-xs font-semibold tracking-[0.14em] text-muted uppercase">Nas fichas</h2>
+          <h2 className="text-xs font-semibold tracking-[0.14em] text-muted uppercase">
+            Nas fichas
+          </h2>
           <ul className="mt-2 flex flex-col gap-2">
             {locais.map((f) => (
               <li key={f.id}>
@@ -101,9 +94,7 @@ function Pesquisa() {
         </section>
       ) : null}
 
-      {resultado?.ok === false ? (
-        <p className="mt-6 text-sm text-fg">{resultado.error}</p>
-      ) : null}
+      {resultado?.ok === false ? <p className="mt-6 text-sm text-fg">{resultado.error}</p> : null}
 
       {resultado?.ok ? (
         <article className="mt-6 rounded-card border border-line bg-surface p-4">
@@ -128,7 +119,9 @@ function Pesquisa() {
               ))}
             </ul>
           ) : (
-            <p className="mt-3 text-sm text-muted">A resposta não trouxe link. Não use número sem abrir a fonte.</p>
+            <p className="mt-3 text-sm text-muted">
+              A resposta não trouxe link. Não use número sem abrir a fonte.
+            </p>
           )}
         </article>
       ) : null}
