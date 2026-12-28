@@ -1,0 +1,345 @@
+[
+ {
+  "nome": "Torção testicular",
+  "exige": [
+   "dor_testicular"
+  ],
+  "conduta": "Destorção manual e urologia já; ultrassom não pode atrasar: a chance de salvar o testículo despenca após 8 horas.",
+  "fonte": {
+   "titulo": "Manual MSD profissional: Testicular Torsion",
+   "url": "https://www.msdmanuals.com/professional/genitourinary-disorders/penile-and-scrotal-disorders/testicular-torsion"
+  }
+ },
+ {
+  "nome": "Gravidez ectópica",
+  "exige": [
+   "dor_abdominal",
+   "sangramento_vaginal"
+  ],
+  "conduta": "Teste de gravidez já; positivo pede beta-hCG e ultrassom. Instável: laparotomia imediata, tratando o choque.",
+  "fonte": {
+   "titulo": "Manual MSD profissional: Ectopic Pregnancy",
+   "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/early-pregnancy-disorders/ectopic-pregnancy"
+  }
+ },
+ {
+  "nome": "Aneurisma roto de aorta abdominal",
+  "exige": [
+   "idoso",
+   "dor_abdominal",
+   "hipotensao"
+  ],
+  "conduta": "Cirurgia vascular já, ultrassom à beira do leito e sangue; não elevar demais a pressão antes do reparo.",
+  "fonte": {
+   "titulo": "Manual MSD profissional: Abdominal Aortic Aneurysms",
+   "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/diseases-of-the-aorta-and-its-branches/abdominal-aortic-aneurysms-aaa"
+  }
+ },
+ {
+  "nome": "Isquemia arterial aguda de membro",
+  "exige": [
+   "membro_isquemico"
+  ],
+  "conduta": "Cirurgia vascular e angiografia imediatas para revascularizar; perda de força indica caso grave.",
+  "fonte": {
+   "titulo": "Manual MSD profissional: Acute Limb Ischemia",
+   "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/peripheral-artery-disorders/acute-limb-ischemia"
+  }
+ },
+ {
+  "nome": "Glaucoma agudo",
+  "exige": [
+   "dor_ocular",
+   "alteracao_visual"
+  ],
+  "conduta": "Medir a pressão do olho, começar já os remédios que a baixam e chamar o oftalmologista; não dilatar a pupila.",
+  "fonte": {
+   "titulo": "Manual MSD profissional: Angle-Closure Glaucoma",
+   "url": "https://www.msdmanuals.com/professional/eye-disorders/glaucoma/angle-closure-glaucoma"
+  }
+ },
+ {
+  "nome": "Epiglotite",
+  "exige": [
+   "odinofagia",
+   "sialorreia"
+  ],
+  "conduta": "Garantir a via aérea primeiro, com equipe experiente; com estridor, não examinar a garganta nem fazer raio X.",
+  "fonte": {
+   "titulo": "Manual MSD profissional: Epiglottitis",
+   "url": "https://www.msdmanuals.com/professional/ear-nose-and-throat-disorders/oral-and-pharyngeal-disorders/epiglottitis"
+  }
+ },
+ {
+  "nome": "Abscesso profundo de pescoço (angina de Ludwig)",
+  "exige": [
+   "edema_cervical",
+   "febre"
+  ],
+  "conduta": "Garantir a via aérea primeiro, que pode fechar em horas; antibiótico venoso e drenagem pela cirurgia.",
+  "fonte": {
+   "titulo": "Manual MSD profissional: Submandibular Space Infection",
+   "url": "https://www.msdmanuals.com/professional/ear-nose-and-throat-disorders/oral-and-pharyngeal-disorders/submandibular-space-infection"
+  }
+ },
+ {
+  "nome": "Abscesso retrofaríngeo",
+  "exige": [
+   "febre",
+   "odinofagia",
+   "rigidez_nuca"
+  ],
+  "conduta": "Garantir a via aérea, tomografia do pescoço e antibiótico venoso; drenar se houver aperto respiratório ou falta de resposta.",
+  "fonte": {
+   "titulo": "Manual MSD profissional: Retropharyngeal Abscess",
+   "url": "https://www.msdmanuals.com/professional/ear-nose-and-throat-disorders/oral-and-pharyngeal-disorders/retropharyngeal-abscess"
+  }
+ },
+ {
+  "nome": "Corpo estranho em via aérea",
+  "exige": [
+   "engasgo_objeto"
+  ],
+  "conduta": "Avaliar a via aérea já; em sofrimento grave, assegurá-la no centro cirúrgico. Laringoscopia ou broncoscopia confirma.",
+  "fonte": {
+   "titulo": "Manual MSD profissional: Stridor",
+   "url": "https://www.msdmanuals.com/professional/pulmonary-disorders/symptoms-of-pulmonary-disorders/stridor"
+  }
+ },
+ {
+  "nome": "Fasceíte do períneo (gangrena de Fournier)",
+  "exige": [
+   "lesao_perineal"
+  ],
+  "conduta": "Desbridamento cirúrgico imediato, com soro e antibiótico de amplo espectro juntos; não esperar exame de imagem.",
+  "fonte": {
+   "titulo": "Manual MSD profissional: Necrotizing Soft-Tissue Infection",
+   "url": "https://www.msdmanuals.com/professional/infectious-diseases/bacterial-skin-infections/necrotizing-soft-tissue-infection"
+  }
+ },
+ {
+  "nome": "Ruptura de esôfago",
+  "exige": [
+   "dor_apos_vomito"
+  ],
+  "conduta": "Cirurgia já, antibiótico de amplo espectro e soro; confirmar com tomografia ou esofagograma com contraste hidrossolúvel.",
+  "fonte": {
+   "titulo": "Manual MSD profissional: Esophageal Rupture",
+   "url": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/esophageal-and-swallowing-disorders/esophageal-rupture"
+  }
+ },
+ {
+  "nome": "Descolamento prematuro de placenta",
+  "exige": [
+   "gestante",
+   "sangramento_vaginal",
+   "dor_abdominal"
+  ],
+  "conduta": "Obstetra e batimento fetal já; mãe instável ou feto em sofrimento: cesárea. Sem toque vaginal até excluir placenta prévia.",
+  "fonte": {
+   "titulo": "Manual MSD profissional: Placental Abruption",
+   "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/antenatal-complications/placental-abruption-abruptio-placentae"
+  }
+ },
+ {
+  "nome": "Síndrome HELLP",
+  "exige": [
+   "gestante|puerpera",
+   "dor_epigastrica|dor_hcd"
+  ],
+  "conduta": "Pedir plaquetas, transaminases e hemólise; sulfato de magnésio, controlar a pressão e obstetra para o parto.",
+  "fonte": {
+   "titulo": "StatPearls: HELLP Syndrome",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK560615/"
+  }
+ },
+ {
+  "nome": "Intoxicação por monóxido de carbono",
+  "exige": [
+   "fumaca_gas"
+  ],
+  "conduta": "Retirar do local e dar oxigênio em máscara não reinalante; a saturação do oxímetro engana, dosar carboxi-hemoglobina.",
+  "fonte": {
+   "titulo": "Manual MSD profissional: Carbon Monoxide Poisoning",
+   "url": "https://www.msdmanuals.com/professional/injuries-poisoning/poisoning/carbon-monoxide-poisoning"
+  }
+ },
+ {
+  "nome": "Stevens-Johnson / necrólise epidérmica tóxica",
+  "exige": [
+   "bolhas_necrose",
+   "ulcera_oral"
+  ],
+  "conduta": "Suspender já o remédio suspeito e internar em UTI ou centro de queimados; oftalmologista se houver lesão no olho.",
+  "fonte": {
+   "titulo": "Manual MSD profissional: Stevens-Johnson Syndrome and Toxic Epidermal Necrolysis",
+   "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/hypersensitivity-and-reactive-skin-disorders/stevens-johnson-syndrome-sjs-and-toxic-epidermal-necrolysis-ten"
+  }
+ },
+ {
+  "nome": "Celulite orbitária",
+  "exige": [
+   "edema_olho",
+   "febre"
+  ],
+  "conduta": "Olho saltado, dor ao mexer o olho ou visão baixa: internar, antibiótico venoso, tomografia e oftalmologista.",
+  "fonte": {
+   "titulo": "Manual MSD profissional: Preseptal and Orbital Cellulitis",
+   "url": "https://www.msdmanuals.com/professional/eye-disorders/orbital-diseases/preseptal-and-orbital-cellulitis"
+  }
+ },
+ {
+  "nome": "Intussuscepção intestinal",
+  "exige": [
+   "crianca",
+   "colica_em_crises"
+  ],
+  "conduta": "Ultrassom e cirurgia pediátrica já; estável: redução com enema de ar. Peritonite: soro, antibiótico e operar.",
+  "fonte": {
+   "titulo": "Manual MSD profissional: Intussusception",
+   "url": "https://www.msdmanuals.com/professional/pediatrics/gastrointestinal-disorders-in-neonates-and-infants/intussusception"
+  }
+ },
+ {
+  "nome": "Abscesso epidural da coluna",
+  "exige": [
+   "febre",
+   "dor_coluna"
+  ],
+  "conduta": "Ressonância urgente, hemocultura e antibiótico; perda de força ou de esfíncter: drenar já. Não puncionar a lombar.",
+  "fonte": {
+   "titulo": "Manual MSD profissional: Spinal Epidural Abscess",
+   "url": "https://www.msdmanuals.com/professional/neurologic-disorders/spinal-cord-disorders/spinal-epidural-abscess"
+  }
+ },
+ {
+  "nome": "Abscesso cerebral",
+  "exige": [
+   "cefaleia",
+   "febre",
+   "deficit_focal"
+  ],
+  "conduta": "Imagem com contraste e neurocirurgia já; grave ou piorando, antibiótico sem esperar. Punção lombar é contraindicada.",
+  "fonte": {
+   "titulo": "Manual MSD profissional: Brain Abscess",
+   "url": "https://www.msdmanuals.com/professional/neurologic-disorders/brain-infections/brain-abscess"
+  }
+ },
+ {
+  "nome": "Intoxicação por antidepressivo tricíclico",
+  "exige": [
+   "triciclico",
+   "ingestao_remedio"
+  ],
+  "conduta": "Eletrocardiograma já; QRS largo, convulsão ou choque: bicarbonato de sódio venoso. Não usar flumazenil nem fisostigmina.",
+  "fonte": {
+   "titulo": "StatPearls: Tricyclic Antidepressant Toxicity",
+   "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK430931/"
+  }
+ },
+ {
+  "nome": "Intoxicação por metanol",
+  "exige": [
+   "alcool",
+   "alteracao_visual"
+  ],
+  "conduta": "Centro de intoxicação e gasometria já; suspeita forte: antídoto (fomepizol ou etanol) cedo e avaliar hemodiálise.",
+  "fonte": {
+   "titulo": "StatPearls: Methanol Toxicity",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK482121/"
+  }
+ },
+ {
+  "nome": "Intoxicação digitálica",
+  "exige": [
+   "digoxina",
+   "nausea_vomito"
+  ],
+  "conduta": "Monitor, eletrocardiograma, potássio e função renal já; arritmia grave ou bloqueio: anticorpo antidigoxina.",
+  "fonte": {
+   "titulo": "StatPearls: Cardiac Glycoside and Digoxin Toxicity",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK459165/"
+  }
+ },
+ {
+  "nome": "Insolação (golpe de calor)",
+  "exige": [
+   "febre",
+   "calor_extremo"
+  ],
+  "conduta": "Resfriar já, com imersão em água fria ou água borrifada e ventilador; antitérmico não funciona.",
+  "fonte": {
+   "titulo": "Manual MSD profissional: Heatstroke",
+   "url": "https://www.msdmanuals.com/professional/injuries-poisoning/heat-illness/heatstroke"
+  }
+ },
+ {
+  "nome": "Queimadura grave",
+  "exige": [
+   "queimadura"
+  ],
+  "conduta": "Avaliar a via aérea e intubar cedo se houver sinal de inalação; Ringer lactato na extensa e centro de queimados.",
+  "fonte": {
+   "titulo": "Manual MSD profissional: Burns",
+   "url": "https://www.msdmanuals.com/professional/injuries-poisoning/burns/burns"
+  }
+ },
+ {
+  "nome": "Abscesso tubo-ovariano (doença inflamatória pélvica)",
+  "exige": [
+   "dor_pelvica",
+   "febre",
+   "corrimento"
+  ],
+  "conduta": "Internar, antibiótico venoso e ultrassom pélvico; suspeita de ruptura ou choque: cirurgia imediata.",
+  "fonte": {
+   "titulo": "Manual MSD profissional: Pelvic Inflammatory Disease",
+   "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/vaginitis-cervicitis-and-pelvic-inflammatory-disease/pelvic-inflammatory-disease-pid"
+  }
+ },
+ {
+  "nome": "Descolamento de retina",
+  "exige": [
+   "moscas_clarao"
+  ],
+  "conduta": "Oftalmologista com urgência para ver o fundo de olho dilatado; tratar antes de a visão central se perder.",
+  "fonte": {
+   "titulo": "Manual MSD profissional: Retinal Detachment",
+   "url": "https://www.msdmanuals.com/professional/eye-disorders/retinal-disorders/retinal-detachment"
+  }
+ },
+ {
+  "nome": "Acidente por escorpião",
+  "exige": [
+   "escorpiao"
+  ],
+  "conduta": "Classificar já: vômito repetido, suor intenso ou sonolência na criança é grave e pede soro antiescorpiônico sem esperar.",
+  "fonte": {
+   "titulo": "PCDT dos Acidentes Escorpiônicos, resumido, Ministério da Saúde",
+   "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/a/animais-peconhentos/publicacoes/protocolo-clinico-e-diretrizes-terapeuticas-dos-acidentes-escorpionicos-resumido"
+  }
+ },
+ {
+  "nome": "Bronquiolite",
+  "exige": [
+   "lactente",
+   "sibilos"
+  ],
+  "conduta": "Oxigênio se saturação abaixo de 90% e hidratação; internar abaixo de 2 meses, com apneia ou sem mamar. Sem corticoide de rotina.",
+  "fonte": {
+   "titulo": "Bronquiolite, Manual MSD para profissionais",
+   "url": "https://www.msdmanuals.com/pt/profissional/pediatria/dist%C3%BArbios-respirat%C3%B3rios-em-crian%C3%A7as-pequenas/bronquiolite"
+  }
+ },
+ {
+  "nome": "Priapismo",
+  "exige": [
+   "erecao_dolorosa"
+  ],
+  "conduta": "Passou de 4 horas é isquemia: bloqueio anestésico, aspirar o corpo cavernoso e chamar a urologia já.",
+  "fonte": {
+   "titulo": "Priapismo, Manual MSD para profissionais",
+   "url": "https://www.msdmanuals.com/pt/profissional/dist%C3%BArbios-geniturin%C3%A1rios/sintomas-de-doen%C3%A7as-genitourin%C3%A1rias/priapismo"
+  }
+ }
+]

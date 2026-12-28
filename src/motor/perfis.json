@@ -1,0 +1,4345 @@
+{
+"iam": {
+"grave": true,
+"achados": {
+"supra_st": 3,
+"dor_opressiva": 3,
+"dor_irradia_braco": 3,
+"troponina_alta": 3,
+"sudorese": 2,
+"dispneia": 2,
+"nausea_vomito": 2,
+"palidez": 2,
+"ant_dac": 2,
+"ant_dm": 1,
+"idoso": 1,
+"sincope": 1,
+"hipotensao": 1,
+"turgencia_jugular": 1,
+"dor_dorsal": 1,
+"dor_epigastrica": 1
+},
+"contra": [
+"dor_pleuritica",
+"melhora_inclinado"
+],
+"diferenciais": [
+"sca-sem-supra",
+"disseccao",
+"pericardite-aguda-recorrente",
+"tvp",
+"miocardite-aguda",
+"pnx"
+]
+},
+"sca-sem-supra": {
+"grave": true,
+"achados": {
+"infra_st": 3,
+"troponina_alta": 3,
+"dor_opressiva": 3,
+"dor_irradia_braco": 2,
+"dor_esforco": 2,
+"sudorese": 2,
+"dispneia": 2,
+"nausea_vomito": 2,
+"ant_dac": 2,
+"ant_dm": 1,
+"dor_epigastrica": 1,
+"idoso": 1,
+"cocaina": 1,
+"hipotensao": 1
+},
+"contra": [
+"dor_pleuritica",
+"melhora_inclinado"
+],
+"diferenciais": [
+"iam",
+"disseccao",
+"tvp",
+"pericardite-aguda-recorrente",
+"miocardite-aguda",
+"drge"
+]
+},
+"disseccao": {
+"grave": true,
+"achados": {
+"dor_rasgando": 3,
+"inicio_subito": 3,
+"assimetria_pulso": 3,
+"mediastino_alargado": 3,
+"dor_dorsal": 2,
+"dor_toracica": 2,
+"ant_has": 2,
+"hipertensao_grave": 2,
+"sopro": 2,
+"deficit_focal": 2,
+"sincope": 2,
+"hipotensao": 1,
+"dor_abdominal": 1,
+"cocaina": 1,
+"membro_isquemico": 1,
+"homem": 1
+},
+"contra": [],
+"diferenciais": [
+"iam",
+"sca-sem-supra",
+"tvp",
+"derrame-pericardico-tamponamento-cardiaco",
+"pnx",
+"avc"
+]
+},
+"tvp": {
+"grave": true,
+"achados": {
+"edema_unilateral": 3,
+"dispneia_subita": 3,
+"dor_pleuritica": 2,
+"taquicardia": 2,
+"taquipneia": 2,
+"hipoxemia": 2,
+"trombose_previa": 2,
+"imobilizacao": 2,
+"cirurgia_recente": 2,
+"ant_cancer": 2,
+"sincope": 1,
+"hemoptise": 1,
+"hipotensao": 1,
+"turgencia_jugular": 1,
+"anticoncepcional": 1,
+"puerpera": 1
+},
+"contra": [],
+"diferenciais": [
+"iam",
+"pac",
+"pnx",
+"pericardite-aguda-recorrente",
+"celulite",
+"icad"
+]
+},
+"derrame-pericardico-tamponamento-cardiaco": {
+"grave": true,
+"achados": {
+"bulhas_abafadas": 3,
+"turgencia_jugular": 3,
+"pulso_paradoxal": 3,
+"hipotensao": 3,
+"taquicardia": 2,
+"dispneia": 2,
+"ma_perfusao": 2,
+"ant_cancer": 2,
+"ferimento_penetrante": 2,
+"dor_toracica": 1,
+"melhora_inclinado": 1,
+"trauma": 1,
+"ant_drc": 1,
+"contato_tb": 1,
+"sem_pulso": 1,
+"edema_mmii": 1
+},
+"contra": [
+"mv_abolido",
+"hipertimpanismo"
+],
+"diferenciais": [
+"pnx",
+"tvp",
+"iam",
+"disseccao",
+"icad",
+"choque-hemorragico"
+]
+},
+"pericardite-aguda-recorrente": {
+"grave": false,
+"achados": {
+"melhora_inclinado": 3,
+"supra_difuso": 3,
+"atrito_pericardico": 3,
+"dor_pleuritica": 3,
+"dor_toracica": 2,
+"febre": 2,
+"infeccao_recente": 2,
+"coriza": 1,
+"troponina_alta": 1,
+"dispneia": 1,
+"recorrente": 1,
+"homem": 1,
+"ant_drc": 1,
+"contato_tb": 1
+},
+"contra": [
+"dor_esforco"
+],
+"diferenciais": [
+"iam",
+"tvp",
+"miocardite-aguda",
+"disseccao",
+"pac",
+"derrame-pericardico-tamponamento-cardiaco"
+]
+},
+"miocardite-aguda": {
+"grave": true,
+"achados": {
+"troponina_alta": 3,
+"infeccao_recente": 3,
+"dor_toracica": 2,
+"dispneia": 2,
+"palpitacao": 2,
+"febre": 2,
+"fadiga": 2,
+"taquicardia": 2,
+"coriza": 1,
+"sincope": 1,
+"ortopneia": 1,
+"bav": 1,
+"supra_difuso": 1,
+"hipotensao": 1,
+"estertores": 1
+},
+"contra": [],
+"diferenciais": [
+"iam",
+"pericardite-aguda-recorrente",
+"icad",
+"cardiomiopatia-dilatada",
+"sepse",
+"endocardite"
+]
+},
+"icad": {
+"grave": true,
+"achados": {
+"ortopneia": 3,
+"estertores": 3,
+"escarro_rosado": 3,
+"ant_ic": 3,
+"dispneia_subita": 2,
+"infiltrado_bilateral": 2,
+"hipoxemia": 2,
+"turgencia_jugular": 2,
+"edema_mmii": 2,
+"hipertensao_grave": 2,
+"sudorese": 2,
+"ganho_peso": 2,
+"sibilos": 1,
+"derrame_pleural": 1,
+"ant_fa": 1,
+"ant_dac": 1
+},
+"contra": [],
+"diferenciais": [
+"dpoc",
+"asma",
+"pac",
+"tvp",
+"sindrome-desconforto-respiratorio-agudo",
+"derrame-pericardico-tamponamento-cardiaco"
+]
+},
+"tsv": {
+"grave": false,
+"achados": {
+"qrs_estreito_regular": 3,
+"palpitacao": 3,
+"inicio_subito": 3,
+"taquicardia": 3,
+"recorrente": 2,
+"tontura": 2,
+"ansiedade": 2,
+"dispneia": 1,
+"dor_toracica": 1,
+"sudorese": 1,
+"sincope": 1,
+"poliuria": 1,
+"mulher": 1,
+"nausea_vomito": 1
+},
+"contra": [
+"ritmo_irregular",
+"dente_de_serra"
+],
+"diferenciais": [
+"flutter-atrial",
+"fa",
+"tv",
+"ansiedade-panico",
+"hipertireoidismo"
+]
+},
+"tv": {
+"grave": true,
+"achados": {
+"qrs_largo": 3,
+"taquicardia": 3,
+"palpitacao": 2,
+"ant_dac": 2,
+"ant_ic": 2,
+"sincope": 2,
+"hipotensao": 2,
+"tontura": 2,
+"dor_toracica": 1,
+"dispneia": 1,
+"hipocalemia": 1,
+"cocaina": 1,
+"inicio_subito": 1,
+"sem_pulso": 1
+},
+"contra": [
+"qrs_estreito_regular"
+],
+"diferenciais": [
+"tsv",
+"fa",
+"hipercalemia",
+"iam",
+"flutter-atrial",
+"pcr"
+]
+},
+"bradi": {
+"grave": true,
+"achados": {
+"bradicardia": 3,
+"bav": 3,
+"sincope": 3,
+"tontura": 2,
+"fadiga": 2,
+"hipotensao": 2,
+"idoso": 2,
+"ma_perfusao": 1,
+"dispneia_esforco": 1,
+"dispneia": 1,
+"confusao": 1,
+"hipercalemia": 1,
+"ant_dac": 1,
+"tireoide_previa": 1
+},
+"contra": [
+"taquicardia"
+],
+"diferenciais": [
+"hipercalemia",
+"iam",
+"hipotireoidismo",
+"sincope-vasovagal-ortostatica-cardiogenica",
+"coma-mixedematoso",
+"chagas"
+]
+},
+"crise_has": {
+"grave": true,
+"achados": {
+"hipertensao_grave": 3,
+"ant_has": 3,
+"papiledema": 3,
+"cefaleia": 2,
+"visao_turva": 2,
+"confusao": 2,
+"dor_toracica": 2,
+"dispneia": 2,
+"nausea_vomito": 2,
+"convulsao": 1,
+"perda_visual": 1,
+"deficit_focal": 1,
+"creatinina_alta": 1,
+"oliguria": 1,
+"cocaina": 1,
+"pre_eclampsia": 1
+},
+"contra": [
+"hipotensao"
+],
+"diferenciais": [
+"avc",
+"avc-hemorragico",
+"disseccao",
+"icad",
+"eclampsia",
+"feocromocitoma"
+]
+},
+"pcr": {
+"grave": true,
+"achados": {
+"sem_pulso": 3,
+"rebaixamento": 3,
+"cianose": 2,
+"ant_dac": 2,
+"inicio_subito": 2,
+"midriase": 2,
+"ant_ic": 2,
+"dor_toracica": 1,
+"palpitacao": 1,
+"dispneia_subita": 1,
+"convulsao": 1,
+"hipotermia": 1,
+"hipercalemia": 1,
+"opioide": 1,
+"trauma": 1
+},
+"contra": [],
+"diferenciais": [
+"sincope-vasovagal-ortostatica-cardiogenica",
+"epilepsia",
+"intox-opioide",
+"tvp",
+"iam",
+"hipoglicemia"
+]
+},
+"sincope-vasovagal-ortostatica-cardiogenica": {
+"grave": true,
+"achados": {
+"sincope": 3,
+"prodromo_vagal": 3,
+"ortostase": 3,
+"tontura": 2,
+"sudorese": 2,
+"palidez": 1,
+"idoso": 2,
+"diuretico": 2,
+"desidratacao": 2,
+"recorrente": 2,
+"evento_estressor": 1,
+"bradicardia": 1,
+"sopro": 1,
+"palpitacao": 1,
+"visao_turva": 1,
+"trauma": 1
+},
+"contra": [
+"confusao",
+"incontinencia",
+"deficit_focal"
+],
+"diferenciais": [
+"epilepsia",
+"hipoglicemia",
+"tvp",
+"bradi",
+"estenose-aortica",
+"ansiedade-panico"
+]
+},
+"fa": {
+"grave": true,
+"achados": {
+"ritmo_irregular": 3,
+"palpitacao": 3,
+"taquicardia": 2,
+"fadiga": 2,
+"dispneia": 2,
+"idoso": 2,
+"ant_has": 2,
+"ant_ic": 2,
+"ant_fa": 3,
+"dispneia_esforco": 1,
+"tontura": 1,
+"dor_toracica": 1,
+"alcool": 1,
+"tireoide_previa": 1,
+"protese_valvar": 1,
+"deficit_focal": 1
+},
+"contra": [
+"qrs_estreito_regular"
+],
+"diferenciais": [
+"flutter-atrial",
+"tsv",
+"tv",
+"hipertireoidismo",
+"tvp",
+"ansiedade-panico"
+]
+},
+"pnx": {
+"grave": true,
+"achados": {
+"mv_abolido": 3,
+"hipertimpanismo": 3,
+"macicez_torax": 2,
+"desvio_traqueia": 3,
+"dor_pleuritica": 2,
+"dispneia_subita": 2,
+"enfisema_subcutaneo": 2,
+"trauma": 2,
+"ferimento_penetrante": 2,
+"hipotensao": 2,
+"turgencia_jugular": 2,
+"hipoxemia": 2,
+"taquipneia": 2,
+"ant_dpoc": 1,
+"tabagismo": 1,
+"derrame_pleural": 1
+},
+"contra": [],
+"diferenciais": [
+"derrame-pericardico-tamponamento-cardiaco",
+"tvp",
+"asma",
+"dpoc",
+"derrame-pleural",
+"politrauma"
+]
+},
+"asma": {
+"grave": true,
+"achados": {
+"sibilos": 3,
+"ant_asma": 3,
+"esforco_respiratorio": 3,
+"dispneia": 2,
+"tosse": 2,
+"taquipneia": 2,
+"taquicardia": 2,
+"hipoxemia": 2,
+"pulso_paradoxal": 2,
+"recorrente": 2,
+"sudorese": 1,
+"coriza": 1,
+"alergeno": 1,
+"rebaixamento": 1,
+"cianose": 1,
+"acidose": 1
+},
+"contra": [
+"estridor",
+"mv_abolido"
+],
+"diferenciais": [
+"dpoc",
+"pnx",
+"anafilaxia",
+"pac",
+"icad",
+"tvp"
+]
+},
+"dpoc": {
+"grave": true,
+"achados": {
+"ant_dpoc": 3,
+"tabagismo": 3,
+"escarro_purulento": 2,
+"dispneia": 2,
+"tosse": 2,
+"sibilos": 2,
+"esforco_respiratorio": 2,
+"hipoxemia": 2,
+"taquipneia": 2,
+"rebaixamento": 2,
+"taquicardia": 1,
+"cianose": 1,
+"confusao": 1,
+"sudorese": 1,
+"acidose": 2,
+"curso_cronico": 1
+},
+"contra": [],
+"diferenciais": [
+"pac",
+"icad",
+"tvp",
+"pnx",
+"asma",
+"insuficiencia-respiratoria-aguda"
+]
+},
+"pac": {
+"grave": true,
+"achados": {
+"infiltrado": 3,
+"febre": 2,
+"tosse": 2,
+"escarro_purulento": 2,
+"estertores": 2,
+"dor_pleuritica": 2,
+"dispneia": 2,
+"taquipneia": 2,
+"hipoxemia": 2,
+"calafrio": 2,
+"confusao": 1,
+"leucocitose": 2,
+"derrame_pleural": 1,
+"macicez_torax": 1,
+"idoso": 1,
+"hipotensao": 1
+},
+"contra": [],
+"diferenciais": [
+"tuberculose-pulmonar",
+"icad",
+"tvp",
+"influenza-covid",
+"pneumonia-aspirativa",
+"empiema"
+]
+},
+"sindrome-desconforto-respiratorio-agudo": {
+"grave": true,
+"achados": {
+"infiltrado_bilateral": 3,
+"hipoxemia": 3,
+"taquipneia": 2,
+"dispneia": 2,
+"estertores": 2,
+"esforco_respiratorio": 2,
+"cianose": 2,
+"taquicardia": 1,
+"confusao": 1,
+"infeccao_recente": 1,
+"trauma": 1,
+"transfusao": 1,
+"lipase_alta": 1,
+"alcool": 1
+},
+"contra": [],
+"diferenciais": [
+"icad",
+"pac",
+"influenza-covid",
+"pneumonia-aspirativa",
+"sepse",
+"insuficiencia-respiratoria-aguda"
+]
+},
+"insuficiencia-respiratoria-aguda": {
+"grave": true,
+"achados": {
+"hipoxemia": 3,
+"esforco_respiratorio": 3,
+"cianose": 3,
+"dispneia": 2,
+"taquipneia": 2,
+"bradipneia": 2,
+"rebaixamento": 2,
+"confusao": 2,
+"agitacao": 1,
+"sudorese": 2,
+"taquicardia": 1,
+"acidose": 2,
+"ant_dpoc": 1,
+"ant_ic": 1,
+"opioide": 1,
+"asterixis": 1
+},
+"contra": [],
+"diferenciais": [
+"dpoc",
+"icad",
+"pac",
+"asma",
+"sindrome-desconforto-respiratorio-agudo",
+"tvp"
+]
+},
+"hemoptise": {
+"grave": true,
+"achados": {
+"hemoptise": 3,
+"tosse": 2,
+"dispneia": 2,
+"hipoxemia": 2,
+"infiltrado": 2,
+"tosse_cronica": 2,
+"contato_tb": 2,
+"tabagismo": 2,
+"ant_cancer": 2,
+"anticoagulante": 2,
+"perda_peso": 1,
+"sudorese_noturna": 1,
+"febre": 1,
+"dor_pleuritica": 1,
+"recorrente": 1
+},
+"contra": [
+"hematemese",
+"melena"
+],
+"diferenciais": [
+"tuberculose-pulmonar",
+"bronquiectasias-nao-fibrocisticas",
+"tvp",
+"pac",
+"aspergilose",
+"epistaxe"
+]
+},
+"empiema": {
+"grave": true,
+"achados": {
+"derrame_pleural": 3,
+"febre": 3,
+"dor_pleuritica": 2,
+"dispneia": 2,
+"macicez_torax": 2,
+"mv_abolido": 2,
+"tosse": 2,
+"infiltrado": 2,
+"infeccao_recente": 2,
+"leucocitose": 2,
+"taquipneia": 1,
+"alcool": 1,
+"ant_dm": 1,
+"cirurgia_recente": 1,
+"droga_injetavel": 1,
+"febre_prolongada": 1
+},
+"contra": [],
+"diferenciais": [
+"pac",
+"derrame-pleural",
+"pneumonia-aspirativa",
+"tuberculose-pulmonar",
+"tvp",
+"sepse"
+]
+},
+"anafilaxia": {
+"grave": true,
+"achados": {
+"alergeno": 3,
+"urticaria": 3,
+"angioedema": 3,
+"hipotensao": 3,
+"estridor": 3,
+"sibilos": 2,
+"inicio_subito": 2,
+"dispneia_subita": 2,
+"prurido": 2,
+"taquicardia": 2,
+"nausea_vomito": 2,
+"dor_abdominal": 1,
+"diarreia": 1,
+"sincope": 2,
+"ant_asma": 1,
+"sem_pulso": 1
+},
+"contra": [],
+"diferenciais": [
+"asma",
+"urticaria",
+"alergias",
+"sincope-vasovagal-ortostatica-cardiogenica",
+"ansiedade-panico",
+"sepse"
+]
+},
+"politrauma": {
+"grave": true,
+"achados": {
+"trauma": 3,
+"ferimento_penetrante": 3,
+"fratura_exposta": 2,
+"hipotensao": 2,
+"taquicardia": 2,
+"ma_perfusao": 2,
+"palidez": 2,
+"rebaixamento": 2,
+"mv_abolido": 2,
+"enfisema_subcutaneo": 2,
+"anisocoria": 2,
+"dispneia": 1,
+"peritonite": 1,
+"hipotermia": 1,
+"deficit_focal": 1,
+"lactato_alto": 1
+},
+"contra": [],
+"diferenciais": [
+"choque-hemorragico",
+"pnx",
+"derrame-pericardico-tamponamento-cardiaco",
+"fratura-exposta",
+"abdome-hemorragico",
+"rabdomiolise-com-risco-renal"
+]
+},
+"choque-hemorragico": {
+"grave": true,
+"achados": {
+"hipotensao": 3,
+"ma_perfusao": 3,
+"palidez": 2,
+"taquicardia": 2,
+"trauma": 2,
+"hematemese": 2,
+"melena": 2,
+"sangramento_vaginal": 1,
+"sangramento_pos_parto": 2,
+"rebaixamento": 2,
+"sudorese": 2,
+"oliguria": 2,
+"lactato_alto": 2,
+"anemia": 2,
+"anticoagulante": 1,
+"taquipneia": 2
+},
+"contra": [],
+"diferenciais": [
+"politrauma",
+"hda",
+"abdome-hemorragico",
+"hpp",
+"sepse",
+"derrame-pericardico-tamponamento-cardiaco"
+]
+},
+"influenza-covid": {
+"grave": false,
+"achados": {
+"febre": 3,
+"tosse": 2,
+"mialgia": 3,
+"coriza": 2,
+"cefaleia": 2,
+"odinofagia": 2,
+"perda_olfato": 3,
+"calafrio": 2,
+"fadiga": 2,
+"dispneia": 1,
+"hipoxemia": 2,
+"infiltrado_bilateral": 2,
+"inicio_subito": 2,
+"diarreia": 1,
+"dor_retroorbitaria": 1,
+"gestante": 1
+},
+"contra": [],
+"diferenciais": [
+"pac",
+"dengue",
+"faringo",
+"sindrome-desconforto-respiratorio-agudo",
+"leptospirose",
+"tvp"
+]
+},
+"epistaxe": {
+"grave": false,
+"achados": {
+"epistaxe": 3,
+"sangramento_mucosa": 2,
+"anticoagulante": 2,
+"aine": 1,
+"hipertensao_grave": 1,
+"trauma": 1,
+"plaquetopenia": 1,
+"inr_alto": 1,
+"recorrente": 1,
+"cocaina": 1,
+"hematemese": 1,
+"idoso": 1,
+"crianca": 1,
+"taquicardia": 1
+},
+"contra": [],
+"diferenciais": [
+"doenca-von-willebrand",
+"pti",
+"hemofilias",
+"crise_has",
+"sinusite",
+"hemoptise"
+]
+},
+"pneumonia-aspirativa": {
+"grave": true,
+"achados": {
+"febre": 2,
+"tosse": 2,
+"dispneia": 2,
+"escarro_purulento": 2,
+"infiltrado": 3,
+"hipoxemia": 2,
+"estertores": 2,
+"disfagia": 3,
+"rebaixamento": 2,
+"alcool": 2,
+"convulsao": 1,
+"idoso": 2,
+"perda_peso": 1,
+"sudorese_noturna": 1,
+"ulcera_oral": 1,
+"nausea_vomito": 1
+},
+"contra": [],
+"diferenciais": [
+"pac",
+"tuberculose-pulmonar",
+"empiema",
+"sindrome-desconforto-respiratorio-agudo",
+"pneumonia-hospitalar",
+"endocardite"
+]
+},
+"fratura-exposta": {
+"grave": true,
+"achados": {
+"fratura_exposta": 3,
+"trauma": 3,
+"dor_ossea": 2,
+"ferimento_sujo": 2,
+"membro_isquemico": 2,
+"parestesia": 2,
+"edema_unilateral": 1,
+"equimoses": 1,
+"hipotensao": 1,
+"palidez": 1,
+"ferimento_penetrante": 1,
+"taquicardia": 1
+},
+"contra": [],
+"diferenciais": [
+"politrauma",
+"choque-hemorragico",
+"osteomielite-aguda-cronica",
+"tetano",
+"ferida",
+"rabdomiolise-com-risco-renal"
+]
+},
+"avc": {
+"grave": true,
+"achados": {
+"deficit_focal": 3,
+"fala_alterada": 3,
+"desvio_rima": 3,
+"inicio_subito": 3,
+"perda_visual": 2,
+"ataxia": 2,
+"diplopia": 1,
+"vertigem": 1,
+"rebaixamento": 1,
+"ant_fa": 2,
+"ant_has": 2,
+"ant_dm": 2,
+"idoso": 2,
+"tabagismo": 1,
+"ant_dac": 1
+},
+"contra": [
+"hipoglicemia"
+],
+"diferenciais": [
+"avc-hemorragico",
+"ait",
+"hipoglicemia",
+"epilepsia",
+"enxaqueca",
+"paralisia-bell"
+]
+},
+"avc-hemorragico": {
+"grave": true,
+"achados": {
+"deficit_focal": 3,
+"rebaixamento": 3,
+"inicio_subito": 3,
+"hipertensao_grave": 3,
+"cefaleia_subita": 2,
+"nausea_vomito": 2,
+"fala_alterada": 2,
+"convulsao": 2,
+"ant_has": 2,
+"anticoagulante": 2,
+"idoso": 1,
+"miose": 1,
+"ataxia": 1,
+"cocaina": 1,
+"alcool": 1,
+"inr_alto": 1
+},
+"contra": [
+"hipoglicemia"
+],
+"diferenciais": [
+"avc",
+"hemorragia-subaracnoidea",
+"trombose-venosa-cerebral",
+"crise_has",
+"hipoglicemia",
+"epilepsia"
+]
+},
+"ait": {
+"grave": true,
+"achados": {
+"deficit_transitorio": 3,
+"inicio_subito": 3,
+"deficit_focal": 2,
+"fala_alterada": 2,
+"perda_visual": 2,
+"desvio_rima": 2,
+"ataxia": 1,
+"diplopia": 1,
+"recorrente": 1,
+"idoso": 2,
+"ant_has": 2,
+"ant_fa": 2,
+"ant_dm": 1,
+"ant_dac": 1,
+"tabagismo": 1
+},
+"contra": [
+"facial_periferica",
+"rebaixamento",
+"hipoglicemia"
+],
+"diferenciais": [
+"avc",
+"enxaqueca",
+"epilepsia",
+"hipoglicemia",
+"sincope-vasovagal-ortostatica-cardiogenica",
+"arterite-celulas-gigantes"
+]
+},
+"hemorragia-subaracnoidea": {
+"grave": true,
+"achados": {
+"cefaleia_subita": 3,
+"inicio_subito": 3,
+"rigidez_nuca": 2,
+"nausea_vomito": 2,
+"fotofobia": 2,
+"rebaixamento": 2,
+"sincope": 2,
+"dor_cervical": 2,
+"convulsao": 1,
+"diplopia": 1,
+"deficit_focal": 1,
+"infra_st": 1,
+"supra_st": 1,
+"ant_has": 1,
+"tabagismo": 1,
+"cocaina": 1
+},
+"contra": [],
+"diferenciais": [
+"enxaqueca",
+"meningite",
+"avc-hemorragico",
+"trombose-venosa-cerebral",
+"iam"
+]
+},
+"estado-de-mal": {
+"grave": true,
+"achados": {
+"convulsao_prolongada": 3,
+"rebaixamento": 3,
+"convulsao": 2,
+"epilepsia_previa": 2,
+"parou_beber": 2,
+"confusao": 1,
+"hipoglicemia": 1,
+"hiponatremia": 1,
+"hipocalcemia": 1,
+"febre": 1,
+"hipoxemia": 1,
+"trauma": 1,
+"deficit_transitorio": 1,
+"alcool": 1
+},
+"contra": [],
+"diferenciais": [
+"epilepsia",
+"eclampsia",
+"abstinencia-alcool",
+"hipoglicemia",
+"avc",
+"encefalopatia"
+]
+},
+"meningite": {
+"grave": true,
+"achados": {
+"febre": 3,
+"rigidez_nuca": 3,
+"cefaleia": 2,
+"confusao": 2,
+"rebaixamento": 2,
+"fotofobia": 2,
+"nausea_vomito": 2,
+"petequias": 2,
+"taquicardia": 1,
+"convulsao": 1,
+"hipotensao": 1,
+"papiledema": 1,
+"deficit_focal": 1,
+"imunossupressao": 1,
+"otalgia": 1,
+"alcool": 1
+},
+"contra": [],
+"diferenciais": [
+"encefalite-herpetica",
+"meningite-viral-criptococica",
+"hemorragia-subaracnoidea",
+"neurotoxoplasmose",
+"delirium",
+"abstinencia-alcool"
+]
+},
+"encefalite-herpetica": {
+"grave": true,
+"achados": {
+"febre": 3,
+"confusao": 3,
+"convulsao": 3,
+"cefaleia": 2,
+"deficit_focal": 2,
+"rebaixamento": 2,
+"agitacao": 2,
+"rigidez_nuca": 1,
+"convulsao_prolongada": 1,
+"coriza": 1,
+"imunossupressao": 1,
+"idoso": 1
+},
+"contra": [],
+"diferenciais": [
+"meningite",
+"estado-de-mal",
+"avc",
+"trombose-venosa-cerebral",
+"sindrome-psicotica",
+"neurotoxoplasmose"
+]
+},
+"trombose-venosa-cerebral": {
+"grave": true,
+"achados": {
+"cefaleia": 3,
+"papiledema": 2,
+"convulsao": 2,
+"deficit_focal": 2,
+"rebaixamento": 1,
+"perda_visual": 1,
+"anticoncepcional": 3,
+"puerpera": 3,
+"gestante": 2,
+"trombose_previa": 2,
+"mulher": 2,
+"ant_cancer": 1,
+"otalgia": 1,
+"dor_facial": 1,
+"corticoide": 1,
+"trauma": 1
+},
+"contra": [],
+"diferenciais": [
+"hipertensao-intracraniana-idiopatica",
+"enxaqueca",
+"avc-hemorragico",
+"hemorragia-subaracnoidea",
+"eclampsia",
+"encefalite-herpetica"
+]
+},
+"sindrome-guillain-barre": {
+"grave": true,
+"achados": {
+"fraqueza_ascendente": 3,
+"arreflexia": 3,
+"infeccao_recente": 3,
+"fraqueza_pernas": 2,
+"parestesia": 2,
+"facial_periferica": 2,
+"dispneia": 1,
+"disfagia": 1,
+"diplopia": 1,
+"ataxia": 1,
+"hipotensao": 1,
+"hipertensao_grave": 1,
+"ritmo_irregular": 1
+},
+"contra": [
+"nivel_sensitivo",
+"hiperreflexia",
+"febre",
+"incontinencia"
+],
+"diferenciais": [
+"sindrome-compressao-medular-aguda",
+"miastenia",
+"hipocalemia",
+"polineuropatias-perifericas",
+"esclerose-multipla",
+"polimiosite-dermatomiosite"
+]
+},
+"sindrome-compressao-medular-aguda": {
+"grave": true,
+"achados": {
+"fraqueza_pernas": 3,
+"nivel_sensitivo": 3,
+"retencao_urinaria": 3,
+"ant_cancer": 3,
+"incontinencia": 2,
+"dor_dorsal": 2,
+"dor_lombar": 2,
+"dor_perna_ciatica": 2,
+"parestesia": 2,
+"hiperreflexia": 2,
+"trauma": 2,
+"arreflexia": 1,
+"dor_cervical": 1,
+"febre": 1,
+"anticoagulante": 1,
+"droga_injetavel": 1
+},
+"contra": [],
+"diferenciais": [
+"sindrome-guillain-barre",
+"lombalgia",
+"esclerose-multipla",
+"osteomielite-aguda-cronica",
+"disseccao",
+"mieloma-multiplo"
+]
+},
+"miastenia": {
+"grave": true,
+"achados": {
+"fraqueza_flutuante": 3,
+"ptose": 3,
+"diplopia": 3,
+"disfagia": 2,
+"fala_alterada": 2,
+"fraqueza_proximal": 2,
+"dispneia": 2,
+"fraqueza_muscular": 1,
+"esforco_respiratorio": 1,
+"infeccao_recente": 1,
+"antibiotico_recente": 1,
+"cirurgia_recente": 1,
+"gestante": 1,
+"tireoide_previa": 1
+},
+"contra": [
+"arreflexia",
+"parestesia",
+"nivel_sensitivo"
+],
+"diferenciais": [
+"sindrome-guillain-barre",
+"avc",
+"esclerose-lateral-amiotrofica",
+"polimiosite-dermatomiosite",
+"acidente-elapidico",
+"organofosforado"
+]
+},
+"encefalopatia-wernicke": {
+"grave": true,
+"achados": {
+"confusao": 3,
+"ataxia": 3,
+"diplopia": 3,
+"nistagmo": 3,
+"alcool": 3,
+"desnutricao": 3,
+"parou_beber": 1,
+"rebaixamento": 1,
+"amnesia": 1,
+"hipotermia": 1,
+"hipotensao": 1,
+"ortostase": 1,
+"tremor": 1,
+"agitacao": 1,
+"gestante": 1,
+"ant_cancer": 1
+},
+"contra": [],
+"diferenciais": [
+"abstinencia-alcool",
+"intox-alcool",
+"encefalopatia",
+"delirium",
+"avc",
+"hipoglicemia"
+]
+},
+"sindrome-serotoninergica": {
+"grave": true,
+"achados": {
+"serotoninergico": 3,
+"hiperreflexia": 3,
+"tremor": 2,
+"agitacao": 2,
+"taquicardia": 2,
+"sudorese": 2,
+"febre": 2,
+"diarreia": 2,
+"midriase": 2,
+"rigidez_muscular": 2,
+"confusao": 2,
+"ansiedade": 1,
+"nausea_vomito": 1,
+"cocaina": 1,
+"convulsao": 1,
+"ck_alta": 1
+},
+"contra": [
+"arreflexia"
+],
+"diferenciais": [
+"sindrome-neuroleptica-maligna",
+"abstinencia-alcool",
+"intox-cocaina",
+"crise-tireotoxica",
+"meningite",
+"sepse"
+]
+},
+"sindrome-neuroleptica-maligna": {
+"grave": true,
+"achados": {
+"antipsicotico": 3,
+"rigidez_muscular": 3,
+"febre": 3,
+"ck_alta": 3,
+"confusao": 2,
+"rebaixamento": 2,
+"taquicardia": 2,
+"sudorese": 2,
+"leucocitose": 2,
+"agitacao": 1,
+"tremor": 1,
+"taquipneia": 1,
+"hipertensao_grave": 1,
+"ritmo_irregular": 1,
+"disfagia": 1,
+"creatinina_alta": 1
+},
+"contra": [
+"hiperreflexia"
+],
+"diferenciais": [
+"sindrome-serotoninergica",
+"sindrome-catatonica",
+"meningite",
+"encefalite-herpetica",
+"sepse",
+"crise-tireotoxica"
+]
+},
+"arterite-celulas-gigantes": {
+"grave": true,
+"achados": {
+"cefaleia_temporal": 3,
+"idoso": 3,
+"perda_visual": 2,
+"visao_turva": 2,
+"mialgia": 2,
+"perda_peso": 2,
+"fadiga": 2,
+"febre": 2,
+"anemia": 2,
+"diplopia": 1,
+"ptose": 1,
+"febre_prolongada": 1,
+"mulher": 1
+},
+"contra": [
+"crianca"
+],
+"diferenciais": [
+"polimialgia-reumatica",
+"enxaqueca",
+"cefaleia-tipo-tensional",
+"neuralgia-trigemeo",
+"ait",
+"arterite-takayasu"
+]
+},
+"enxaqueca": {
+"grave": false,
+"achados": {
+"cefaleia_pulsatil": 3,
+"fotofobia": 3,
+"recorrente": 3,
+"nausea_vomito": 2,
+"aura": 2,
+"visao_turva": 2,
+"mulher": 2,
+"curso_cronico": 2,
+"parestesia": 1,
+"dor_cervical": 1,
+"inapetencia": 1,
+"insonia": 1,
+"evento_estressor": 1,
+"vertigem": 1,
+"anticoncepcional": 1
+},
+"contra": [
+"febre",
+"rigidez_nuca",
+"papiledema",
+"cefaleia_subita"
+],
+"diferenciais": [
+"cefaleia-tipo-tensional",
+"cefaleia-em-salvas",
+"hemorragia-subaracnoidea",
+"ait",
+"trombose-venosa-cerebral",
+"arterite-celulas-gigantes"
+]
+},
+"hda": {
+"grave": true,
+"achados": {
+"hematemese": 3,
+"melena": 3,
+"hipotensao": 2,
+"taquicardia": 2,
+"sincope": 2,
+"palidez": 2,
+"sudorese": 1,
+"hematoquezia": 1,
+"dor_epigastrica": 1,
+"aine": 2,
+"anticoagulante": 2,
+"ant_cirrose": 2,
+"ascite": 1,
+"alcool": 1,
+"anemia": 2,
+"oliguria": 1
+},
+"contra": [],
+"diferenciais": [
+"hdb",
+"epistaxe",
+"hemoptise",
+"doenca-ulcerosa-peptica",
+"choque-hemorragico",
+"cirrose-hepatica-compensada"
+]
+},
+"hdb": {
+"grave": true,
+"achados": {
+"hematoquezia": 3,
+"idoso": 2,
+"diarreia_sangue": 2,
+"dor_abdominal": 1,
+"hipotensao": 1,
+"taquicardia": 2,
+"palidez": 2,
+"anemia": 2,
+"anticoagulante": 2,
+"aine": 2,
+"constipacao": 1,
+"perda_peso": 1,
+"tenesmo": 1,
+"prurido_anal": 1,
+"ant_cancer": 1,
+"sincope": 1
+},
+"contra": [
+"hematemese"
+],
+"diferenciais": [
+"hda",
+"hemorroida",
+"diverticulite",
+"abdome-vascular",
+"retocolite-ulcerativa",
+"doenca-crohn"
+]
+},
+"apendicite": {
+"grave": true,
+"achados": {
+"dor_fid": 3,
+"dor_migratoria": 3,
+"inapetencia": 2,
+"nausea_vomito": 2,
+"febre": 2,
+"peritonite": 2,
+"leucocitose": 2,
+"dor_abdominal": 2,
+"diarreia": 1,
+"polaciuria": 1,
+"crianca": 1,
+"gestante": 1
+},
+"contra": [],
+"diferenciais": [
+"ureterolitiase",
+"pielonefrite",
+"diverticulite",
+"abdome-hemorragico",
+"doenca-crohn",
+"abdome-perfurativo"
+]
+},
+"colecistite": {
+"grave": true,
+"achados": {
+"dor_hcd": 3,
+"murphy": 3,
+"calculo_biliar": 3,
+"febre": 2,
+"nausea_vomito": 2,
+"pos_gordura": 2,
+"leucocitose": 2,
+"dor_epigastrica": 1,
+"dor_dorsal": 1,
+"inapetencia": 1,
+"ictericia": 1,
+"mulher": 1,
+"gestante": 1,
+"falciforme": 1,
+"peritonite": 1
+},
+"contra": [],
+"diferenciais": [
+"colangite",
+"pancreatite",
+"colelitiase",
+"doenca-ulcerosa-peptica",
+"hepatite-a",
+"iam"
+]
+},
+"colangite": {
+"grave": true,
+"achados": {
+"ictericia": 3,
+"febre": 3,
+"dor_hcd": 3,
+"calafrio": 2,
+"confusao": 2,
+"hipotensao": 2,
+"calculo_biliar": 2,
+"leucocitose": 2,
+"acolia": 1,
+"prurido": 1,
+"transaminases_altas": 2,
+"hepatomegalia": 1,
+"idoso": 1,
+"ant_cancer": 1,
+"distensao": 1,
+"lactato_alto": 1
+},
+"contra": [],
+"diferenciais": [
+"colecistite",
+"hepatite-a",
+"pancreatite",
+"sepse",
+"leptospirose",
+"insuficiencia-hepatica-aguda-grave"
+]
+},
+"pancreatite": {
+"grave": true,
+"achados": {
+"dor_em_faixa": 3,
+"dor_epigastrica": 3,
+"lipase_alta": 3,
+"nausea_vomito": 2,
+"melhora_inclinado": 1,
+"alcool": 2,
+"calculo_biliar": 2,
+"febre": 2,
+"taquicardia": 2,
+"distensao": 1,
+"hipotensao": 1,
+"derrame_pleural": 1,
+"hemoconcentracao": 1,
+"hipocalcemia": 1,
+"hiperglicemia": 1,
+"leucocitose": 2
+},
+"contra": [],
+"diferenciais": [
+"colecistite",
+"abdome-perfurativo",
+"abdome-vascular",
+"iam",
+"doenca-ulcerosa-peptica",
+"colangite"
+]
+},
+"abdome-obstrutivo": {
+"grave": true,
+"achados": {
+"parada_eliminacao": 3,
+"distensao": 3,
+"vomito_fecaloide": 3,
+"niveis_hidroaereos": 3,
+"nausea_vomito": 2,
+"dor_abdominal": 2,
+"cirurgia_abdominal_previa": 3,
+"desidratacao": 2,
+"taquicardia": 1,
+"peritonite": 1,
+"constipacao": 2,
+"hipocalemia": 1,
+"lactato_alto": 1,
+"creatinina_alta": 1,
+"ant_cancer": 1,
+"leucocitose": 1
+},
+"contra": [],
+"diferenciais": [
+"constipacao",
+"abdome-vascular",
+"pancreatite",
+"diverticulite",
+"abdome-perfurativo",
+"doenca-crohn"
+]
+},
+"abdome-perfurativo": {
+"grave": true,
+"achados": {
+"pneumoperitonio": 3,
+"peritonite": 3,
+"inicio_subito": 3,
+"dor_epigastrica": 2,
+"dor_abdominal": 2,
+"nausea_vomito": 2,
+"taquicardia": 2,
+"taquipneia": 2,
+"febre": 2,
+"hipotensao": 1,
+"aine": 2,
+"corticoide": 1,
+"tabagismo": 1,
+"alcool": 1,
+"trauma": 1,
+"idoso": 1
+},
+"contra": [],
+"diferenciais": [
+"pancreatite",
+"abdome-vascular",
+"doenca-ulcerosa-peptica",
+"iam",
+"apendicite",
+"diverticulite"
+]
+},
+"abdome-vascular": {
+"grave": true,
+"achados": {
+"dor_desproporcional": 3,
+"inicio_subito": 2,
+"dor_abdominal": 2,
+"ant_fa": 3,
+"idoso": 2,
+"nausea_vomito": 2,
+"lactato_alto": 2,
+"ant_ic": 2,
+"ant_dac": 2,
+"trombose_previa": 1,
+"protese_valvar": 1,
+"hipotensao": 1,
+"peritonite": 1,
+"leucocitose": 1,
+"cocaina": 1,
+"tabagismo": 1
+},
+"contra": [],
+"diferenciais": [
+"pancreatite",
+"abdome-obstrutivo",
+"abdome-perfurativo",
+"abdome-hemorragico",
+"disseccao",
+"iam"
+]
+},
+"abdome-hemorragico": {
+"grave": true,
+"achados": {
+"hipotensao": 3,
+"dor_abdominal": 2,
+"sincope": 2,
+"inicio_subito": 2,
+"taquicardia": 2,
+"massa_pulsatil": 3,
+"atraso_menstrual": 2,
+"gestante": 2,
+"sangramento_vaginal": 2,
+"dor_pelvica": 2,
+"dor_dorsal": 2,
+"trauma": 2,
+"peritonite": 2,
+"distensao": 2,
+"idoso": 1,
+"tabagismo": 1
+},
+"contra": [],
+"diferenciais": [
+"choque-hemorragico",
+"ureterolitiase",
+"abdome-vascular",
+"sangramento-uterino",
+"abdome-perfurativo",
+"apendicite"
+]
+},
+"diverticulite": {
+"grave": false,
+"achados": {
+"dor_fie": 3,
+"febre": 2,
+"nausea_vomito": 2,
+"constipacao": 1,
+"diarreia": 1,
+"leucocitose": 2,
+"dor_pelvica": 1,
+"polaciuria": 1,
+"massa_abdominal": 1,
+"peritonite": 1,
+"idoso": 1,
+"recorrente": 1,
+"aine": 1,
+"corticoide": 1,
+"imunossupressao": 1,
+"dor_fid": 1
+},
+"contra": [
+"hematoquezia"
+],
+"diferenciais": [
+"apendicite",
+"ureterolitiase",
+"pielonefrite",
+"sindrome-intestino-irritavel",
+"doenca-crohn",
+"abdome-perfurativo"
+]
+},
+"insuficiencia-hepatica-aguda-grave": {
+"grave": true,
+"achados": {
+"ictericia": 3,
+"confusao": 3,
+"inr_alto": 3,
+"transaminases_altas": 3,
+"rebaixamento": 2,
+"paracetamol": 2,
+"hipoglicemia": 2,
+"creatinina_alta": 2,
+"asterixis": 2,
+"inapetencia": 2,
+"fadiga": 1,
+"hipotensao": 2,
+"taquicardia": 1,
+"convulsao": 1,
+"acidose": 1,
+"gestante": 1
+},
+"contra": [
+"ascite",
+"ant_cirrose"
+],
+"diferenciais": [
+"encefalopatia",
+"intox-paracetamol",
+"hepatite-alcoolica-aguda",
+"sepse",
+"febre-amarela",
+"leptospirose"
+]
+},
+"encefalopatia": {
+"grave": true,
+"achados": {
+"confusao": 3,
+"asterixis": 3,
+"ant_cirrose": 3,
+"rebaixamento": 2,
+"insonia": 2,
+"fala_alterada": 2,
+"tremor": 1,
+"ataxia": 1,
+"agitacao": 1,
+"constipacao": 2,
+"hematemese": 1,
+"melena": 1,
+"hipocalemia": 2,
+"hiponatremia": 1,
+"diuretico": 1,
+"benzodiazepinico": 1
+},
+"contra": [],
+"diferenciais": [
+"hipoglicemia",
+"abstinencia-alcool",
+"encefalopatia-wernicke",
+"delirium",
+"insuficiencia-hepatica-aguda-grave",
+"hda"
+]
+},
+"ascite": {
+"grave": true,
+"achados": {
+"ascite": 3,
+"distensao": 3,
+"ant_cirrose": 3,
+"ganho_peso": 2,
+"edema_mmii": 2,
+"dispneia": 1,
+"dor_abdominal": 2,
+"febre": 2,
+"confusao": 2,
+"ictericia": 1,
+"alcool": 1,
+"hiponatremia": 1,
+"creatinina_alta": 1,
+"peritonite": 1,
+"ant_ic": 1,
+"ant_cancer": 1
+},
+"contra": [],
+"diferenciais": [
+"cirrose-hepatica-compensada",
+"icad",
+"sindrome-nefrotica",
+"sindrome-hepatorrenal",
+"hepatite-alcoolica-aguda",
+"abdome-perfurativo"
+]
+},
+"ureterolitiase": {
+"grave": false,
+"achados": {
+"colica_flanco": 3,
+"calculo_renal": 3,
+"hematuria": 3,
+"nausea_vomito": 2,
+"inicio_subito": 2,
+"dor_lombar": 2,
+"giordano": 2,
+"polaciuria": 1,
+"disuria": 1,
+"dor_testicular": 1,
+"sudorese": 1,
+"febre": 1,
+"oliguria": 1,
+"recorrente": 2,
+"creatinina_alta": 1,
+"homem": 1
+},
+"contra": [
+"peritonite"
+],
+"diferenciais": [
+"pielonefrite",
+"abdome-hemorragico",
+"apendicite",
+"diverticulite",
+"lombalgia",
+"orquiepididimite"
+]
+},
+"pielonefrite": {
+"grave": true,
+"achados": {
+"febre": 3,
+"giordano": 3,
+"dor_lombar": 3,
+"calafrio": 3,
+"nausea_vomito": 2,
+"disuria": 2,
+"polaciuria": 2,
+"hematuria": 1,
+"leucocitose": 2,
+"inapetencia": 1,
+"confusao": 1,
+"hipotensao": 1,
+"mulher": 1,
+"gestante": 1,
+"ant_dm": 1,
+"cateter": 1
+},
+"contra": [
+"peritonite"
+],
+"diferenciais": [
+"ureterolitiase",
+"apendicite",
+"cistite",
+"colecistite",
+"itu-complicada-associada-cateter",
+"pac"
+]
+},
+"eclampsia": {
+"grave": true,
+"achados": {
+"convulsao": 3,
+"gestante": 3,
+"puerpera": 3,
+"pre_eclampsia": 3,
+"hipertensao_grave": 3,
+"cefaleia": 2,
+"visao_turva": 2,
+"dor_epigastrica": 2,
+"dor_hcd": 2,
+"hiperreflexia": 2,
+"confusao": 1,
+"edema_mmii": 1,
+"oliguria": 1,
+"plaquetopenia": 1,
+"transaminases_altas": 1,
+"dispneia": 1
+},
+"contra": [
+"epilepsia_previa"
+],
+"diferenciais": [
+"epilepsia",
+"trombose-venosa-cerebral",
+"avc-hemorragico",
+"hipoglicemia",
+"estado-de-mal",
+"shu-mat"
+]
+},
+"hpp": {
+"grave": true,
+"achados": {
+"sangramento_pos_parto": 3,
+"puerpera": 3,
+"sangramento_vaginal": 2,
+"taquicardia": 2,
+"hipotensao": 2,
+"ma_perfusao": 2,
+"taquipneia": 1,
+"sincope": 1,
+"anemia": 1,
+"sangramento_difuso": 1,
+"pre_eclampsia": 1
+},
+"contra": [],
+"diferenciais": [
+"choque-hemorragico",
+"civd",
+"doenca-von-willebrand",
+"sangramento-uterino",
+"eclampsia"
+]
+},
+"sepse-guia": {
+"grave": true,
+"achados": {
+"hipotensao": 3,
+"lactato_alto": 3,
+"febre": 2,
+"taquicardia": 2,
+"taquipneia": 2,
+"confusao": 2,
+"rebaixamento": 2,
+"ma_perfusao": 2,
+"livedo": 2,
+"oliguria": 2,
+"leucocitose": 2,
+"plaquetopenia": 1,
+"hipotermia": 1,
+"imunossupressao": 1,
+"idoso": 1,
+"cateter": 1
+},
+"contra": [],
+"diferenciais": [
+"crise-adrenal-aguda",
+"choque-hemorragico",
+"cad-ehh",
+"pancreatite",
+"icad",
+"crise-tireotoxica"
+]
+},
+"cad-ehh": {
+"grave": true,
+"achados": {
+"hiperglicemia": 3,
+"cetonemia": 3,
+"acidose": 3,
+"kussmaul": 3,
+"halito_cetonico": 3,
+"polidipsia": 2,
+"poliuria": 2,
+"desidratacao": 2,
+"nausea_vomito": 2,
+"dor_abdominal": 2,
+"ant_dm": 2,
+"taquicardia": 2,
+"rebaixamento": 2,
+"perda_peso": 1,
+"hiponatremia": 1,
+"leucocitose": 1
+},
+"contra": [],
+"diferenciais": [
+"pancreatite",
+"sepse-guia",
+"acidose-metabolica",
+"avc",
+"intox-alcool",
+"crise-adrenal-aguda"
+]
+},
+"hipoglicemia": {
+"grave": true,
+"achados": {
+"hipoglicemia": 3,
+"insulina_su": 3,
+"sudorese": 2,
+"tremor": 2,
+"confusao": 2,
+"palpitacao": 2,
+"convulsao": 2,
+"rebaixamento": 2,
+"agitacao": 1,
+"ansiedade": 1,
+"deficit_focal": 1,
+"fala_alterada": 1,
+"visao_turva": 1,
+"alcool": 1,
+"ant_drc": 1,
+"parestesia": 1
+},
+"contra": [],
+"diferenciais": [
+"avc",
+"epilepsia",
+"intox-alcool",
+"sepse-guia",
+"crise-adrenal-aguda",
+"delirium"
+]
+},
+"crise-adrenal-aguda": {
+"grave": true,
+"achados": {
+"hipotensao": 3,
+"corticoide": 3,
+"hiperpigmentacao": 3,
+"hiponatremia": 2,
+"hipercalemia": 2,
+"hipoglicemia": 2,
+"nausea_vomito": 2,
+"dor_abdominal": 2,
+"febre": 2,
+"confusao": 2,
+"fadiga": 2,
+"ortostase": 2,
+"diarreia": 1,
+"hipercalcemia": 1,
+"anticoagulante": 1,
+"gestante": 1
+},
+"contra": [
+"hipertensao_grave"
+],
+"diferenciais": [
+"sepse-guia",
+"addison",
+"choque-hemorragico",
+"coma-mixedematoso",
+"cad-ehh",
+"diarreia"
+]
+},
+"crise-tireotoxica": {
+"grave": true,
+"achados": {
+"febre": 3,
+"taquicardia": 3,
+"tireoide_previa": 3,
+"confusao": 2,
+"agitacao": 2,
+"ritmo_irregular": 2,
+"ant_fa": 1,
+"bocio": 2,
+"exoftalmia": 2,
+"diarreia": 2,
+"nausea_vomito": 2,
+"dispneia": 2,
+"estertores": 2,
+"rebaixamento": 1,
+"ictericia": 1,
+"puerpera": 1
+},
+"contra": [],
+"diferenciais": [
+"sepse-guia",
+"sindrome-neuroleptica-maligna",
+"sindrome-serotoninergica",
+"intox-cocaina",
+"encefalite-herpetica",
+"hipertireoidismo"
+]
+},
+"coma-mixedematoso": {
+"grave": true,
+"achados": {
+"hipotermia": 3,
+"mixedema": 3,
+"rebaixamento": 3,
+"tireoide_previa": 3,
+"bradicardia": 2,
+"bradipneia": 2,
+"hipoxemia": 2,
+"hiponatremia": 2,
+"confusao": 2,
+"hipotensao": 2,
+"arreflexia": 2,
+"idoso": 2,
+"hipoglicemia": 1,
+"ck_alta": 1,
+"anemia": 1,
+"mulher": 1
+},
+"contra": [],
+"diferenciais": [
+"hipotireoidismo",
+"sepse-guia",
+"hiponatremia-guia",
+"intox-benzodiazepinico",
+"crise-adrenal-aguda",
+"avc"
+]
+},
+"hipercalemia-guia": {
+"grave": true,
+"achados": {
+"hipercalemia": 3,
+"t_apiculada": 3,
+"qrs_largo": 3,
+"ant_drc": 3,
+"poupador_k": 3,
+"fraqueza_muscular": 2,
+"acidose": 2,
+"creatinina_alta": 2,
+"oliguria": 2,
+"imobil_chao": 2,
+"bav": 1,
+"palpitacao": 1,
+"sincope": 1,
+"arreflexia": 1,
+"aine": 1,
+"ant_dm": 1
+},
+"contra": [],
+"diferenciais": [
+"ira",
+"drc",
+"crise-adrenal-aguda",
+"rabdomiolise-com-risco-renal",
+"sindrome-lise-tumoral",
+"cad-ehh"
+]
+},
+"hipocalemia-guia": {
+"grave": true,
+"achados": {
+"hipocalemia": 3,
+"fraqueza_muscular": 3,
+"diuretico": 3,
+"fraqueza_ascendente": 2,
+"fraqueza_pernas": 2,
+"tetania": 2,
+"constipacao": 2,
+"palpitacao": 2,
+"infra_st": 2,
+"diarreia": 2,
+"nausea_vomito": 2,
+"desnutricao": 2,
+"fadiga": 2,
+"distensao": 1,
+"ck_alta": 1,
+"parestesia": 1
+},
+"contra": [],
+"diferenciais": [
+"sindrome-guillain-barre",
+"hiperaldosteronismo-primario",
+"hipomagnesemia",
+"acidose-tubular-renal",
+"crise-tireotoxica",
+"anorexia-nervosa"
+]
+},
+"hiponatremia-guia": {
+"grave": true,
+"achados": {
+"hiponatremia": 3,
+"convulsao": 2,
+"confusao": 2,
+"rebaixamento": 2,
+"cefaleia": 2,
+"nausea_vomito": 2,
+"diuretico": 2,
+"idoso": 2,
+"ataxia": 1,
+"hiperreflexia": 1,
+"fadiga": 1,
+"ant_ic": 1,
+"ant_cirrose": 1,
+"serotoninergico": 1,
+"hiv": 1,
+"polidipsia": 1
+},
+"contra": [],
+"diferenciais": [
+"siadh",
+"crise-adrenal-aguda",
+"hipotireoidismo",
+"icad",
+"cad-ehh",
+"coma-mixedematoso"
+]
+},
+"hipocalcemia": {
+"grave": true,
+"achados": {
+"hipocalcemia": 3,
+"tetania": 3,
+"parestesia": 3,
+"cirurgia_recente": 2,
+"convulsao": 2,
+"espasmos": 2,
+"ant_drc": 2,
+"hiperreflexia": 1,
+"estridor": 1,
+"ansiedade": 1,
+"papiledema": 1,
+"transfusao": 1,
+"lipase_alta": 1,
+"tireoide_previa": 1,
+"alcool": 1,
+"desnutricao": 1
+},
+"contra": [],
+"diferenciais": [
+"hipoparatireoidismo",
+"hipomagnesemia",
+"ansiedade-panico",
+"epilepsia",
+"pancreatite",
+"tetano"
+]
+},
+"hipercalcemia": {
+"grave": true,
+"achados": {
+"hipercalcemia": 3,
+"ant_cancer": 3,
+"poliuria": 2,
+"polidipsia": 2,
+"constipacao": 2,
+"confusao": 2,
+"rebaixamento": 2,
+"nausea_vomito": 2,
+"desidratacao": 2,
+"fadiga": 2,
+"calculo_renal": 2,
+"inapetencia": 1,
+"fraqueza_muscular": 1,
+"dor_ossea": 1,
+"creatinina_alta": 1,
+"dor_abdominal": 1
+},
+"contra": [],
+"diferenciais": [
+"hiperparatireoidismo-primario",
+"mieloma-multiplo",
+"sarcoidose-pulmonar",
+"diabetes-insipido",
+"cad-ehh",
+"delirium"
+]
+},
+"dengue": {
+"grave": true,
+"achados": {
+"febre": 3,
+"surto_dengue": 3,
+"dor_retroorbitaria": 3,
+"mialgia": 3,
+"plaquetopenia": 3,
+"hemoconcentracao": 3,
+"exantema": 2,
+"petequias": 2,
+"cefaleia": 2,
+"nausea_vomito": 2,
+"dor_abdominal": 2,
+"sangramento_mucosa": 2,
+"dor_articular": 1,
+"hepatomegalia": 1,
+"hipotensao": 1,
+"transaminases_altas": 1
+},
+"contra": [
+"conjuntivite"
+],
+"diferenciais": [
+"chikungunya-zika",
+"leptospirose",
+"malaria",
+"febre-amarela",
+"meningite",
+"apendicite"
+]
+},
+"leptospirose": {
+"grave": true,
+"achados": {
+"enchente": 3,
+"dor_panturrilha": 3,
+"ictericia": 3,
+"febre": 2,
+"mialgia": 2,
+"cefaleia": 2,
+"conjuntivite": 2,
+"hemoptise": 2,
+"dispneia": 2,
+"creatinina_alta": 2,
+"oliguria": 2,
+"hipocalemia": 2,
+"ck_alta": 2,
+"plaquetopenia": 2,
+"leucocitose": 2,
+"nausea_vomito": 1
+},
+"contra": [],
+"diferenciais": [
+"dengue",
+"hepatite-a",
+"febre-amarela",
+"malaria",
+"sepse-guia",
+"colangite"
+]
+},
+"malaria": {
+"grave": true,
+"achados": {
+"area_malaria": 3,
+"febre": 3,
+"calafrio": 3,
+"cefaleia": 2,
+"sudorese": 2,
+"mialgia": 2,
+"anemia": 2,
+"plaquetopenia": 2,
+"esplenomegalia": 2,
+"ictericia": 2,
+"hepatomegalia": 1,
+"recorrente": 1,
+"confusao": 1,
+"convulsao": 1,
+"hipoglicemia": 1,
+"gestante": 1
+},
+"contra": [],
+"diferenciais": [
+"dengue",
+"leptospirose",
+"febre-amarela",
+"meningite",
+"sepse-guia",
+"hepatite-a"
+]
+},
+"febre-amarela": {
+"grave": true,
+"achados": {
+"area_mata": 3,
+"ictericia": 3,
+"transaminases_altas": 3,
+"febre": 2,
+"bradicardia": 2,
+"hematemese": 2,
+"sangramento_mucosa": 2,
+"plaquetopenia": 2,
+"inr_alto": 2,
+"oliguria": 2,
+"creatinina_alta": 2,
+"mialgia": 2,
+"cefaleia": 2,
+"nausea_vomito": 2,
+"confusao": 1,
+"petequias": 1
+},
+"contra": [
+"leucocitose"
+],
+"diferenciais": [
+"hepatite-a",
+"leptospirose",
+"dengue",
+"malaria",
+"insuficiencia-hepatica-aguda-grave",
+"sepse-guia"
+]
+},
+"tetano": {
+"grave": true,
+"achados": {
+"trismo": 3,
+"espasmos": 3,
+"rigidez_muscular": 3,
+"ferimento_sujo": 3,
+"disfagia": 2,
+"rigidez_nuca": 2,
+"sudorese": 2,
+"dor_dorsal": 1,
+"taquicardia": 1,
+"hipertensao_grave": 1,
+"retencao_urinaria": 1,
+"febre": 1,
+"droga_injetavel": 1,
+"idoso": 1
+},
+"contra": [
+"confusao"
+],
+"diferenciais": [
+"meningite",
+"hipocalcemia",
+"raiva-profilaxia",
+"sindrome-neuroleptica-maligna",
+"faringo",
+"epilepsia"
+]
+},
+"fasceite": {
+"grave": true,
+"achados": {
+"dor_pele_desproporcional": 3,
+"bolhas_necrose": 3,
+"crepitacao_pele": 3,
+"eritema_local": 2,
+"febre": 2,
+"taquicardia": 2,
+"hipotensao": 2,
+"confusao": 2,
+"ant_dm": 2,
+"leucocitose": 1,
+"droga_injetavel": 1,
+"imunossupressao": 1,
+"cirurgia_recente": 1,
+"trauma": 1,
+"alcool": 1,
+"ant_drc": 1
+},
+"contra": [],
+"diferenciais": [
+"celulite-guia",
+"tvp",
+"sepse-guia",
+"furunculose",
+"acidente-botropico",
+"pe-diabetico"
+]
+},
+"neutropenia": {
+"grave": true,
+"achados": {
+"neutropenia": 3,
+"qt_recente": 3,
+"febre": 3,
+"ant_cancer": 2,
+"ulcera_oral": 2,
+"cateter": 2,
+"hipotensao": 1,
+"idoso": 1,
+"infiltrado": 1,
+"eritema_local": 1,
+"diarreia": 1,
+"prurido_anal": 1,
+"imunossupressao": 1
+},
+"contra": [],
+"diferenciais": [
+"sepse-guia",
+"pneumonia-hospitalar",
+"clostridioides-difficile",
+"candidemia",
+"reacoes-transfusionais-agudas",
+"leucemias-agudas"
+]
+},
+"artrite-septica": {
+"grave": true,
+"achados": {
+"monoartrite": 3,
+"dor_articular": 2,
+"febre": 2,
+"droga_injetavel": 2,
+"imunossupressao": 2,
+"eritema_local": 1,
+"ant_dm": 1,
+"idoso": 1,
+"crianca": 1,
+"leucocitose": 1,
+"relacao_desprotegida": 1,
+"cirurgia_recente": 1,
+"falciforme": 1,
+"alcool": 1,
+"cateter": 1,
+"ant_drc": 1
+},
+"contra": [],
+"diferenciais": [
+"gota",
+"pseudogota",
+"artrite-reativa",
+"artrite-reumatoide",
+"febre-reumatica-aguda",
+"osteomielite-aguda-cronica"
+]
+},
+"endocardite": {
+"grave": true,
+"achados": {
+"sopro": 3,
+"droga_injetavel": 3,
+"protese_valvar": 3,
+"febre": 3,
+"febre_prolongada": 2,
+"petequias": 2,
+"sudorese_noturna": 2,
+"perda_peso": 2,
+"fadiga": 2,
+"cateter": 2,
+"esplenomegalia": 1,
+"hematuria": 1,
+"anemia": 1,
+"deficit_focal": 1,
+"bav": 1,
+"hemoptise": 1
+},
+"contra": [],
+"diferenciais": [
+"febre-reumatica-aguda",
+"sepse-guia",
+"vasculite-anca",
+"lupus-eritematoso-sistemico",
+"tuberculose-pulmonar",
+"avc"
+]
+},
+"ira": {
+"grave": true,
+"achados": {
+"creatinina_alta": 3,
+"oliguria": 3,
+"hipercalemia": 2,
+"acidose": 2,
+"desidratacao": 2,
+"edema_mmii": 2,
+"aine": 2,
+"poupador_k": 2,
+"retencao_urinaria": 2,
+"ant_drc": 2,
+"nausea_vomito": 1,
+"ganho_peso": 1,
+"dispneia": 1,
+"confusao": 1,
+"asterixis": 1,
+"atrito_pericardico": 1
+},
+"contra": [],
+"diferenciais": [
+"drc",
+"sindrome-hepatorrenal",
+"rabdomiolise-com-risco-renal",
+"gnm",
+"nefrite-intersticial-aguda",
+"hpb"
+]
+},
+"intox-paracetamol": {
+"grave": true,
+"achados": {
+"paracetamol": 3,
+"ingestao_remedio": 2,
+"nausea_vomito": 2,
+"dor_hcd": 2,
+"transaminases_altas": 3,
+"inr_alto": 2,
+"inapetencia": 1,
+"ictericia": 1,
+"confusao": 1,
+"creatinina_alta": 1,
+"acidose": 1,
+"lactato_alto": 1,
+"hipoglicemia": 1,
+"ideacao_suicida": 2,
+"alcool": 1,
+"desnutricao": 1
+},
+"contra": [],
+"diferenciais": [
+"insuficiencia-hepatica-aguda-grave",
+"hepatite-a",
+"sindrome-hepatorrenal",
+"pancreatite",
+"doenca-ulcerosa-peptica"
+]
+},
+"organofosforado": {
+"grave": true,
+"achados": {
+"agrotoxico": 3,
+"miose": 3,
+"bradicardia": 2,
+"sibilos": 2,
+"sudorese": 2,
+"diarreia": 2,
+"nausea_vomito": 2,
+"incontinencia": 2,
+"espasmos": 1,
+"fraqueza_muscular": 2,
+"rebaixamento": 2,
+"convulsao": 2,
+"esforco_respiratorio": 2,
+"hipoxemia": 1,
+"taquicardia": 1,
+"ideacao_suicida": 1,
+"sialorreia": 3
+},
+"contra": [],
+"diferenciais": [
+"miastenia",
+"sindrome-guillain-barre",
+"diarreia"
+]
+},
+"intox-cocaina": {
+"grave": true,
+"achados": {
+"cocaina": 3,
+"agitacao": 3,
+"taquicardia": 2,
+"hipertensao_grave": 2,
+"midriase": 2,
+"sudorese": 2,
+"dor_toracica": 2,
+"ansiedade": 2,
+"alucinacao": 2,
+"convulsao": 2,
+"palpitacao": 1,
+"febre": 2,
+"qrs_largo": 1,
+"ck_alta": 1,
+"cefaleia": 1,
+"troponina_alta": 1
+},
+"contra": [],
+"diferenciais": [
+"crise-tireotoxica",
+"sindrome-serotoninergica",
+"sindrome-neuroleptica-maligna",
+"abstinencia-alcool",
+"hipoglicemia",
+"sindrome-psicotica"
+]
+},
+"intox-opioide": {
+"grave": true,
+"achados": {
+"opioide": 3,
+"miose": 3,
+"bradipneia": 3,
+"rebaixamento": 3,
+"hipoxemia": 2,
+"cianose": 2,
+"droga_injetavel": 2,
+"bradicardia": 1,
+"hipotensao": 1,
+"hipotermia": 1,
+"nausea_vomito": 1,
+"escarro_rosado": 1,
+"estertores": 1,
+"ingestao_remedio": 1,
+"ck_alta": 1,
+"convulsao": 1
+},
+"contra": [],
+"diferenciais": [
+"intox-benzodiazepinico",
+"intox-alcool",
+"hipoglicemia",
+"meningite",
+"encefalite-herpetica",
+"cad-ehh"
+]
+},
+"intox-benzodiazepinico": {
+"grave": true,
+"achados": {
+"benzodiazepinico": 3,
+"rebaixamento": 3,
+"fala_alterada": 2,
+"ataxia": 2,
+"ingestao_remedio": 2,
+"confusao": 2,
+"nistagmo": 1,
+"bradipneia": 1,
+"arreflexia": 1,
+"hipoxemia": 1,
+"alcool": 2,
+"opioide": 1,
+"ideacao_suicida": 2,
+"amnesia": 1
+},
+"contra": [],
+"diferenciais": [
+"intox-alcool",
+"intox-opioide",
+"hipoglicemia",
+"avc",
+"hiponatremia"
+]
+},
+"intox-alcool": {
+"grave": true,
+"achados": {
+"alcool": 3,
+"fala_alterada": 2,
+"ataxia": 2,
+"agitacao": 2,
+"rebaixamento": 2,
+"nausea_vomito": 2,
+"nistagmo": 2,
+"confusao": 2,
+"amnesia": 1,
+"hipoglicemia": 1,
+"hipotermia": 1,
+"bradipneia": 1,
+"trauma": 2,
+"lactato_alto": 1,
+"ritmo_irregular": 1,
+"diplopia": 1
+},
+"contra": [],
+"diferenciais": [
+"hipoglicemia",
+"encefalopatia-wernicke",
+"encefalopatia",
+"intox-benzodiazepinico",
+"sepse",
+"meningite"
+]
+},
+"abstinencia-alcool": {
+"grave": true,
+"achados": {
+"parou_beber": 3,
+"alcool": 2,
+"tremor": 3,
+"sudorese": 2,
+"taquicardia": 2,
+"agitacao": 2,
+"alucinacao": 2,
+"convulsao": 2,
+"ansiedade": 2,
+"insonia": 2,
+"nausea_vomito": 2,
+"confusao": 2,
+"hipertensao_grave": 1,
+"febre": 1,
+"hiperreflexia": 1,
+"hipocalemia": 1
+},
+"contra": [],
+"diferenciais": [
+"crise-tireotoxica",
+"intox-cocaina",
+"estado-de-mal",
+"meningite",
+"encefalopatia-wernicke",
+"dependencia-desmame-benzodiazepinicos"
+]
+},
+"acidente-botropico": {
+"grave": true,
+"achados": {
+"picada_cobra": 3,
+"jararaca": 3,
+"edema_local_picada": 3,
+"equimoses": 2,
+"bolhas_necrose": 2,
+"sangramento_mucosa": 2,
+"sangramento_difuso": 2,
+"hematuria": 1,
+"hipotensao": 1,
+"oliguria": 1,
+"creatinina_alta": 1,
+"inr_alto": 2,
+"plaquetopenia": 1,
+"nausea_vomito": 1,
+"cefaleia": 1
+},
+"contra": [
+"cascavel",
+"coral",
+"surucucu"
+],
+"diferenciais": [
+"acidente-laquetico",
+"acidente-crotalico",
+"acidente-elapidico"
+]
+},
+"acidente-crotalico": {
+"grave": true,
+"achados": {
+"picada_cobra": 3,
+"cascavel": 3,
+"ptose": 3,
+"coluria": 3,
+"mialgia": 3,
+"visao_turva": 2,
+"diplopia": 2,
+"ck_alta": 2,
+"fraqueza_muscular": 2,
+"oliguria": 2,
+"creatinina_alta": 2,
+"parestesia": 1,
+"disfagia": 1,
+"midriase": 1,
+"inr_alto": 1,
+"rebaixamento": 1
+},
+"contra": [
+"jararaca",
+"coral",
+"surucucu",
+"bolhas_necrose"
+],
+"diferenciais": [
+"acidente-elapidico",
+"acidente-botropico",
+"miastenia",
+"rabdomiolise-com-risco-renal"
+]
+},
+"acidente-elapidico": {
+"grave": true,
+"achados": {
+"picada_cobra": 3,
+"coral": 3,
+"ptose": 3,
+"diplopia": 2,
+"visao_turva": 2,
+"parestesia": 2,
+"disfagia": 2,
+"fraqueza_muscular": 3,
+"fala_alterada": 1,
+"dispneia": 2,
+"hipoxemia": 1,
+"nausea_vomito": 1,
+"mialgia": 1,
+"rebaixamento": 1
+},
+"contra": [
+"jararaca",
+"cascavel",
+"surucucu",
+"bolhas_necrose"
+],
+"diferenciais": [
+"acidente-crotalico",
+"miastenia",
+"sindrome-guillain-barre",
+"acidente-botropico"
+]
+},
+"acidente-laquetico": {
+"grave": true,
+"achados": {
+"picada_cobra": 3,
+"surucucu": 3,
+"edema_local_picada": 3,
+"diarreia": 3,
+"dor_abdominal": 3,
+"bradicardia": 3,
+"hipotensao": 3,
+"nausea_vomito": 2,
+"sudorese": 2,
+"tontura": 2,
+"visao_turva": 2,
+"equimoses": 2,
+"sangramento_mucosa": 2,
+"bolhas_necrose": 2,
+"inr_alto": 2,
+"area_mata": 1
+},
+"contra": [
+"cascavel",
+"coral",
+"jararaca"
+],
+"diferenciais": [
+"acidente-botropico",
+"acidente-crotalico",
+"anafilaxia"
+]
+},
+"rabdomiolise-com-risco-renal": {
+"grave": true,
+"achados": {
+"imobil_chao": 3,
+"ck_alta": 3,
+"coluria": 3,
+"mialgia": 2,
+"fraqueza_muscular": 2,
+"dor_panturrilha": 1,
+"oliguria": 2,
+"creatinina_alta": 2,
+"hipercalemia": 2,
+"hipocalcemia": 2,
+"trauma": 2,
+"convulsao": 1,
+"cocaina": 1,
+"alcool": 1,
+"acidose": 1,
+"desidratacao": 1
+},
+"contra": [],
+"diferenciais": [
+"polimiosite-dermatomiosite",
+"hipotireoidismo",
+"sindrome-neuroleptica-maligna",
+"sindrome-serotoninergica"
+]
+},
+"sindrome-lise-tumoral": {
+"grave": true,
+"achados": {
+"ant_cancer": 3,
+"qt_recente": 3,
+"hipercalemia": 3,
+"hipocalcemia": 3,
+"creatinina_alta": 2,
+"oliguria": 2,
+"nausea_vomito": 2,
+"convulsao": 2,
+"tetania": 2,
+"palpitacao": 1,
+"leucocitose": 2,
+"adenomegalia": 1,
+"fraqueza_muscular": 1,
+"dor_lombar": 1,
+"massa_abdominal": 1,
+"rebaixamento": 1
+},
+"contra": [],
+"diferenciais": [
+"rabdomiolise-com-risco-renal",
+"ira",
+"hipercalemia",
+"gota"
+]
+},
+"ptt": {
+"grave": true,
+"achados": {
+"plaquetopenia": 3,
+"hemolise": 3,
+"anemia": 3,
+"confusao": 2,
+"petequias": 2,
+"deficit_focal": 2,
+"convulsao": 2,
+"rebaixamento": 1,
+"cefaleia": 1,
+"dor_abdominal": 2,
+"troponina_alta": 1,
+"ictericia": 1,
+"febre": 1,
+"fadiga": 2,
+"mulher": 1,
+"gestante": 1
+},
+"contra": [
+"inr_alto"
+],
+"diferenciais": [
+"shu-mat",
+"civd",
+"pti",
+"eclampsia",
+"sepse",
+"lupus-eritematoso-sistemico"
+]
+},
+"civd": {
+"grave": true,
+"achados": {
+"sangramento_difuso": 3,
+"plaquetopenia": 3,
+"inr_alto": 3,
+"petequias": 2,
+"equimoses": 2,
+"hipotensao": 2,
+"febre": 1,
+"hemolise": 1,
+"creatinina_alta": 1,
+"ma_perfusao": 1,
+"melena": 1,
+"ant_cancer": 2,
+"sangramento_pos_parto": 2,
+"trauma": 1,
+"picada_cobra": 1,
+"edema_unilateral": 1
+},
+"contra": [],
+"diferenciais": [
+"ptt",
+"shu-mat",
+"insuficiencia-hepatica-aguda-grave",
+"cirrose-hepatica-compensada",
+"sepse"
+]
+},
+"doenca-falciforme": {
+"grave": true,
+"achados": {
+"falciforme": 3,
+"dor_ossea": 3,
+"recorrente": 2,
+"anemia": 2,
+"ictericia": 2,
+"palidez": 2,
+"dor_toracica": 2,
+"febre": 2,
+"hipoxemia": 2,
+"infiltrado": 2,
+"dor_dorsal": 2,
+"dispneia": 1,
+"esplenomegalia": 1,
+"deficit_focal": 1,
+"dor_abdominal": 1,
+"infeccao_recente": 1
+},
+"contra": [],
+"diferenciais": [
+"apendicite",
+"pancreatite",
+"pielonefrite",
+"pac",
+"osteomielite-aguda-cronica",
+"colecistite"
+]
+},
+"reacoes-transfusionais-agudas": {
+"grave": true,
+"achados": {
+"transfusao": 3,
+"febre": 3,
+"calafrio": 3,
+"urticaria": 2,
+"prurido": 2,
+"dispneia": 2,
+"hipotensao": 2,
+"dor_lombar": 2,
+"coluria": 2,
+"hipoxemia": 2,
+"estertores": 1,
+"sibilos": 1,
+"angioedema": 1,
+"infiltrado_bilateral": 2,
+"taquicardia": 1,
+"sangramento_difuso": 1
+},
+"contra": [],
+"diferenciais": [
+"anafilaxia",
+"sepse",
+"civd",
+"anemia-hemolitica-autoimune",
+"sindrome-desconforto-respiratorio-agudo",
+"asma"
+]
+},
+"acidose-metabolica": {
+"grave": true,
+"achados": {
+"acidose": 3,
+"kussmaul": 3,
+"taquipneia": 2,
+"lactato_alto": 2,
+"cetonemia": 2,
+"creatinina_alta": 2,
+"confusao": 2,
+"hipotensao": 2,
+"nausea_vomito": 2,
+"diarreia": 2,
+"halito_cetonico": 1,
+"hipercalemia": 1,
+"ant_dm": 1,
+"ant_drc": 1,
+"fadiga": 1,
+"desidratacao": 1
+},
+"contra": [],
+"diferenciais": [
+"cad-ehh",
+"sepse",
+"ira",
+"acidose-tubular-renal",
+"diarreia",
+"addison"
+]
+},
+"escabiose": {
+"grave": false,
+"achados": {
+"prurido_noturno": 3,
+"prurido": 2,
+"exantema": 1,
+"pus": 1,
+"vesiculas": 1,
+"crosta_melicerica": 1,
+"imunossupressao": 1,
+"crianca": 1,
+"idoso": 1
+},
+"contra": [],
+"diferenciais": [
+"dermatite-atopica",
+"impetigo",
+"urticaria",
+"tinea-corporis",
+"alergias"
+]
+},
+"herpes-simples-pele": {
+"grave": false,
+"achados": {
+"vesiculas": 3,
+"ulcera_oral": 2,
+"recorrente": 2,
+"parestesia": 1,
+"prurido": 1,
+"eritema_local": 1,
+"febre": 1,
+"imunossupressao": 1,
+"evento_estressor": 1
+},
+"contra": [
+"vesiculas_dermatomo"
+],
+"diferenciais": [
+"herpes-zoster",
+"impetigo",
+"herpes-simples",
+"herpes-genital",
+"dermatite-atopica"
+]
+},
+"dermatite-atopica": {
+"grave": false,
+"achados": {
+"pele_seca_dobras": 3,
+"prurido": 2,
+"crianca": 2,
+"recorrente": 1,
+"curso_cronico": 2,
+"ant_asma": 1,
+"evento_estressor": 1,
+"crosta_melicerica": 1,
+"vesiculas": 1
+},
+"contra": [],
+"diferenciais": [
+"escabiose",
+"tinea-corporis",
+"impetigo",
+"artrite-psoriasica",
+"herpes-simples-pele"
+]
+},
+"pitiriase-versicolor": {
+"grave": false,
+"achados": {
+"mancha_clara": 3,
+"hiperpigmentacao": 2,
+"corticoide": 1,
+"imunossupressao": 1,
+"hiv": 1,
+"ant_dm": 1,
+"gestante": 1,
+"desnutricao": 1
+},
+"contra": [],
+"diferenciais": [
+"tinea-corporis",
+"hanseniase",
+"dermatite-atopica",
+"sifilis"
+]
+},
+"pe-diabetico": {
+"grave": true,
+"achados": {
+"ulcera_pe": 3,
+"ant_dm": 3,
+"eritema_local": 2,
+"pus": 2,
+"membro_isquemico": 1,
+"bolhas_necrose": 1,
+"febre": 1,
+"calafrio": 1,
+"claudicacao": 1,
+"ant_drc": 1,
+"tabagismo": 1,
+"hiperglicemia": 1,
+"leucocitose": 1,
+"parestesia": 1
+},
+"contra": [],
+"diferenciais": [
+"osteomielite-aguda-cronica",
+"doenca-arterial-periferica",
+"celulite-guia",
+"fasceite",
+"sepse"
+]
+},
+"alergias": {
+"grave": false,
+"achados": {
+"alergeno": 3,
+"prurido": 2,
+"urticaria": 2,
+"coriza": 2,
+"conjuntivite": 2,
+"angioedema": 2,
+"sibilos": 1,
+"dispneia": 1,
+"ant_asma": 1
+},
+"contra": [
+"anemia"
+],
+"diferenciais": [
+"anafilaxia",
+"urticaria",
+"asma",
+"dermatite-atopica",
+"conjuntivite"
+]
+},
+"mordedura": {
+"grave": true,
+"achados": {
+"mordida_animal": 3,
+"trauma": 2,
+"ferimento_sujo": 2,
+"eritema_local": 2,
+"monoartrite": 1,
+"imunossupressao": 1
+},
+"contra": [],
+"diferenciais": [
+"raiva-profilaxia",
+"tetano",
+"celulite-guia",
+"artrite-septica",
+"ferida"
+]
+},
+"celulite-guia": {
+"grave": false,
+"achados": {
+"eritema_local": 3,
+"borda_nitida": 2,
+"edema_unilateral": 2,
+"febre": 2,
+"calafrio": 1,
+"taquicardia": 1,
+"adenomegalia": 1,
+"bolhas_necrose": 1,
+"petequias": 1,
+"leucocitose": 1,
+"ant_dm": 1,
+"imunossupressao": 1,
+"droga_injetavel": 1,
+"recorrente": 1
+},
+"contra": [
+"dor_pele_desproporcional",
+"crepitacao_pele",
+"prurido"
+],
+"diferenciais": [
+"fasceite",
+"tvp",
+"furunculose",
+"herpes-zoster",
+"pe-diabetico",
+"gota"
+]
+},
+"furunculose": {
+"grave": false,
+"achados": {
+"pus": 3,
+"eritema_local": 2,
+"febre": 1,
+"adenomegalia": 1,
+"leucocitose": 1,
+"recorrente": 2,
+"ant_dm": 1,
+"imunossupressao": 1,
+"idoso": 1,
+"trauma": 1
+},
+"contra": [],
+"diferenciais": [
+"celulite-guia",
+"fasceite",
+"fistula",
+"doenca-crohn",
+"impetigo"
+]
+},
+"herpes-zoster": {
+"grave": false,
+"achados": {
+"vesiculas_dermatomo": 3,
+"idoso": 2,
+"imunossupressao": 2,
+"parestesia": 1,
+"dor_toracica": 1,
+"dor_lombar": 1,
+"otalgia": 1,
+"facial_periferica": 1,
+"vertigem": 1,
+"conjuntivite": 1
+},
+"contra": [
+"recorrente"
+],
+"diferenciais": [
+"herpes-simples-pele",
+"celulite-guia",
+"paralisia-bell",
+"sca-sem-supra",
+"ureterolitiase",
+"neuralgia-trigemeo"
+]
+},
+"impetigo": {
+"grave": false,
+"achados": {
+"crosta_melicerica": 3,
+"crianca": 2,
+"vesiculas": 2,
+"prurido": 1,
+"pus": 1,
+"eritema_local": 1
+},
+"contra": [],
+"diferenciais": [
+"herpes-simples-pele",
+"dermatite-atopica",
+"escabiose",
+"tinea-corporis",
+"celulite-guia"
+]
+},
+"urticaria": {
+"grave": false,
+"achados": {
+"urticaria": 3,
+"prurido": 2,
+"angioedema": 2,
+"alergeno": 2,
+"aine": 1,
+"opioide": 1,
+"infeccao_recente": 1,
+"recorrente": 1,
+"curso_cronico": 1,
+"dor_abdominal": 1
+},
+"contra": [
+"febre",
+"petequias",
+"adenomegalia"
+],
+"diferenciais": [
+"anafilaxia",
+"alergias",
+"escabiose",
+"lupus-eritematoso-sistemico",
+"vasculite-crioglobulinemica"
+]
+},
+"tinea-corporis": {
+"grave": false,
+"achados": {
+"lesao_anular": 3,
+"prurido": 1,
+"recorrente": 1,
+"hiperpigmentacao": 1,
+"ant_dm": 1,
+"hiv": 1,
+"imunossupressao": 1
+},
+"contra": [],
+"diferenciais": [
+"dermatite-atopica",
+"pitiriase-versicolor",
+"sifilis",
+"hanseniase",
+"artrite-psoriasica"
+]
+},
+"hipernatremia": {
+"grave": true,
+"achados": {
+"hipernatremia": 3,
+"polidipsia": 2,
+"confusao": 2,
+"idoso": 2,
+"desidratacao": 2,
+"agitacao": 1,
+"rebaixamento": 1,
+"convulsao": 1,
+"hiperreflexia": 1,
+"poliuria": 1,
+"diarreia": 1,
+"nausea_vomito": 1,
+"febre": 1,
+"diuretico": 1,
+"hiperglicemia": 1
+},
+"contra": [],
+"diferenciais": [
+"diabetes-insipido",
+"cad-ehh",
+"delirium",
+"diarreia",
+"avc"
+]
+},
+"hipomagnesemia": {
+"grave": true,
+"achados": {
+"tetania": 3,
+"hipocalcemia": 2,
+"hipocalemia": 2,
+"tremor": 2,
+"convulsao": 1,
+"hiperreflexia": 1,
+"fraqueza_muscular": 1,
+"fadiga": 1,
+"inapetencia": 1,
+"nausea_vomito": 1,
+"alcool": 2,
+"desnutricao": 2,
+"diuretico": 2,
+"diarreia": 1,
+"ant_dm": 1,
+"gestante": 1
+},
+"contra": [],
+"diferenciais": [
+"hipocalcemia",
+"hipocalemia-guia",
+"abstinencia-alcool",
+"epilepsia",
+"hipoparatireoidismo"
+]
+},
+"hipermagnesemia": {
+"grave": true,
+"achados": {
+"arreflexia": 3,
+"ant_drc": 3,
+"hipotensao": 2,
+"bradipneia": 2,
+"rebaixamento": 2,
+"qrs_largo": 1,
+"bav": 1,
+"t_apiculada": 1,
+"sem_pulso": 1
+},
+"contra": [
+"hiperreflexia"
+],
+"diferenciais": [
+"hipercalemia-guia",
+"intox-opioide",
+"drc",
+"intox-benzodiazepinico",
+"ira"
+]
+},
+"sifilis": {
+"grave": false,
+"achados": {
+"ulcera_genital": 3,
+"exantema": 2,
+"adenomegalia": 2,
+"relacao_desprotegida": 2,
+"hiv": 2,
+"ulcera_oral": 1,
+"febre": 1,
+"fadiga": 1,
+"inapetencia": 1,
+"hepatomegalia": 1,
+"esplenomegalia": 1,
+"perda_visual": 1,
+"vertigem": 1,
+"ataxia": 1
+},
+"contra": [
+"prurido",
+"vesiculas"
+],
+"diferenciais": [
+"herpes-genital",
+"hiv-tarv",
+"tinea-corporis",
+"candidiase-vaginal",
+"meningite-viral-criptococica"
+]
+},
+"herpes-simples": {
+"grave": false,
+"achados": {
+"vesiculas": 3,
+"ulcera_oral": 3,
+"ulcera_genital": 2,
+"febre": 2,
+"recorrente": 2,
+"odinofagia": 1,
+"parestesia": 1,
+"desidratacao": 1,
+"imunossupressao": 1,
+"hiv": 1,
+"crianca": 1,
+"conjuntivite": 1,
+"evento_estressor": 1
+},
+"contra": [
+"vesiculas_dermatomo"
+],
+"diferenciais": [
+"herpes-simples-pele",
+"herpes-genital",
+"encefalite-herpetica",
+"herpes-zoster",
+"faringo",
+"doenca-behcet"
+]
+},
+"conjuntivite": {
+"grave": false,
+"achados": {
+"conjuntivite": 3,
+"coriza": 2,
+"prurido": 1,
+"adenomegalia": 1,
+"odinofagia": 1,
+"tosse": 1,
+"alergeno": 1
+},
+"contra": [
+"perda_visual",
+"nausea_vomito"
+],
+"diferenciais": [
+"alergias",
+"herpes-zoster",
+"herpes-simples",
+"artrite-reativa",
+"espondiloartrite-axial"
+]
+},
+"lombalgia": {
+"grave": false,
+"achados": {
+"dor_lombar": 3,
+"dor_cervical": 2,
+"dor_perna_ciatica": 2,
+"dor_dorsal": 1,
+"parestesia": 1,
+"arreflexia": 1,
+"evento_estressor": 1
+},
+"contra": [
+"febre",
+"perda_peso",
+"fraqueza_pernas",
+"massa_pulsatil"
+],
+"diferenciais": [
+"sindrome-compressao-medular-aguda",
+"osteomielite-aguda-cronica",
+"ureterolitiase",
+"pielonefrite",
+"disseccao",
+"cervicalgia-dorsalgia-miofascial"
+]
+},
+"gota": {
+"grave": false,
+"achados": {
+"podagra": 3,
+"monoartrite": 3,
+"inicio_subito": 2,
+"dor_articular": 2,
+"recorrente": 2,
+"eritema_local": 1,
+"febre": 1,
+"poliartrite": 1,
+"homem": 1,
+"diuretico": 1,
+"alcool": 1,
+"ant_drc": 1,
+"trauma": 1,
+"cirurgia_recente": 1
+},
+"contra": [],
+"diferenciais": [
+"artrite-septica",
+"pseudogota",
+"celulite-guia",
+"artrite-reumatoide",
+"febre-reumatica-aguda"
+]
+},
+"acatisia": {
+"grave": false,
+"achados": {
+"antipsicotico": 3,
+"agitacao": 2,
+"ansiedade": 2,
+"curso_cronico": 1,
+"ideacao_suicida": 1,
+"cocaina": 1,
+"serotoninergico": 1
+},
+"contra": [],
+"diferenciais": [
+"sindrome-das-pernas-inquietas",
+"agitacao",
+"ansiedade-panico",
+"sindrome-psicotica",
+"bipolar-mania"
+]
+},
+"sindrome-psicotica": {
+"grave": false,
+"achados": {
+"alucinacao": 3,
+"agitacao": 2,
+"humor_deprimido": 1,
+"evento_estressor": 1,
+"curso_cronico": 1,
+"cocaina": 1
+},
+"contra": [
+"confusao",
+"rebaixamento",
+"idoso"
+],
+"diferenciais": [
+"sindrome-psicotica-mista",
+"bipolar-mania",
+"intox-cocaina",
+"abstinencia-alcool",
+"encefalite-herpetica",
+"demencia-vascular-outras-demencias"
+]
+},
+"sindrome-psicotica-mista": {
+"grave": true,
+"achados": {
+"confusao": 3,
+"agitacao": 3,
+"alucinacao": 2,
+"idoso": 2,
+"inicio_subito": 2,
+"insonia": 2,
+"fala_alterada": 1,
+"febre": 1,
+"desidratacao": 1,
+"hipoxemia": 1,
+"cateter": 1,
+"opioide": 1,
+"alcool": 1,
+"cirurgia_recente": 1,
+"imobilizacao": 1
+},
+"contra": [
+"curso_cronico"
+],
+"diferenciais": [
+"delirium",
+"sepse",
+"encefalopatia-wernicke",
+"abstinencia-alcool",
+"doenca-alzheimer",
+"sindrome-psicotica"
+]
+},
+"agitacao": {
+"grave": true,
+"achados": {
+"agitacao": 3,
+"confusao": 2,
+"alucinacao": 2,
+"cocaina": 2,
+"alcool": 2,
+"parou_beber": 2,
+"ansiedade": 1,
+"hipoglicemia": 1,
+"hipoxemia": 1,
+"trauma": 1,
+"febre": 1,
+"convulsao": 1,
+"antipsicotico": 1,
+"serotoninergico": 1,
+"benzodiazepinico": 1
+},
+"contra": [],
+"diferenciais": [
+"delirium",
+"hipoglicemia",
+"abstinencia-alcool",
+"intox-cocaina",
+"acatisia",
+"sindrome-psicotica"
+]
+},
+"ansiedade-panico": {
+"grave": false,
+"achados": {
+"ansiedade": 3,
+"palpitacao": 2,
+"dispneia": 2,
+"dor_toracica": 2,
+"sudorese": 2,
+"tremor": 2,
+"parestesia": 2,
+"tontura": 2,
+"inicio_subito": 2,
+"nausea_vomito": 1,
+"calafrio": 1,
+"recorrente": 1,
+"mulher": 1
+},
+"contra": [],
+"diferenciais": [
+"sca-sem-supra",
+"hipertireoidismo",
+"tsv",
+"asma",
+"ansiedade-generalizada"
+]
+},
+"candidiase-vaginal": {
+"grave": false,
+"achados": {
+"corrimento_grumoso": 3,
+"prurido": 2,
+"eritema_local": 1,
+"antibiotico_recente": 2,
+"ant_dm": 2,
+"gestante": 2,
+"corticoide": 1,
+"imunossupressao": 1,
+"recorrente": 1,
+"mulher": 1
+},
+"contra": [
+"corrimento_fetido",
+"corrimento_verde"
+],
+"diferenciais": [
+"vaginose-citolitica",
+"vaginose-bacteriana",
+"tricomoniase",
+"herpes-genital",
+"cistite"
+]
+},
+"vaginose-bacteriana": {
+"grave": false,
+"achados": {
+"corrimento_fetido": 3,
+"corrimento": 2,
+"corrimento_verde": 1,
+"relacao_desprotegida": 1,
+"gestante": 1,
+"mulher": 1
+},
+"contra": [
+"corrimento_grumoso",
+"prurido"
+],
+"diferenciais": [
+"tricomoniase",
+"candidiase-vaginal",
+"vaginose-citolitica",
+"uretrite-nao-gonococica",
+"cistite"
+]
+},
+"vaginose-citolitica": {
+"grave": false,
+"achados": {
+"corrimento_grumoso": 2,
+"corrimento": 2,
+"prurido": 2,
+"recorrente": 2,
+"disuria": 1,
+"mulher": 1
+},
+"contra": [
+"corrimento_fetido",
+"corrimento_verde"
+],
+"diferenciais": [
+"candidiase-vaginal",
+"vaginose-bacteriana",
+"tricomoniase",
+"cistite"
+]
+},
+"tricomoniase": {
+"grave": false,
+"achados": {
+"corrimento_verde": 3,
+"corrimento_fetido": 2,
+"relacao_desprotegida": 2,
+"disuria": 1,
+"polaciuria": 1,
+"secrecao_uretral": 1,
+"mulher": 1
+},
+"contra": [
+"corrimento_grumoso"
+],
+"diferenciais": [
+"vaginose-bacteriana",
+"candidiase-vaginal",
+"uretrite-nao-gonococica",
+"uretrite-gonococica",
+"cistite"
+]
+},
+"herpes-genital": {
+"grave": false,
+"achados": {
+"ulcera_genital": 3,
+"vesiculas": 2,
+"recorrente": 2,
+"adenomegalia": 2,
+"relacao_desprotegida": 2,
+"disuria": 1,
+"retencao_urinaria": 1,
+"constipacao": 1,
+"febre": 1,
+"imunossupressao": 1
+},
+"contra": [],
+"diferenciais": [
+"sifilis",
+"herpes-simples",
+"candidiase-vaginal",
+"doenca-behcet",
+"uretrite-nao-gonococica"
+]
+},
+"uretrite-gonococica": {
+"grave": false,
+"achados": {
+"secrecao_uretral": 3,
+"disuria": 2,
+"relacao_desprotegida": 2,
+"homem": 2,
+"polaciuria": 1,
+"dor_testicular": 1,
+"corrimento": 1,
+"odinofagia": 1,
+"febre": 1,
+"monoartrite": 1,
+"poliartrite": 1
+},
+"contra": [],
+"diferenciais": [
+"uretrite-nao-gonococica",
+"orquiepididimite",
+"prostatite-aguda-cronica",
+"artrite-septica",
+"cistite"
+]
+},
+"uretrite-nao-gonococica": {
+"grave": false,
+"achados": {
+"secrecao_uretral": 3,
+"disuria": 2,
+"relacao_desprotegida": 2,
+"homem": 2,
+"polaciuria": 1,
+"corrimento": 1,
+"dor_testicular": 1,
+"conjuntivite": 1,
+"monoartrite": 1
+},
+"contra": [],
+"diferenciais": [
+"uretrite-gonococica",
+"tricomoniase",
+"cistite",
+"orquiepididimite",
+"artrite-reativa"
+]
+},
+"orquiepididimite": {
+"grave": false,
+"achados": {
+"dor_testicular": 3,
+"febre": 2,
+"disuria": 2,
+"secrecao_uretral": 2,
+"relacao_desprotegida": 2,
+"homem": 2,
+"polaciuria": 1,
+"nausea_vomito": 1,
+"dor_abdominal": 1,
+"cateter": 1
+},
+"contra": [
+"inicio_subito"
+],
+"diferenciais": [
+"uretrite-gonococica",
+"uretrite-nao-gonococica",
+"prostatite-aguda-cronica",
+"ureterolitiase",
+"fasceite",
+"vasculite-iga"
+]
+},
+"sangramento-uterino": {
+"grave": false,
+"achados": {
+"sangramento_vaginal": 3,
+"anemia": 2,
+"mulher": 1,
+"hipotensao": 1,
+"dor_pelvica": 1,
+"anticoncepcional": 1,
+"anticoagulante": 1,
+"equimoses": 1,
+"sangramento_mucosa": 1
+},
+"contra": [
+"gestante"
+],
+"diferenciais": [
+"anemia-ferropriva",
+"doenca-von-willebrand",
+"choque-hemorragico",
+"pti",
+"sop",
+"hipotireoidismo"
+]
+},
+"anemia-ferropriva": {
+"grave": false,
+"achados": {
+"anemia": 3,
+"palidez": 2,
+"fadiga": 2,
+"dispneia_esforco": 2,
+"sangramento_vaginal": 2,
+"tontura": 1,
+"melena": 1,
+"hematoquezia": 1,
+"gestante": 1,
+"crianca": 1,
+"mulher": 1,
+"desnutricao": 1
+},
+"contra": [],
+"diferenciais": [
+"talassemias",
+"anemia-doenca-cronica",
+"anemia-b12",
+"sangramento-uterino",
+"doenca-celiaca",
+"hdb"
+]
+},
+"controle-glicemico": {
+"grave": false,
+"achados": {
+"hiperglicemia": 3,
+"ant_dm": 2,
+"poliuria": 2,
+"polidipsia": 2,
+"visao_turva": 2,
+"corticoide": 1,
+"desidratacao": 1,
+"fadiga": 1,
+"perda_peso": 1,
+"nausea_vomito": 1,
+"ortostase": 1
+},
+"contra": [
+"cetonemia",
+"acidose",
+"kussmaul"
+],
+"diferenciais": [
+"cad-ehh",
+"dm2",
+"dm1",
+"cad-pediatria",
+"diabetes-insipido"
+]
+},
+"cad-pediatria": {
+"grave": true,
+"achados": {
+"crianca": 3,
+"hiperglicemia": 3,
+"cetonemia": 3,
+"acidose": 3,
+"kussmaul": 3,
+"halito_cetonico": 3,
+"poliuria": 2,
+"polidipsia": 2,
+"perda_peso": 2,
+"desidratacao": 2,
+"nausea_vomito": 2,
+"dor_abdominal": 2,
+"rebaixamento": 1,
+"confusao": 1,
+"cefaleia": 1,
+"infeccao_recente": 1
+},
+"contra": [],
+"diferenciais": [
+"diarreia",
+"sepse",
+"apendicite",
+"pancreatite",
+"dm1",
+"acidose-metabolica"
+]
+},
+"cistite": {
+"grave": false,
+"achados": {
+"disuria": 3,
+"polaciuria": 3,
+"hematuria": 2,
+"dor_pelvica": 2,
+"mulher": 2,
+"dor_lombar": 1,
+"cateter": 1,
+"incontinencia": 1,
+"calculo_renal": 1,
+"antibiotico_recente": 1,
+"recorrente": 1
+},
+"contra": [
+"giordano",
+"calafrio",
+"corrimento"
+],
+"diferenciais": [
+"pielonefrite",
+"itu-complicada-associada-cateter",
+"uretrite-nao-gonococica",
+"prostatite-aguda-cronica",
+"candidiase-vaginal",
+"ureterolitiase"
+]
+},
+"nauseas": {
+"grave": false,
+"achados": {
+"nausea_vomito": 3,
+"diarreia": 2,
+"dor_abdominal": 1,
+"desidratacao": 1,
+"taquicardia": 1,
+"hipocalemia": 1,
+"ingestao_remedio": 1
+},
+"contra": [
+"rigidez_nuca",
+"rebaixamento",
+"peritonite",
+"vomito_fecaloide"
+],
+"diferenciais": [
+"diarreia",
+"abdome-obstrutivo",
+"pancreatite",
+"colelitiase",
+"cad-ehh",
+"hemorragia-subaracnoidea"
+]
+},
+"hemorroida": {
+"grave": false,
+"achados": {
+"hematoquezia": 3,
+"prurido_anal": 2,
+"constipacao": 2,
+"tenesmo": 1,
+"gestante": 1,
+"anemia": 1
+},
+"contra": [],
+"diferenciais": [
+"hdb",
+"doenca-crohn",
+"retocolite-ulcerativa",
+"constipacao",
+"fistula",
+"diverticulite"
+]
+},
+"colelitiase": {
+"grave": false,
+"achados": {
+"dor_hcd": 3,
+"calculo_biliar": 3,
+"inicio_subito": 2,
+"nausea_vomito": 2,
+"pos_gordura": 1,
+"dor_epigastrica": 1,
+"dor_dorsal": 1,
+"idoso": 1,
+"mulher": 1
+},
+"contra": [
+"febre",
+"calafrio",
+"peritonite",
+"lipase_alta"
+],
+"diferenciais": [
+"colecistite",
+"colangite",
+"pancreatite",
+"doenca-ulcerosa-peptica",
+"dispepsia-funcional"
+]
+},
+"oma": {
+"grave": false,
+"achados": {
+"otalgia": 3,
+"febre": 2,
+"crianca": 2,
+"nausea_vomito": 1,
+"diarreia": 1,
+"tabagismo": 1
+},
+"contra": [
+"facial_periferica",
+"vertigem",
+"confusao"
+],
+"diferenciais": [
+"otomastoidite",
+"faringo",
+"sinusite",
+"herpes-zoster",
+"meningite"
+]
+},
+"sinusite": {
+"grave": false,
+"achados": {
+"dor_facial": 3,
+"coriza": 2,
+"cefaleia": 2,
+"perda_olfato": 2,
+"febre": 1,
+"tosse": 1,
+"infeccao_recente": 1,
+"recorrente": 1
+},
+"contra": [
+"diplopia",
+"exoftalmia",
+"confusao",
+"rebaixamento"
+],
+"diferenciais": [
+"cefaleia-tipo-tensional",
+"enxaqueca",
+"cefaleia-em-salvas",
+"influenza-covid",
+"meningite",
+"alergias"
+]
+},
+"faringo": {
+"grave": false,
+"achados": {
+"odinofagia": 3,
+"febre": 2,
+"adenomegalia": 2,
+"cefaleia": 1,
+"otalgia": 1,
+"nausea_vomito": 1,
+"inapetencia": 1,
+"petequias": 1,
+"exantema": 1,
+"crianca": 1,
+"coriza": 1,
+"tosse": 1
+},
+"contra": [
+"esplenomegalia"
+],
+"diferenciais": [
+"influenza-covid",
+"febre-reumatica-aguda",
+"oma",
+"sinusite",
+"hiv-tarv",
+"herpes-simples"
+]
+},
+"diarreia": {
+"grave": false,
+"achados": {
+"diarreia": 3,
+"dor_abdominal": 2,
+"nausea_vomito": 2,
+"febre": 1,
+"desidratacao": 1,
+"tenesmo": 1,
+"diarreia_sangue": 1,
+"antibiotico_recente": 1,
+"hipocalemia": 1,
+"acidose": 1,
+"crianca": 1,
+"idoso": 1
+},
+"contra": [
+"curso_cronico",
+"perda_peso"
+],
+"diferenciais": [
+"clostridioides-difficile",
+"retocolite-ulcerativa",
+"doenca-crohn",
+"parasitoses",
+"hipertireoidismo",
+"sindrome-intestino-irritavel"
+]
+},
+"drge": {
+"grave": false,
+"achados": {
+"pirose": 3,
+"dor_toracica": 1,
+"tosse_cronica": 1,
+"ant_asma": 1,
+"tabagismo": 1,
+"alcool": 1,
+"aine": 1
+},
+"contra": [
+"disfagia",
+"perda_peso",
+"melena",
+"anemia"
+],
+"diferenciais": [
+"sca-sem-supra",
+"doenca-ulcerosa-peptica",
+"dispepsia-funcional",
+"hpylori",
+"colelitiase",
+"tosse-cronica"
+]
+},
+"hpylori": {
+"grave": false,
+"achados": {
+"dor_epigastrica": 2,
+"pirose": 1,
+"nausea_vomito": 1,
+"anemia": 1,
+"melena": 1,
+"hematemese": 1,
+"idoso": 1,
+"recorrente": 1
+},
+"contra": [],
+"diferenciais": [
+"doenca-ulcerosa-peptica",
+"dispepsia-funcional",
+"drge",
+"hda",
+"colelitiase",
+"anemia-ferropriva"
+]
+},
+"constipacao": {
+"grave": false,
+"achados": {
+"constipacao": 3,
+"opioide": 2,
+"idoso": 1,
+"imobilizacao": 1,
+"dor_abdominal": 1,
+"ant_dm": 1,
+"tireoide_previa": 1,
+"hipercalcemia": 1,
+"hipocalcemia": 1,
+"gestante": 1
+},
+"contra": [
+"parada_eliminacao",
+"distensao",
+"nausea_vomito",
+"hematoquezia"
+],
+"diferenciais": [
+"abdome-obstrutivo",
+"hipotireoidismo",
+"hipercalcemia",
+"sindrome-intestino-irritavel",
+"hemorroida",
+"doenca-parkinson"
+]
+}
+}
