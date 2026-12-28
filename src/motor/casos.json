@@ -1,0 +1,2041 @@
+[
+{
+"prova": 1,
+"q": "Homem 62 anos, hipertenso e tabagista, dor no peito em aperto há 1 hora irradiando para braço esquerdo, sudoreico, nauseado",
+"e": [
+"iam",
+"sca-sem-supra"
+]
+},
+{
+"prova": 1,
+"q": "Mulher 78a diabética, falta de ar e mal estar desde cedo, sudorese fria, epigastralgia, sem dor no peito. PA 100x60",
+"e": [
+"iam",
+"sca-sem-supra"
+]
+},
+{
+"prova": 1,
+"q": "homem 58 anos has dor torácica súbita rasgando que vai para as costas, PA 200x110 no braço direito e 150x90 no esquerdo, diferença de pressão entre os braços",
+"e": [
+"disseccao"
+]
+},
+{
+"prova": 1,
+"q": "mulher 34 anos usa anticoncepcional, dispneia súbita, dor ao respirar, FC 122, sat 89%, panturrilha direita inchada",
+"e": [
+"tvp"
+]
+},
+{
+"prova": 1,
+"q": "rapaz 22a magro, dor em pontada no lado direito do peito e falta de ar de repente, murmúrio abolido a direita",
+"e": [
+"pnx"
+]
+},
+{
+"prova": 1,
+"q": "dor no peito que piora deitado e melhora inclinado pra frente, gripe semana passada, febre baixa",
+"e": [
+"pericardite-aguda-recorrente"
+]
+},
+{
+"prova": 1,
+"q": "paciente com ca de mama, dispneia, PA 80x50, jugular túrgida, bulhas abafadas",
+"e": [
+"derrame-pericardico-tamponamento-cardiaco"
+]
+},
+{
+"prova": 1,
+"q": "idoso cardiopata acordou com falta de ar, não consegue deitar, crepitos ate apice, PA 210x120, sat 84%",
+"e": [
+"icad"
+]
+},
+{
+"prova": 1,
+"q": "mulher 25a coração disparado de repente, FC 190, qrs estreito, ansiosa",
+"e": [
+"tsv"
+]
+},
+{
+"prova": 1,
+"q": "idosa 81a tontura e desmaio, FC 34, PA 80x40, BAVT no ecg",
+"e": [
+"bradi"
+]
+},
+{
+"prova": 1,
+"q": "idosa palpitação, cansaço, pulso irregular FC 140",
+"e": [
+"fa"
+]
+},
+{
+"prova": 1,
+"q": "asmatico com falta de ar e chiado desde ontem, não completa frases, sat 90%, usando bombinha sem melhora",
+"e": [
+"asma"
+]
+},
+{
+"prova": 1,
+"q": "tabagista 70 anos dpoc, piora da dispneia, catarro amarelado, sibilos, sonolento",
+"e": [
+"dpoc"
+]
+},
+{
+"prova": 1,
+"q": "tosse com catarro amarelo, febre 39 há 4 dias, dor ao respirar, crepitos em base direita",
+"e": [
+"pac"
+]
+},
+{
+"prova": 1,
+"q": "idosa 86 anos confusa desde ontem, afebril, FR 28, sat 88%, tosse",
+"e": [
+"pac"
+]
+},
+{
+"prova": 1,
+"q": "após dipirona, urticária, lábio inchado, chiado, PA 70x40",
+"e": [
+"anafilaxia"
+]
+},
+{
+"prova": 1,
+"q": "cuspindo sangue, emagrecimento, suor noturno e tosse há 2 meses",
+"e": [
+"tuberculose-pulmonar"
+]
+},
+{
+"prova": 1,
+"q": "boca torta e braço direito fraco há 1 hora, fala enrolada, hipertenso, FA",
+"e": [
+"avc"
+]
+},
+{
+"prova": 1,
+"q": "fraqueza do lado esquerdo que durou 20 minutos e passou sozinha, diabético",
+"e": [
+"ait"
+]
+},
+{
+"prova": 1,
+"q": "pior dor de cabeça da vida, começou de repente, vomitou, rigidez de nuca, sem febre",
+"e": [
+"hemorragia-subaracnoidea"
+]
+},
+{
+"prova": 1,
+"q": "jovem 19a com febre alta, dor de cabeça, vômitos, nuca rígida e manchas roxas nas pernas",
+"e": [
+"meningite"
+]
+},
+{
+"prova": 1,
+"q": "febre, comportamento estranho, confuso, convulsionou, sem rigidez de nuca",
+"e": [
+"encefalite-herpetica"
+]
+},
+{
+"prova": 1,
+"q": "epilético parou anticonvulsivante, convulsionando há 15 minutos, não para",
+"e": [
+"estado-de-mal"
+]
+},
+{
+"prova": 1,
+"q": "fraqueza nas pernas que foi subindo há 3 dias, formigamento nos pés, reflexos abolidos, diarreia semanas atrás",
+"e": [
+"sindrome-guillain-barre"
+]
+},
+{
+"prova": 1,
+"q": "ca de próstata, dor nas costas, pernas fracas, não consegue urinar, perda de sensibilidade abaixo do umbigo",
+"e": [
+"sindrome-compressao-medular-aguda"
+]
+},
+{
+"prova": 1,
+"q": "boca torta, não fecha o olho esquerdo, não franze a testa, braço com força normal",
+"e": [
+"paralisia-bell"
+]
+},
+{
+"prova": 1,
+"q": "etilista desnutrido, confuso, marcha instável, olho não mexe direito",
+"e": [
+"encefalopatia-wernicke"
+]
+},
+{
+"prova": 1,
+"q": "dor de cabeça latejante de um lado, piora com a luz, náusea, já teve outras vezes",
+"e": [
+"enxaqueca"
+]
+},
+{
+"prova": 1,
+"q": "idosa 74 anos dor na têmpora, dor pra mastigar e perda de visão de um olho",
+"e": [
+"arterite-celulas-gigantes"
+]
+},
+{
+"prova": 1,
+"q": "palpebra caída, visão dupla que piora no fim do dia, engasgando",
+"e": [
+"miastenia"
+]
+},
+{
+"prova": 1,
+"q": "cirrótico vomitando sangue, fezes pretas, PA 85x50, FC 125",
+"e": [
+"hda"
+]
+},
+{
+"prova": 1,
+"q": "idoso com sangue vivo nas fezes, sem dor, tontura",
+"e": [
+"hdb"
+]
+},
+{
+"prova": 1,
+"q": "dor que começou no umbigo e foi para o lado direito, febre 38, sem apetite, vômito, blumberg positivo",
+"e": [
+"apendicite"
+]
+},
+{
+"prova": 1,
+"q": "dor no hipocôndrio direito depois de comer fritura, febre, murphy positivo, vomitos",
+"e": [
+"colecistite"
+]
+},
+{
+"prova": 1,
+"q": "febre com calafrio, icterícia, dor em hcd, urina escura, PA 90x50",
+"e": [
+"colangite"
+]
+},
+{
+"prova": 1,
+"q": "etilista com dor em faixa no epigástrio irradiando pras costas, vomitando muito, amilase alta",
+"e": [
+"pancreatite"
+]
+},
+{
+"prova": 1,
+"q": "barriga inchada, vomito esverdeado, não elimina gases nem fezes há 3 dias, cirurgia abdominal prévia",
+"e": [
+"abdome-obstrutivo"
+]
+},
+{
+"prova": 1,
+"q": "dor abdominal súbita muito forte, abdome em tábua, usa diclofenaco",
+"e": [
+"abdome-perfurativo"
+]
+},
+{
+"prova": 1,
+"q": "idosa com FA, dor abdominal intensa súbita desproporcional ao exame, diarreia, lactato 6",
+"e": [
+"abdome-vascular"
+]
+},
+{
+"prova": 1,
+"q": "mulher 26a atraso menstrual, dor pélvica súbita, desmaio, PA 80x40, pálida",
+"e": [
+"abdome-hemorragico"
+]
+},
+{
+"prova": 1,
+"q": "dor na barriga do lado esquerdo embaixo, febre baixa, intestino preso, 65 anos",
+"e": [
+"diverticulite"
+]
+},
+{
+"prova": 1,
+"q": "cólica no flanco esquerdo irradiando para o testículo, não acha posição, vomitando, sangue na urina",
+"e": [
+"ureterolitiase"
+]
+},
+{
+"prova": 1,
+"q": "ardência pra urinar, xixi toda hora, sem febre, mulher 30 anos",
+"e": [
+"cistite"
+]
+},
+{
+"prova": 1,
+"q": "mulher ardência urinar, febre 39 com calafrios, dor lombar, giordano positivo",
+"e": [
+"pielonefrite"
+]
+},
+{
+"prova": 1,
+"q": "gestante 36 semanas, PA 170x110, dor de cabeça, vista embaçada, convulsionou",
+"e": [
+"eclampsia"
+]
+},
+{
+"prova": 1,
+"q": "puérpera, parto há 2 horas, sangramento vaginal intenso, útero amolecido, FC 130",
+"e": [
+"hpp"
+]
+},
+{
+"prova": 1,
+"q": "barriga d'água, cirrótico, febre e dor abdominal, confuso",
+"e": [
+"ascite"
+]
+},
+{
+"prova": 1,
+"q": "cirrótico sonolento, trocando o dia pela noite, flapping",
+"e": [
+"encefalopatia"
+]
+},
+{
+"prova": 1,
+"q": "idoso confuso, PA 80x40, febre 39, FR 30, oligúrico, lactato 5",
+"e": [
+"sepse-guia"
+]
+},
+{
+"prova": 1,
+"q": "diabético tipo 1, vomitando, dor abdominal, respiração profunda e rápida, hálito de acetona, HGT 480",
+"e": [
+"cad-ehh"
+]
+},
+{
+"prova": 1,
+"q": "idoso em uso de glibenclamida, sudorese, confuso, tremor, HGT 38",
+"e": [
+"hipoglicemia"
+]
+},
+{
+"prova": 1,
+"q": "usa prednisona há anos e parou, vomitando, PA 70x40, fraqueza, hipoglicemia",
+"e": [
+"crise-adrenal-aguda"
+]
+},
+{
+"prova": 1,
+"q": "paciente com graves, febre 40, FC 170, agitada, diarreia, tremor",
+"e": [
+"crise-tireotoxica"
+]
+},
+{
+"prova": 1,
+"q": "idosa sonolenta, temperatura 33, FC 42, rosto inchado, já operou tireoide, usa puran",
+"e": [
+"coma-mixedematoso"
+]
+},
+{
+"prova": 1,
+"q": "faltou diálise, fraqueza, FC 40, onda T apiculada",
+"e": [
+"hipercalemia-guia"
+]
+},
+{
+"prova": 1,
+"q": "câimbras, formigamento em volta da boca, espasmo das mãos após tireoidectomia",
+"e": [
+"hipocalcemia"
+]
+},
+{
+"prova": 1,
+"q": "febre há 4 dias, dor atrás dos olhos, dor no corpo, manchas vermelhas, vizinho com dengue",
+"e": [
+"dengue"
+]
+},
+{
+"prova": 1,
+"q": "febre, dor nas panturrilhas, olho vermelho, amarelão, contato com enchente",
+"e": [
+"leptospirose"
+]
+},
+{
+"prova": 1,
+"q": "febre com calafrio dia sim dia não, voltou do garimpo em rondônia, icterícia",
+"e": [
+"malaria"
+]
+},
+{
+"prova": 1,
+"q": "boca travada, espasmos com barulho, pisou em prego há 1 semana, sem vacina",
+"e": [
+"tetano"
+]
+},
+{
+"prova": 1,
+"q": "perna vermelha com dor muito maior que a lesão, bolha roxa, PA 80x50, diabético",
+"e": [
+"fasceite"
+]
+},
+{
+"prova": 1,
+"q": "febre 38,5, quimio há 10 dias, neutrofilos 300",
+"e": [
+"neutropenia"
+]
+},
+{
+"prova": 1,
+"q": "joelho direito quente e inchado, febre, não dobra a perna",
+"e": [
+"artrite-septica"
+]
+},
+{
+"prova": 1,
+"q": "usuário de droga injetável, febre há 3 semanas, sopro novo, petéquias",
+"e": [
+"endocardite"
+]
+},
+{
+"prova": 1,
+"q": "dor no dedão do pé de madrugada, vermelho e inchado, bebeu cerveja",
+"e": [
+"gota"
+]
+},
+{
+"prova": 1,
+"q": "lavrador, babando, suando, vomito e diarreia, pupilas puntiformes, chiado, FC 45",
+"e": [
+"organofosforado"
+]
+},
+{
+"prova": 1,
+"q": "encontrado desacordado, pupila puntiforme, FR 6, seringa ao lado",
+"e": [
+"intox-opioide"
+]
+},
+{
+"prova": 1,
+"q": "cheirou pó, dor no peito, agitado, pupilas dilatadas, PA 190x120, FC 140",
+"e": [
+"intox-cocaina"
+]
+},
+{
+"prova": 1,
+"q": "tomou cartela de rivotril, sonolenta, fala arrastada, respirando bem",
+"e": [
+"intox-benzodiazepinico"
+]
+},
+{
+"prova": 1,
+"q": "parou de beber há 2 dias, tremor, suando, vendo bichos, agitado",
+"e": [
+"abstinencia-alcool"
+]
+},
+{
+"prova": 1,
+"q": "picada de cobra na mão, inchaço progressivo, gengiva sangrando, urinando pouco",
+"e": [
+"acidente-botropico"
+]
+},
+{
+"prova": 1,
+"q": "cobra cascavel, pálpebra caída, urina escura, dor no corpo",
+"e": [
+"acidente-crotalico"
+]
+},
+{
+"prova": 1,
+"q": "crossfit ontem, dor muscular intensa, urina cor de coca cola",
+"e": [
+"rabdomiolise-com-risco-renal"
+]
+},
+{
+"prova": 1,
+"q": "usa haldol, febre alta, rigidez, confuso, CPK alta",
+"e": [
+"sindrome-neuroleptica-maligna"
+]
+},
+{
+"prova": 1,
+"q": "toma sertralina e começou tramadol, tremor, clônus, agitado, febre, diarreia",
+"e": [
+"sindrome-serotoninergica"
+]
+},
+{
+"prova": 1,
+"q": "plaquetas 12 mil, anemia, confusa, esquizócitos, febre",
+"e": [
+"ptt",
+"shu-mat"
+]
+},
+{
+"prova": 1,
+"q": "falciforme com dor nas pernas e braços intensa desde ontem",
+"e": [
+"doenca-falciforme"
+]
+},
+{
+"prova": 1,
+"q": "bolhinhas em faixa no tórax do lado direito, ardendo",
+"e": [
+"herpes-zoster"
+]
+},
+{
+"prova": 1,
+"q": "coceira à noite, marido também coçando, bolinhas entre os dedos",
+"e": [
+"escabiose"
+]
+},
+{
+"prova": 1,
+"q": "corrimento branco tipo leite coalhado e coceira",
+"e": [
+"candidiase-vaginal"
+]
+},
+{
+"prova": 1,
+"q": "homem com corrimento uretral purulento e ardência ao urinar",
+"e": [
+"uretrite-gonococica"
+]
+},
+{
+"prova": 1,
+"q": "dor de garganta, febre, placas nas amígdalas",
+"e": [
+"faringo"
+]
+},
+{
+"prova": 1,
+"q": "criança 3 anos dor de ouvido e febre",
+"e": [
+"oma"
+]
+},
+{
+"prova": 1,
+"q": "moto x carro, PA 80x40, FC 140, barriga rígida, palido",
+"e": [
+"politrauma",
+"choque-hemorragico"
+]
+},
+{
+"prova": 1,
+"q": "dispineia subita, dor toraxica pleuritica, taquicardico, pos op de fratura de quadril",
+"e": [
+"tvp"
+]
+},
+{
+"prova": 1,
+"q": "dor no peito",
+"e": []
+},
+{
+"prova": 1,
+"q": "mal estar",
+"e": []
+},
+{
+"prova": 1,
+"q": "unha encravada há 1 semana",
+"e": []
+},
+{
+"prova": 1,
+"q": "dor de dente e inchaço na gengiva",
+"e": []
+},
+{
+"prova": 1,
+"q": "torção testicular: dor súbita no testículo, vômito, rapaz 15 anos",
+"e": []
+},
+{
+"prova": 1,
+"q": "bebê com vômito em jato e choro",
+"e": []
+},
+{
+"prova": 1,
+"q": "corpo estranho no olho após esmeril",
+"e": []
+},
+{
+"prova": 1,
+"q": "nega febre, nega dor, nega dispneia",
+"e": []
+},
+{
+"prova": 1,
+"q": "asdf qwer",
+"e": []
+},
+{
+"prova": 2,
+"q": "h 58a dor no peito em aperto ha 2h, vai pro braço E, suando frio, PA 100x60 FC 58, ecg supra DII DIII aVF",
+"e": [
+"iam"
+]
+},
+{
+"prova": 2,
+"q": "homem 66 has tabagista, queimação retroesternal em repouso 40min indo pra mandibula, ecg infra de st V4-V6, tropo positiva",
+"e": [
+"sca-sem-supra",
+"iam"
+]
+},
+{
+"prova": 2,
+"q": "masc 61a dor rasgando no peito q foi pras costas, PA 210x120 braço D e 160x90 no E, pulso diferente",
+"e": [
+"disseccao"
+]
+},
+{
+"prova": 2,
+"q": "sra 72 acordou com boca torta e braço D sem força, enrolando a lingua, PA 180x100 hgt 112",
+"e": [
+"avc"
+]
+},
+{
+"prova": 2,
+"q": "mulher 45 pior dor de cabeça da vida, começou de repente na academia, vomitou, nuca dura, afebril",
+"e": [
+"hemorragia-subaracnoidea",
+"avc-hemorragico"
+]
+},
+{
+"prova": 2,
+"q": "rapaz 19a febre 39,5 dor de cabeça forte, vomito em jato, nao encosta queixo no peito, manchas roxas nas pernas",
+"e": [
+"meningite"
+]
+},
+{
+"prova": 2,
+"q": "menino 14a dor começou na boca do estomago e desceu pra direita embaixo, sem fome, enjoo, tax 37,9, dor qdo solta a mao",
+"e": [
+"apendicite"
+]
+},
+{
+"prova": 2,
+"q": "fem 42 obesa dor embaixo da costela D dps de comer feijoada, ja 10h sem passar, febre 38,2, para de respirar qdo aperto",
+"e": [
+"colecistite"
+]
+},
+{
+"prova": 2,
+"q": "etilista 48a dor em faixa no andar de cima da barriga indo pras costas, vomitando mto, amilase 1200",
+"e": [
+"pancreatite"
+]
+},
+{
+"prova": 2,
+"q": "h 34 dor nas costas do lado esq q desce pro testiculo, nao acha posiçao, xixi cor de coca, sem febre",
+"e": [
+"ureterolitiase"
+]
+},
+{
+"prova": 2,
+"q": "mulher 29 calafrio febre 39 dor lombar D, ardencia pra urinar ha 3d, giordano +, FC 112",
+"e": [
+"pielonefrite"
+]
+},
+{
+"prova": 2,
+"q": "dm1 22a parou insulina, vomitando, dor barriga, respiraçao funda e rapida, halito de fruta, hgt 480",
+"e": [
+"cad-ehh"
+]
+},
+{
+"prova": 2,
+"q": "sr 70 usa glibenclamida, achado suando frio, nao fala coisa com coisa, hgt 32",
+"e": [
+"hipoglicemia"
+]
+},
+{
+"prova": 2,
+"q": "moça 24a cansaço e chiado no peito desde ontem, bombinha nao resolveu, fala frase curta, sat 91 FR 32",
+"e": [
+"asma"
+]
+},
+{
+"prova": 2,
+"q": "fumante 40 anos/maço, 68a, tosse c/ catarro mais amarelo e mais falta de ar q o normal, sibilos, sat 86",
+"e": [
+"dpoc"
+]
+},
+{
+"prova": 2,
+"q": "homem 50 febre 38,8 tosse catarro ferrugem ha 4 dias, pontada no lado D qdo respira, crepitos base D, sat 92",
+"e": [
+"pac"
+]
+},
+{
+"prova": 2,
+"q": "magrelo alto 21a pontada subita no torax E e falta de ar, mv abolido a esq, timpanico, sat 93",
+"e": [
+"pnx"
+]
+},
+{
+"prova": 2,
+"q": "sra 75 has, nao consegue deitar, espumando rosado, estertor ate apice, PA 220x130 sat 78 perna inchada",
+"e": [
+"icad",
+"crise_has",
+"insuficiencia-respiratoria-aguda"
+]
+},
+{
+"prova": 2,
+"q": "fem 30a coraçao disparou do nada sentada, FC 190 regular qrs estreito, PA 110x70, ja teve outras vezes",
+"e": [
+"tsv"
+]
+},
+{
+"prova": 2,
+"q": "idoso 74 palpitaçao desde ontem, pulso todo irregular FC 142, sem onda p, PA 130x80",
+"e": [
+"fa"
+]
+},
+{
+"prova": 2,
+"q": "sr 81 desmaiou 2x hj, FC 32, PA 80x50, ecg onda P nao conversa com qrs",
+"e": [
+"bradi",
+"sincope-vasovagal-ortostatica-cardiogenica"
+]
+},
+{
+"prova": 2,
+"q": "comeu camarao faz 20min, empolou inteiro, labio inchado, rouco, chiado, PA 70x40 FC 130",
+"e": [
+"anafilaxia"
+]
+},
+{
+"prova": 2,
+"q": "h 55 cirrotico vomitou sangue vivo 3x e fezes pretas fedidas, palido, PA 85x50 FC 125",
+"e": [
+"hda",
+"choque-hemorragico"
+]
+},
+{
+"prova": 2,
+"q": "sra 69 ja operada do utero, barriga estufada, nao solta gases nem evacua ha 3 dias, vomito c cheiro de fezes",
+"e": [
+"abdome-obstrutivo"
+]
+},
+{
+"prova": 2,
+"q": "homem 52 toma diclofenaco direto, dor subita feito facada no estomago, barriga dura igual tabua, FC 120",
+"e": [
+"abdome-perfurativo"
+]
+},
+{
+"prova": 2,
+"q": "mulher 27 menstruaçao atrasada 7sem, dor forte pé da barriga, desmaiou, branca, PA 70x40 FC 136, bhcg +",
+"e": [
+"abdome-hemorragico",
+"choque-hemorragico"
+]
+},
+{
+"prova": 2,
+"q": "fem 38 usa anticoncepcional, viagem 12h, panturrilha E inchada quente e dolorida, 4cm maior q a outra",
+"e": [
+"tvp"
+]
+},
+{
+"prova": 2,
+"q": "sr 60 perna D vermelha quente inchada subindo ha 3d, frieira entre os dedos, febre 38",
+"e": [
+"celulite",
+"celulite-guia"
+]
+},
+{
+"prova": 2,
+"q": "dm2 54a perna roxa c/ bolha escura, dor absurda, estala qdo aperta, piorou em horas, PA 80x40 FC 135",
+"e": [
+"fasceite"
+]
+},
+{
+"prova": 2,
+"q": "lavrador picado no pé por cobra ha 2h, inchou ate joelho, bolha, sangrando gengiva, sangue nao coagula",
+"e": [
+"acidente-botropico"
+]
+},
+{
+"prova": 2,
+"q": "roçando pasto cobra de chocalho picou, local quase sem nada, palpebra caindo, vista dupla, dor no corpo, urina escura",
+"e": [
+"acidente-crotalico"
+]
+},
+{
+"prova": 2,
+"q": "trabalhador rural passou veneno na lavoura, babando mto, suado, pupila puntiforme, vomito diarreia, FC 44",
+"e": [
+"organofosforado"
+]
+},
+{
+"prova": 2,
+"q": "febre alta 4d dor atras dos olhos, corpo moido, pintinhas vermelhas, plaqueta 78mil, agora dor barriga forte",
+"e": [
+"dengue"
+]
+},
+{
+"prova": 2,
+"q": "homem 36 limpou esgoto pos enchente, febre, dor na batata da perna, olho amarelo e vermelho, urinando pouco",
+"e": [
+"leptospirose"
+]
+},
+{
+"prova": 2,
+"q": "gestante 35sem PA 170x115 inchada, vendo estrelinha, se debateu toda 2min em casa, sonolenta agora",
+"e": [
+"eclampsia"
+]
+},
+{
+"prova": 2,
+"q": "puerpera parto normal ha 1h sangrando demais, encharcou 4 compressas, utero mole, PA 80x50 FC 130",
+"e": [
+"hpp",
+"choque-hemorragico"
+]
+},
+{
+"prova": 2,
+"q": "parou de beber faz 2 dias, tremendo todo, suando, vendo bicho na parede, FC 128 PA 170x100",
+"e": [
+"abstinencia-alcool",
+"delirium"
+]
+},
+{
+"prova": 2,
+"q": "jovem 26 achado no banheiro com seringa, FR 5, pupila pontinha de alfinete, nao acorda, sat 74",
+"e": [
+"intox-opioide"
+]
+},
+{
+"prova": 2,
+"q": "h 33 convulsionando ha 15 min sem parar, fez diazepam e voltou a se bater, mae diz q largou o gardenal",
+"e": [
+"estado-de-mal",
+"epilepsia"
+]
+},
+{
+"prova": 2,
+"q": "moça 31 dor latejando metade da cabeça, luz incomoda, enjoada, ve raio brilhando antes, todo mes tem",
+"e": [
+"enxaqueca"
+]
+},
+{
+"prova": 2,
+"q": "renal cronico faltou 2 sessoes da maquina, pernas bambas, FC 38, ecg onda T pontuda qrs largo",
+"e": [
+"hipercalemia",
+"hipercalemia-guia"
+]
+},
+{
+"prova": 2,
+"q": "pisou em prego enferrujado ha 10d, nao abre a boca, costas arqueando, espasmo com barulho, consciente",
+"e": [
+"tetano"
+]
+},
+{
+"prova": 2,
+"q": "joelho E inchado quente vermelho ha 2d, nao dobra nada, febre 38,9 calafrio, puncionei veio pus",
+"e": [
+"artrite-septica"
+]
+},
+{
+"prova": 2,
+"q": "sra 70 amarelona, febre com tremedeira e dor embaixo da costela D, usg coledoco 14mm, PA 85x50",
+"e": [
+"colangite"
+]
+},
+{
+"prova": 2,
+"q": "fem 40 acordou com metade do rosto parado, nao fecha olho nem enruga a testa, força nos braços ok",
+"e": [
+"paralisia-bell"
+]
+},
+{
+"prova": 2,
+"q": "sra 79 diabetica, só canseira e enjoo desde manha, nega dor no peito, suada, PA 95x60 FC 104, ecg supra V1-V4",
+"e": [
+"iam"
+]
+},
+{
+"prova": 2,
+"q": "vozinha 88a acamada, filha diz q ta variando desde ontem, sem febre, urina fedida e turva, PA 82x45 FC 118, lactato 4",
+"e": [
+"sepse",
+"sepse-guia",
+"delirium",
+"itu-complicada-associada-cateter"
+]
+},
+{
+"prova": 2,
+"q": "idoso 86 caiu em casa e ta confuso, nao come, sem tosse e afebril, FR 28 sat 89, crepito base E",
+"e": [
+"pac",
+"delirium"
+]
+},
+{
+"prova": 2,
+"q": "gestante 28sem dor em flanco D meio alta, enjoo, sem fome, tax 37,6, leuco 17mil, urina limpa, usg rim normal",
+"e": [
+"apendicite"
+]
+},
+{
+"prova": 2,
+"q": "idosa 80 arritmica nao toma anticoagulante, dor horrivel na barriga mas barriga mole na palpaçao, lactato 7",
+"e": [
+"abdome-vascular"
+]
+},
+{
+"prova": 2,
+"q": "hiv sem tratar cd4 60, tosse seca e cansaço piorando ha 3 sem, rx praticamente normal, sat 84 qdo anda",
+"e": [
+"pneumocistose"
+]
+},
+{
+"prova": 2,
+"q": "quimio ha 10 dias, só febre 38,4 em casa, nao acho foco nenhum, bem, leuco 400",
+"e": [
+"neutropenia"
+]
+},
+{
+"prova": 2,
+"q": "sr 71 ca prostata, dor nas costas ha 1 mes, hj pernas fracas e nao consegue fazer xixi, dormente do umbigo pra baixo",
+"e": [
+"sindrome-compressao-medular-aguda"
+]
+},
+{
+"prova": 2,
+"q": "dm2 usa dapagliflozina, vomitando e ofegante, hgt só 190, ph 7,10 bic 8, cetona alta",
+"e": [
+"cad-ehh",
+"acidose-metabolica"
+]
+},
+{
+"prova": 2,
+"q": "sra 77 inverno largou puran, sonolenta, tax 33,8, FC 42, inchada sem cacifo, sodio 121",
+"e": [
+"coma-mixedematoso"
+]
+},
+{
+"prova": 2,
+"q": "soropositivo sem remedio, dor cabeça 2 sem, hj braço E fraco e convulsao, tc varias lesoes com anel",
+"e": [
+"neurotoxoplasmose"
+]
+},
+{
+"prova": 2,
+"q": "lupica prednisona 60mg, incomodo leve na barriga, sem defesa, afebril, FC 115, rx ar embaixo do diafragma",
+"e": [
+"abdome-perfurativo"
+]
+},
+{
+"prova": 2,
+"q": "usuario droga na veia, febre vai e volta 3 sem, agora mao D fraca de repente, sopro novo, risquinho preto na unha",
+"e": [
+"endocardite"
+]
+},
+{
+"prova": 2,
+"q": "usava prednisona ha 2 anos parou sozinha semana passada, vomito, fraqueza, PA 70x40 nao sobe com soro, hgt 58",
+"e": [
+"crise-adrenal-aguda",
+"addison"
+]
+},
+{
+"prova": 2,
+"q": "h 67 has, tudo rodando, vomitando, nao para em pé nem sentado, cambaleia, voz estranha, tc cranio normal",
+"e": [
+"avc"
+]
+},
+{
+"prova": 2,
+"q": "queimação q sobe pra garganta dps do jantar, pior deitado, gosto azedo na boca, meses",
+"e": [
+"drge"
+]
+},
+{
+"prova": 2,
+"q": "mulher 46 ganhou 8kg, frio direto, intestino preso, cabelo caindo, pele seca, desanimada, FC 56",
+"e": [
+"hipotireoidismo"
+]
+},
+{
+"prova": 2,
+"q": "fem 33 emagrecendo comendo bem, tremedeira nas maos, calor, olho saltado, pescoço grosso, FC 110",
+"e": [
+"hipertireoidismo"
+]
+},
+{
+"prova": 2,
+"q": "coceira q piora de noite, entre os dedos e na cintura, marido e filho tb coçando",
+"e": [
+"escabiose"
+]
+},
+{
+"prova": 2,
+"q": "mancha esbranquiçada no braço q nao sente quente nem agulha, ha 1 ano, nao coça",
+"e": [
+"hanseniase"
+]
+},
+{
+"prova": 2,
+"q": "costureira 50a mao D formigando de madrugada, polegar indicador e medio, sacode e melhora, derruba copo",
+"e": [
+"sindrome-tunel-carpo"
+]
+},
+{
+"prova": 2,
+"q": "tosse ha 2 meses, suor de noite molhando lençol, perdeu 9kg, escarro com risco de sangue, esteve preso",
+"e": [
+"tuberculose-pulmonar"
+]
+},
+{
+"prova": 2,
+"q": "sra 73 ombros e quadril travados de manha mais de 1h, nao levanta braço pra pentear, vhs 85",
+"e": [
+"polimialgia-reumatica"
+]
+},
+{
+"prova": 2,
+"q": "agonia nas pernas qdo deita, precisa levantar e andar pra aliviar, atrapalha dormir, ferritina 18",
+"e": [
+"sindrome-das-pernas-inquietas"
+]
+},
+{
+"prova": 2,
+"q": "corrimento acinzentado cheiro de peixe podre pior dps da relaçao, sem coceira",
+"e": [
+"vaginose-bacteriana"
+]
+},
+{
+"prova": 2,
+"q": "3 meses sem vontade de nada, chora facil, acorda 4h da manha, perdeu apetite, se sente inutil",
+"e": [
+"transtorno-depressivo-maior"
+]
+},
+{
+"prova": 2,
+"q": "dor no calcanhar ao primeiro passo da manha, melhora andando, fica mto em pé no trabalho",
+"e": [
+"fasceite-plantar"
+]
+},
+{
+"prova": 2,
+"q": "menino 13a dor subita forte no saco E ha 3h, vomitou, testiculo subido e atravessado, sem febre nem ardencia",
+"e": []
+},
+{
+"prova": 2,
+"q": "sra 65 olho D vermelho dor fortissima, ve arco iris na luz, pupila media parada, olho duro, vomitando",
+"e": []
+},
+{
+"prova": 2,
+"q": "criança 5a picada na mao mexendo em entulho, bicho de ferrao no rabo, dor forte, vomitos, suando, FC 160",
+"e": []
+},
+{
+"prova": 2,
+"q": "caiu panela de agua fervendo no braço e torax, bolhas e pele descolando, dor intensa",
+"e": []
+},
+{
+"prova": 2,
+"q": "caiu jogando bola de braço aberto, ombro D quadrado, nao consegue mexer, segurando o braço",
+"e": []
+},
+{
+"prova": 2,
+"q": "criança 4a febrinha e bolinhas pelo corpo, umas com agua outras com casquinha, coça, colega da creche igual",
+"e": []
+},
+{
+"prova": 2,
+"q": "familia inteira com dor de cabeça e tontura dps de dormir com churrasqueira acesa no quarto fechado, sat 99",
+"e": []
+},
+{
+"prova": 2,
+"q": "miope 58a vendo flash e mosquinha no olho E, agora cortina preta descendo, sem dor",
+"e": []
+},
+{
+"prova": 2,
+"q": "bebe 4m coriza ha 3d, agora chiado, afundando costela, mama pouco, FR 68 sat 90",
+"e": []
+},
+{
+"prova": 2,
+"q": "h 28 penis duro e doendo ha 6h sem vontade, tomou remedio pra ereçao injetavel",
+"e": []
+},
+{
+"prova": 2,
+"q": "pct refere mal estar desde ontem, ssvv normais",
+"e": []
+},
+{
+"prova": 2,
+"q": "dor na barriga as vezes, nao sabe explicar direito",
+"e": []
+},
+{
+"prova": 2,
+"q": "tontura hj cedo, ja passou, PA 120x80",
+"e": []
+},
+{
+"prova": 2,
+"q": "mae trouxe pq a criança ta estranha, diz ela",
+"e": []
+},
+{
+"prova": 2,
+"q": "fraqueza no corpo faz uns dias, exame fisico nada digno de nota",
+"e": []
+},
+{
+"prova": 2,
+"q": "veio trocar receita e fala q sente umas coisas",
+"e": []
+},
+{
+"prova": 2,
+"q": "febre em casa nao medida, sem outros sintomas, tax 36,5",
+"e": []
+},
+{
+"prova": 2,
+"q": "idosa nao ta bem segundo o cuidador, nao sabe informar mais nada",
+"e": []
+},
+{
+"prova": 3,
+"q": "hm 58a tabagista, peso no peito q desce pro braço esq faz 1h, suando frio, vomitou 1x, pa 150x90 fc 98",
+"e": [
+"iam",
+"sca-sem-supra"
+]
+},
+{
+"prova": 3,
+"q": "dor no peito indo e voltando desde ontem, agora vem ate parado, ecg sem supra, tropo subiu um pouco, 66a, dislipidemico",
+"e": [
+"sca-sem-supra",
+"iam"
+]
+},
+{
+"prova": 3,
+"q": "dor rasgando nas costas de repente, pa 210x120 num braço e 160 no outro, pálido, hipertenso q nao toma remedio",
+"e": [
+"disseccao"
+]
+},
+{
+"prova": 3,
+"q": "menino 9a moreninho desde pequeno interna por dor nos ossos, hj perna e costas doendo sem alivio, olho amarelado, descorado, sem febre",
+"e": [
+"doenca-falciforme"
+]
+},
+{
+"prova": 3,
+"q": "acordou com a boca troncha e o braço direito esquecido, fala enrolada, 71a, glicemia 132",
+"e": [
+"avc",
+"avc-hemorragico"
+]
+},
+{
+"prova": 3,
+"q": "tava capinando e deu uma pancada na cabeça por dentro, vomitou, desmaiou rapido, nuca dura, sem febre",
+"e": [
+"hemorragia-subaracnoidea",
+"avc-hemorragico"
+]
+},
+{
+"prova": 3,
+"q": "rapaz 22a dor no pé da barriga lado direito, começou no umbigo ontem, sem fome, enjoado, tax 37,9",
+"e": [
+"apendicite"
+]
+},
+{
+"prova": 3,
+"q": "mulher 44 gordinha, dor debaixo da costela direita depois da buchada, ja faz 14h e nao passa, febre 38,3, trava a respiração qd aperto",
+"e": [
+"colecistite"
+]
+},
+{
+"prova": 3,
+"q": "olho amarelo, calafrio de bater queixo, dor no figado, urina cor de coca cola, pa 90x60, confusa, ja tinha pedra",
+"e": [
+"colangite",
+"sepse",
+"sepse-guia"
+]
+},
+{
+"prova": 3,
+"q": "bebeu cachaça 4 dias, dor na boca do estomago que atravessa pras costas, vomitando mt, amilase 1200",
+"e": [
+"pancreatite"
+]
+},
+{
+"prova": 3,
+"q": "barriga inchada feito tambor, nao obra nem solta gases ha 3 dias, vomito fedendo a fezes, ja operou da barriga",
+"e": [
+"abdome-obstrutivo"
+]
+},
+{
+"prova": 3,
+"q": "dor de barriga subita dura feito tabua, usa diclofenaco direto pra coluna, rx com ar debaixo do diafragma",
+"e": [
+"abdome-perfurativo",
+"doenca-ulcerosa-peptica"
+]
+},
+{
+"prova": 3,
+"q": "se contorcendo de dor no vazio esquerdo q desce pra virilha, nao acha posição, urina com sangue, vomitou",
+"e": [
+"ureterolitiase"
+]
+},
+{
+"prova": 3,
+"q": "febre 39 com tremedeira, ardor pra urinar tem 5 dias, agora dor nas cadeiras do lado dir, giordano +",
+"e": [
+"pielonefrite"
+]
+},
+{
+"prova": 3,
+"q": "vomitou sangue vivo 3 vezes, cachaceiro antigo, barriga dagua, aranhas no peito, pa 85x50 fc 130",
+"e": [
+"hda",
+"choque-hemorragico",
+"cirrose-hepatica-compensada"
+]
+},
+{
+"prova": 3,
+"q": "idosa 79 saiu muito sangue vermelho no vaso, sem dor nenhuma, tonta, pa 100x60, nunca fez colono",
+"e": [
+"hdb"
+]
+},
+{
+"prova": 3,
+"q": "crise de cansaço desde a madrugada, peito chiando, 19 anos, desde menina tem isso, bombinha nao resolveu, sat 91",
+"e": [
+"asma"
+]
+},
+{
+"prova": 3,
+"q": "fumou 40 anos, piorou da falta de ar, catarro ficou verde, chiado, tórax em barril, satO2 84 aa",
+"e": [
+"dpoc",
+"insuficiencia-respiratoria-aguda"
+]
+},
+{
+"prova": 3,
+"q": "tosse com catarro ferrugem, febre 39,2, pontada do lado esq qdo respira, estertor na base esquerda, fr 28",
+"e": [
+"pac"
+]
+},
+{
+"prova": 3,
+"q": "rapaz alto e magro, dor súbita no peito dir e cansaço, murmurio abolido desse lado, percussao parece tambor",
+"e": [
+"pnx"
+]
+},
+{
+"prova": 3,
+"q": "nao consegue deitar, acorda sufocado, perna inchada, espuma rosa pela boca, crepita ate o meio dos dois pulmoes, pa 200x110",
+"e": [
+"icad",
+"icfer",
+"icfep",
+"crise_has",
+"insuficiencia-respiratoria-aguda"
+]
+},
+{
+"prova": 3,
+"q": "coração disparou do nada, fc 190 regular qrs estreito, 31 anos, pescoço pulando",
+"e": [
+"tsv"
+]
+},
+{
+"prova": 3,
+"q": "batedeira desde ontem, pulso todo descompassado, fc 142, 70a, ecg sem onda p",
+"e": [
+"fa"
+]
+},
+{
+"prova": 3,
+"q": "seu zé 82a desmaiou na feira, pulso 32, pa 90x50, ta lerdo e gelado",
+"e": [
+"bradi",
+"sincope-vasovagal-ortostatica-cardiogenica"
+]
+},
+{
+"prova": 3,
+"q": "ecg qrs largo fc 180 regular, infartou ano passado, suando, pa 80x40",
+"e": [
+"tv"
+]
+},
+{
+"prova": 3,
+"q": "menina 14a mijando mt, bebendo agua demais, emagreceu, agora vomita e respira fundo rapido, halito de fruta, hgt HI",
+"e": [
+"cad-pediatria",
+"cad-ehh",
+"dm1"
+]
+},
+{
+"prova": 3,
+"q": "tomou insulina e nao almoçou, encontrada suada, falando besteira, tremendo, hgt 38",
+"e": [
+"hipoglicemia"
+]
+},
+{
+"prova": 3,
+"q": "febre alta, dor de cabeça forte, nao encosta o queixo no peito, manchas roxas na perna que surgiram hj, 17a",
+"e": [
+"meningite",
+"sepse",
+"sepse-guia"
+]
+},
+{
+"prova": 3,
+"q": "ta se batendo ha 20 min sem parar, deu diazepam 2x e nao voltou entre uma e outra",
+"e": [
+"estado-de-mal"
+]
+},
+{
+"prova": 3,
+"q": "comeu camarão, empolou todo, beiço inchado, garganta fechando, pa 80x40",
+"e": [
+"anafilaxia"
+]
+},
+{
+"prova": 3,
+"q": "febre 5 dias, dor atras dos olho, corpo moído, hj baixou a febre mas dor na barriga sem parar e plaqueta 42mil",
+"e": [
+"dengue"
+]
+},
+{
+"prova": 3,
+"q": "febre e as junta tudo inchada, nao consigo nem fechar a mao, ficou empolado, meu vizinho ta igual",
+"e": [
+"chikungunya-zika"
+]
+},
+{
+"prova": 3,
+"q": "limpou fossa depois da enchente, febre, batata da perna doendo demais, olho amarelo alaranjado, urinando pouco",
+"e": [
+"leptospirose"
+]
+},
+{
+"prova": 3,
+"q": "cobra picou no pé na roça ha 2h, inchou ate o joelho, sangrando a gengiva, bolha no lugar",
+"e": [
+"acidente-botropico",
+"acidente-laquetico"
+]
+},
+{
+"prova": 3,
+"q": "mordido de cobra q balança o rabo, palpebra caindo, vista turva, dor nos musculo, urina escura",
+"e": [
+"acidente-crotalico"
+]
+},
+{
+"prova": 3,
+"q": "agricultor aplicou veneno na plantação, babando, suando, pupila miudinha, todo borrado, fc 45, peito cheio de secreção",
+"e": [
+"organofosforado"
+]
+},
+{
+"prova": 3,
+"q": "amigo largou na porta, respirando 6x por min, pupila de alfinete, marca de agulha no braço, nao acorda",
+"e": [
+"intox-opioide"
+]
+},
+{
+"prova": 3,
+"q": "adolescente engoliu 30 comp de remedio pra febre ontem apos briga, agora enjoada, tgo 2300",
+"e": [
+"intox-paracetamol",
+"insuficiencia-hepatica-aguda-grave",
+"risco-suicidio"
+]
+},
+{
+"prova": 3,
+"q": "parou de beber faz 2 dias, tremendo muito, vendo bicho na parede, suado, fc 128, pa 170x100",
+"e": [
+"abstinencia-alcool",
+"delirium"
+]
+},
+{
+"prova": 3,
+"q": "gravida 35 sem, pa 170x110, escotoma, dor de cabeça, acabou de ter ataque se debatendo",
+"e": [
+"eclampsia"
+]
+},
+{
+"prova": 3,
+"q": "pariu ha 1h em casa, sangrando sem parar, lençol encharcado, barriga mole em cima, pa 80x50",
+"e": [
+"hpp",
+"choque-hemorragico"
+]
+},
+{
+"prova": 3,
+"q": "perna esquerda inchou, panturrilha dura e quente, viajou 2 dias de onibus pra são paulo, sem febre",
+"e": [
+"tvp"
+]
+},
+{
+"prova": 3,
+"q": "perna vermelha quente espalhando desde a frieira, íngua na virilha, febre 38,5, 52a",
+"e": [
+"celulite",
+"celulite-guia"
+]
+},
+{
+"prova": 3,
+"q": "furou o pé no prego, 3 dias dps coxa preta com bolha, dor desproporcional, estala qd aperta, pa 80x40",
+"e": [
+"fasceite",
+"sepse",
+"sepse-guia"
+]
+},
+{
+"prova": 3,
+"q": "joelho dir inchado pelando, nao deixa nem encostar, febre 38,9, fez infiltração semana passada",
+"e": [
+"artrite-septica"
+]
+},
+{
+"prova": 3,
+"q": "dedao do pé amanheceu vermelho inchado, nao aguento nem o lençol, bebi cerveja e churrasco ontem",
+"e": [
+"gota"
+]
+},
+{
+"prova": 3,
+"q": "moto x carro, perna torta com osso aparecendo, sangue, pulso do pé presente",
+"e": [
+"fratura-exposta",
+"politrauma"
+]
+},
+{
+"prova": 3,
+"q": "pisou em espinho faz 10 dias, nao abre a boca, costas arqueando, espasmo com barulho, ta consciente",
+"e": [
+"tetano"
+]
+},
+{
+"prova": 3,
+"q": "fraqueza começou nos pes e ta subindo, teve caganeira ha 2 semanas, reflexo sumiu, sem febre",
+"e": [
+"sindrome-guillain-barre"
+]
+},
+{
+"prova": 3,
+"q": "dializa e faltou 2 sessoes, pernas fracas, ecg com onda t pontuda, fc 48",
+"e": [
+"hipercalemia",
+"hipercalemia-guia",
+"dialise",
+"drc"
+]
+},
+{
+"prova": 3,
+"q": "sangue descendo do nariz ha 40 min, engolindo coagulo, pa 180x100, usa aas",
+"e": [
+"epistaxe"
+]
+},
+{
+"prova": 3,
+"q": "dor no peito que melhora sentado pra frente, piora deitado, teve gripe antes, 26a, barulho de couro na ausculta",
+"e": [
+"pericardite-aguda-recorrente",
+"miocardite-aguda"
+]
+},
+{
+"prova": 3,
+"q": "caganeira aguada 10x hoje e vomito, boca seca, comeu maionese na festa, varios da familia igual",
+"e": [
+"diarreia"
+]
+},
+{
+"prova": 3,
+"q": "levanta da cama e tudo roda, dura segundinhos, só virando pro lado direito, enjoo, sem zumbido",
+"e": [
+"vertigem",
+"neurite-vestibular-aguda"
+]
+},
+{
+"prova": 3,
+"q": "puxou peso, travou as costas em baixo, dor desce ate o pé esquerdo, sem febre, urina normal",
+"e": [
+"lombalgia"
+]
+},
+{
+"prova": 3,
+"q": "vovó 86a diabetica, nega dor no peito, so um fastio, fraqueza e suor frio desde cedo, pa 95x60",
+"e": [
+"iam",
+"sca-sem-supra"
+]
+},
+{
+"prova": 3,
+"q": "idosa 84 acamada ficou abestalhada de ontem pra ca, xinga a filha, dorme de dia, nega ardor, urina fedendo, tax 36,2",
+"e": [
+"sindrome-psicotica-mista",
+"itu-complicada-associada-cateter",
+"sepse-guia"
+]
+},
+{
+"prova": 3,
+"q": "gestante 28 sem dor alta no flanco direito, vomito, sem fome, barriga dolorida, leuco 17mil, ultrassom sem pedra, urina limpa",
+"e": [
+"apendicite"
+]
+},
+{
+"prova": 3,
+"q": "hiv sem tratar, cansaço aos esforços piorando faz 3 sem, tosse seca, pulmao limpo na ausculta, sat cai qd anda",
+"e": [
+"pneumocistose",
+"hiv-tarv"
+]
+},
+{
+"prova": 3,
+"q": "hiv cd4 40, dor de cabeça ha 15 dias, vomitando, nega rigidez no pescoço, vista dupla, febrinha",
+"e": [
+"meningite-viral-criptococica",
+"meningite",
+"neurotoxoplasmose"
+]
+},
+{
+"prova": 3,
+"q": "fez quimio faz 10 dias, so diz que ta mole, tax 38,1, sem tosse sem disuria, pa 100x60",
+"e": [
+"neutropenia",
+"sepse",
+"sepse-guia"
+]
+},
+{
+"prova": 3,
+"q": "idoso 78 marevan, bateu a cabeça mes passado, dor de cabeça e agora lado esq fraco de repente, nega trauma hj, vomito",
+"e": [
+"avc-hemorragico",
+"avc"
+]
+},
+{
+"prova": 3,
+"q": "dm velho, ferida no dedão ha 1 mes que nao doi nada, saindo pus fedido, dedo preto, hgt 380",
+"e": [
+"pe-diabetico",
+"osteomielite-aguda-cronica"
+]
+},
+{
+"prova": 3,
+"q": "idoso 75a dor de barriga terrivel mas barriga mole no exame, tem arritmia no coração, fezes com sangue, lactato 6",
+"e": [
+"abdome-vascular"
+]
+},
+{
+"prova": 3,
+"q": "menino 5a, bolinhas roxas nas pernas e bumbum, dor na barriga e tornozelo inchado, plaqueta normal, brincando",
+"e": [
+"vasculite-iga"
+]
+},
+{
+"prova": 3,
+"q": "menino 7 anos rosto inchado de manha, xixi cor de coca, teve ferida de pele mes passado, pa 140x90",
+"e": [
+"nefritica-pos-estreptococica"
+]
+},
+{
+"prova": 3,
+"q": "tomava prednisona 40 ha meses e parou sozinha, vomitando, mole, pa 70x40 nao sobe com soro, na 126",
+"e": [
+"crise-adrenal-aguda",
+"addison"
+]
+},
+{
+"prova": 3,
+"q": "nega dor no peito mas falta ar, cancer de mama tratando, veia do pescoço alta, bulhas abafadas, pa 85x60",
+"e": [
+"derrame-pericardico-tamponamento-cardiaco"
+]
+},
+{
+"prova": 3,
+"q": "tem historia de enxaqueca, mas essa dor é diferente, 10 dias dps do parto, piorando, crise convulsiva e braço fraco",
+"e": [
+"trombose-venosa-cerebral"
+]
+},
+{
+"prova": 3,
+"q": "ansiosa conhecida, dizem q é nervoso, mas tax 39,8, fc 160, olho saltado, diarreia, agitada, papo grande",
+"e": [
+"crise-tireotoxica"
+]
+},
+{
+"prova": 3,
+"q": "idoso com ca de prostata, dor nas costas ha semanas, hj perna bamba e nao consegue urinar, dormente da cintura pra baixo",
+"e": [
+"sindrome-compressao-medular-aguda"
+]
+},
+{
+"prova": 3,
+"q": "idoso asilo tosse pouco, sem febre, engasga com sopa, fr 30, confuso, roncos na base direita",
+"e": [
+"pneumonia-aspirativa",
+"pac",
+"sepse",
+"sepse-guia"
+]
+},
+{
+"prova": 3,
+"q": "duas coisa: perna doendo do lado e bolhinhas em faixa no peito só do lado direito, queima ha 3 dias, 68a",
+"e": [
+"herpes-zoster"
+]
+},
+{
+"prova": 3,
+"q": "esquizofrenico, trocou haldol dose maior, duro feito pau, febre 40, suando, cpk 9000, nega usar droga",
+"e": [
+"sindrome-neuroleptica-maligna",
+"rabdomiolise-com-risco-renal"
+]
+},
+{
+"prova": 3,
+"q": "achavam bebedeira mas nem bebeu mt, alcoolista desnutrido, olho tremendo, anda de perna aberta, esquecido",
+"e": [
+"encefalopatia-wernicke"
+]
+},
+{
+"prova": 3,
+"q": "cansaço, engordou 8kg, cabelo caindo, prisao de ventre, pele seca, frio ate no calor do sertão",
+"e": [
+"hipotireoidismo"
+]
+},
+{
+"prova": 3,
+"q": "cansada e palida, menstruaçao vem demais, vontade de comer barro, unha quebrando",
+"e": [
+"anemia-ferropriva",
+"sangramento-uterino"
+]
+},
+{
+"prova": 3,
+"q": "azia subindo pra garganta quando deito, gosto amargo na boca, pior com café e cuscuz de noite",
+"e": [
+"drge"
+]
+},
+{
+"prova": 3,
+"q": "coceira danada de noite, entre os dedos e no umbigo, em casa ta todo mundo se coçando",
+"e": [
+"escabiose"
+]
+},
+{
+"prova": 3,
+"q": "mancha clara na pele do braço q nao sente quente nem frio, pelo caiu ali, mão ficando fraca",
+"e": [
+"hanseniase"
+]
+},
+{
+"prova": 3,
+"q": "tosse ha 2 meses, perdendo peso, suor de madrugada, irmão preso teve igual, catarro com risco de sangue",
+"e": [
+"tuberculose-pulmonar",
+"hemoptise",
+"tosse-cronica"
+]
+},
+{
+"prova": 3,
+"q": "junta das mãos inchada, trava de manha mais de 1h, os dois lados, 6 meses, mulher 45a",
+"e": [
+"artrite-reumatoide"
+]
+},
+{
+"prova": 3,
+"q": "mão dormente à noite, polegar e dois dedos seguintes, sacode e melhora, costureira",
+"e": [
+"sindrome-tunel-carpo"
+]
+},
+{
+"prova": 3,
+"q": "seu antonio 72, jato fraco, levanta 5 vezes de noite, fica pingando, psa ok",
+"e": [
+"hpb"
+]
+},
+{
+"prova": 3,
+"q": "corrimento branco tipo coalhada, coça que so, sem cheiro, tomou antibiotico semana passada",
+"e": [
+"candidiase-vaginal"
+]
+},
+{
+"prova": 3,
+"q": "fisgada no calcanhar qdo piso no chao de manhã, alivia dps de andar um pouco, trabalha em pé",
+"e": [
+"fasceite-plantar"
+]
+},
+{
+"prova": 3,
+"q": "mão treme parada tipo contando dinheiro, anda arrastando o pé, letra miudinha, ficou lento, 69a",
+"e": [
+"doenca-parkinson"
+]
+},
+{
+"prova": 3,
+"q": "sem animo pra nada ha 2 meses, chora, nao dorme, perdeu gosto pelas coisas, se acha um peso",
+"e": [
+"transtorno-depressivo-maior"
+]
+},
+{
+"prova": 3,
+"q": "menstrua de 3 em 3 meses, pelo no queixo, espinha, acima do peso, 23a querendo engravidar",
+"e": [
+"sop"
+]
+},
+{
+"prova": 3,
+"q": "ronca alto, esposa diz q para de respirar, cochila no volante, pescoço grosso, pa dificil de baixar",
+"e": [
+"sindrome-apneia-obstrutiva-sono"
+]
+},
+{
+"prova": 3,
+"q": "moça 27 anos usa anticoncepcional, falta de ar do nada, dor quando puxa o ar, fc 124 sat 90, pulmao limpo",
+"e": [
+"tvp"
+]
+},
+{
+"prova": 3,
+"q": "menino 13a dor súbita num ovo só, bem alto e duro, vomitou, começou dormindo ha 3h",
+"e": []
+},
+{
+"prova": 3,
+"q": "olho direito vermelho doendo demais, vê arco em volta da lampada, pupila parada, vomitando, 63a, visao embaçada",
+"e": []
+},
+{
+"prova": 3,
+"q": "lacrau ferrou o dedo do menino de 4 anos, vomitando muito, suando, babando, fc 160",
+"e": []
+},
+{
+"prova": 3,
+"q": "panela de agua fervendo virou no braço e barriga, bolha estourada, pele esbranquiçada, criança 3a",
+"e": []
+},
+{
+"prova": 3,
+"q": "caiu jogando bola, ombro ficou quadrado, braço nao desce, dor forte, formiga do lado do braço",
+"e": []
+},
+{
+"prova": 3,
+"q": "bebe 4 meses nariz escorrendo, agora chiando pela 1a vez, puxando costela, mamando pouco, sat 92",
+"e": []
+},
+{
+"prova": 3,
+"q": "criança febre e bolinhas de agua no corpo, umas secando casca outras novas, coça, colega da creche igual",
+"e": []
+},
+{
+"prova": 3,
+"q": "caminho vermelho torto andando na sola do pé, coça mt, foi na praia semana passada",
+"e": []
+},
+{
+"prova": 3,
+"q": "vista esquerda com uma cortina preta descendo, antes via mosquinha e relampago, nao doi",
+"e": []
+},
+{
+"prova": 3,
+"q": "to me sentindo mal desde ontem, uma coisa ruim no corpo",
+"e": []
+},
+{
+"prova": 3,
+"q": "dona maria veio pq ta com fraqueza e tontura, pa 120x80",
+"e": []
+},
+{
+"prova": 3,
+"q": "dor no corpo e moleza tem uns dias, sem mais nada",
+"e": []
+},
+{
+"prova": 3,
+"q": "gastura e fastio, nao sabe explicar direito, sinais vitais normais",
+"e": []
+},
+{
+"prova": 3,
+"q": "minha mae nao ta bem, ta quietinha, nao quer comer",
+"e": []
+},
+{
+"prova": 3,
+"q": "dor de barriga q vai e volta faz tempo, hj sem dor",
+"e": []
+},
+{
+"prova": 3,
+"q": "agonia no peito as vezes, passa sozinho, 40 anos",
+"e": []
+},
+{
+"prova": 3,
+"q": "febre desde ontem, sem outra queixa, bom estado geral",
+"e": []
+},
+{
+"prova": 3,
+"q": "dor de cabeça hoje cedo, tomou dipirona, veio ver o que é",
+"e": []
+},
+{
+"prova": 3,
+"q": "cansaço, durmo mal e ando esquecido das coisas",
+"e": []
+}
+]

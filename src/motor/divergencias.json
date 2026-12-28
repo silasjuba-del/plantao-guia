@@ -1,0 +1,18 @@
+{
+  "coma-mixedematoso": {
+    "texto": "A linha oral manda 300 a 500 mcg POR DIA. Nas fontes lidas, essa quantidade é ataque único; depois são cerca de 200 mcg por dia por 3 dias e então 1,7 mcg/kg/dia.",
+    "fonte": "Série de casos com levotiroxina oral no mixedema, PMC12747803; UCSF Hospital Handbook"
+  },
+  "acidente-laquetico": {
+    "texto": "Diarreia e sudorese são sinais vagais. No protocolo do Ministério, sinal vagal já é grave: 20 frascos, não 10.",
+    "fonte": "PCDT dos Acidentes Ofídicos, resumido, Ministério da Saúde, 2025"
+  },
+  "intox-benzodiazepinico": {
+    "texto": "O tratamento é suporte. Flumazenil não é rotina e pode causar convulsão em dependente, epiléptico ou com tricíclico.",
+    "fonte": "Manual MSD para profissionais e StatPearls, Benzodiazepine Toxicity"
+  },
+  "crise-adrenal-aguda": {
+    "texto": "Duas linhas se chocam. A manutenção da fonte é hidrocortisona 200 mg em 24 horas, contínua ou 50 mg de 6 em 6 horas, e não 100 mg de 6 em 6 a 8 em 8 horas.",
+    "fonte": "Society for Endocrinology, Adrenal crisis, já citada na ficha"
+  }
+}

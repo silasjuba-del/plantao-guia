@@ -5,9 +5,9 @@ import { useRef, useState } from "react";
 import { usePrefs } from "@/lib/prefs";
 
 const item =
-  "flex min-h-14 flex-col items-center justify-center gap-0.5 px-0.5 text-[11px] leading-tight font-semibold text-muted";
+  "flex min-h-14 flex-col items-center justify-center gap-0.5 px-0 text-[0.62rem] leading-tight font-bold text-muted";
 const itemAtivo =
-  "flex min-h-14 flex-col items-center justify-center gap-0.5 px-0.5 text-[11px] leading-tight font-semibold text-primary";
+  "flex min-h-14 flex-col items-center justify-center gap-0.5 px-0 text-[0.62rem] leading-tight font-bold text-primary";
 
 export function Shell({ children }: { children: ReactNode }) {
   const [ajustes, setAjustes] = useState(false);
@@ -26,7 +26,7 @@ export function Shell({ children }: { children: ReactNode }) {
   return (
     <>
       {children}
-      <nav className="fixed inset-x-0 bottom-0 z-30 border-t border-line/80 bg-bg/80 backdrop-blur-xl">
+      <nav className="fixed inset-x-0 bottom-0 z-30 border-t-2 border-line bg-bg">
         <div className="mx-auto grid w-full max-w-3xl grid-cols-7">
           <Link to="/" activeOptions={{ exact: true }} className={item} activeProps={{ className: itemAtivo }}>
             <Stethoscope className="size-5" aria-hidden="true" />

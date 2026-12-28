@@ -1,18 +1,25 @@
-import { useEffect, useMemo, useState, type ReactNode } from "react";
-import {
-  ArrowLeft,
-  BookOpen,
-  Copy,
-  Search,
-  Star,
-  TriangleAlert,
-} from "lucide-react";
-import { ESPECIALIDADES, LOTE_LABEL, fichas, type Ficha, type Receita } from "@/data/catalog";
+import { useDeferredValue, useEffect, useMemo, useRef, useState } from "react";
+import { X } from "lucide-react";
+import { ESPECIALIDADES, fichas, type Ficha, type Receita } from "@/data/catalog";
+import { FichaView, proximaLetra, rotulo } from "@/components/ficha-view";
+import { Hipoteses } from "@/components/investigar";
 import { usePrefs } from "@/lib/prefs";
+import { buscarNome, criarMotor } from "@/motor/motor";
 
 const FAV_KEY = "plantao-favs";
+const investigar = criarMotor(fichas);
 
-type Filtro = "novas" | "todas" | string;
+/** Queixas de porta: um toque começa a frase. */
+const QUEIXAS = [
+  "dor no peito",
+  "falta de ar",
+  "dor na barriga",
+  "febre",
+  "dor de cabeça",
+  "convulsão",
+  "rebaixado",
+  "trauma",
+];
 
 function loadFavs(): string[] {
   try {
@@ -24,22 +31,49 @@ function loadFavs(): string[] {
   }
 }
 
-export function Plantao({ abrirId = null }: { abrirId?: string | null }) {
+export function Plantao({
+  aberta,
+  onAbrir,
+  onFechar,
+}: {
+  aberta: string | null;
+  onAbrir: (id: string) => void;
+  onFechar: () => void;
+}) {
   const [q, setQ] = useState("");
-  const [filtro, setFiltro] = useState<Filtro>("novas");
+  const [marcados, setMarcados] = useState<Record<string, boolean>>({});
   const [especialidade, setEspecialidade] = useState("");
-  const [aberta, setAberta] = useState<string | null>(abrirId);
+  const [quantas, setQuantas] = useState(30);
   const [favs, setFavs] = useState<string[]>([]);
   const [copiado, setCopiado] = useState<string | null>(null);
   const { prefs, setFonte } = usePrefs();
+  const rolagem = useRef(0);
+  const alvo = useRef<string | null>(null);
 
   useEffect(() => {
     setFavs(loadFavs());
   }, []);
 
+  // Abre a ficha na parte pedida e, ao voltar, devolve a lista onde estava.
   useEffect(() => {
-    if (abrirId) setAberta(abrirId);
-  }, [abrirId]);
+    if (aberta) {
+      const parte = alvo.current && document.getElementById(alvo.current);
+      if (parte) parte.scrollIntoView();
+      else window.scrollTo(0, 0);
+    } else window.scrollTo(0, rolagem.current);
+    alvo.current = null;
+  }, [aberta]);
+
+  const texto = useDeferredValue(q);
+  const resultado = useMemo(() => investigar(texto, marcados), [texto, marcados]);
+  const porNome = useMemo(() => buscarNome(fichas, texto), [texto]);
+  const descrevendo = texto.trim().length >= 3 || Object.keys(marcados).length > 0;
+
+  const lista = useMemo(
+    () => fichas.filter((f) => !especialidade || f.especialidade === especialidade),
+    [especialidade],
+  );
+  const guardadas = fichas.filter((f) => favs.includes(f.id));
 
   function toggleFav(id: string) {
     setFavs((prev) => {
@@ -49,23 +83,20 @@ export function Plantao({ abrirId = null }: { abrirId?: string | null }) {
     });
   }
 
-  const lista = useMemo(() => {
-    const termo = q.trim().toLowerCase();
-    return fichas.filter((f) => {
-      if (filtro === "novas" && !f.novo) return false;
-      if (filtro === "favoritas" && !favs.includes(f.id)) return false;
-      if (especialidade && f.especialidade !== especialidade) return false;
-      if (!termo) return true;
-      const blob = [f.nome, f.cid, f.foco, f.diagnostico, ...f.sinonimos, ...f.sintomas, ...f.alarmes].join(" ").toLowerCase();
-      return blob.includes(termo);
-    });
-  }, [q, filtro, favs, especialidade]);
+  function abrir(id: string, parte?: string) {
+    rolagem.current = window.scrollY;
+    alvo.current = parte ?? null;
+    onAbrir(id);
+  }
 
-  const ficha = fichas.find((f) => f.id === aberta) ?? null;
-  const novas = fichas.filter((f) => f.novo).length;
+  function limpar() {
+    setQ("");
+    setMarcados({});
+    window.scrollTo(0, 0);
+  }
 
   async function copiar(fichaAlvo: Ficha, receita: Receita) {
-    const texto = [
+    const linhas = [
       fichaAlvo.nome,
       receita.cenario,
       ...receita.linhas,
@@ -75,11 +106,9 @@ export function Plantao({ abrirId = null }: { abrirId?: string | null }) {
       receita.alternativa ? "Se não der: " + receita.alternativa : "",
       ...fichaAlvo.alarmes.map((item) => "Atenção: " + item),
       ...fichaAlvo.nao_fazer.map((item) => "Não fazer: " + item),
-    ]
-      .filter(Boolean)
-      .join("\n");
+    ];
     try {
-      await navigator.clipboard.writeText(texto);
+      await navigator.clipboard.writeText(linhas.filter(Boolean).join("\n"));
       setCopiado(receita.id);
       window.setTimeout(() => setCopiado(null), 1600);
     } catch {
@@ -87,13 +116,16 @@ export function Plantao({ abrirId = null }: { abrirId?: string | null }) {
     }
   }
 
+  const ficha = fichas.find((f) => f.id === aberta) ?? null;
   if (ficha) {
     return (
       <FichaView
+        key={ficha.id}
         ficha={ficha}
         favorita={favs.includes(ficha.id)}
         copiado={copiado}
-        onBack={() => setAberta(null)}
+        onAbrir={onAbrir}
+        onBack={onFechar}
         onFav={() => toggleFav(ficha.id)}
         onCopy={(receita) => copiar(ficha, receita)}
       />
@@ -101,312 +133,126 @@ export function Plantao({ abrirId = null }: { abrirId?: string | null }) {
   }
 
   return (
-    <main className="mx-auto min-h-screen w-full max-w-3xl px-4 pb-28 pt-5">
-      <header className="mb-5">
-        <p className="text-xs font-semibold text-primary">
-          Plantão · {fichas.length} fichas
-        </p>
-        <h1 className="mt-1 font-display text-3xl leading-tight font-semibold tracking-tight text-fg">
-          Emergências
-        </h1>
-        <p className="mt-2 max-w-xl text-sm leading-relaxed text-muted">
-          {LOTE_LABEL}. A ficha mostra a conduta corrigida. Onde o livro errou a impressão, a dose da bula ou do protocolo brasileiro fica no lugar. O médico assina.
-        </p>
-      </header>
-      <div className="mb-4 flex justify-end">
+    <main className="mx-auto min-h-screen w-full max-w-3xl px-4 pt-4 pb-32">
+      <header className="flex items-center justify-between gap-3">
+        <h1 className="font-display text-3xl leading-tight font-bold">Ala Vermelha</h1>
         <button
           type="button"
-          onClick={() => setFonte(prefs.fonte === "sm" ? "md" : prefs.fonte === "md" ? "lg" : "sm")}
-          className="inline-flex min-h-11 items-center rounded-full border border-line px-3 text-sm font-semibold"
+          onClick={() => setFonte(proximaLetra(prefs.fonte))}
+          aria-label="Mudar tamanho da letra"
+          className="min-h-12 min-w-14 rounded-full border-2 border-line px-3 text-base font-bold"
         >
-          Letra {prefs.fonte === "sm" ? "P" : prefs.fonte === "lg" ? "G" : "M"}
+          A{prefs.fonte === "lg" ? "" : "+"}
         </button>
-      </div>
+      </header>
 
-      <label className="flex min-h-12 items-center gap-2 rounded-card border border-line bg-surface/90 px-3 shadow-sm">
-        <Search className="size-4 shrink-0 text-muted" aria-hidden="true" />
-        <span className="sr-only">Buscar doença</span>
-        <input
+      <label className="mt-3 block">
+        <span className="text-lg font-bold">Descreva o paciente ou digite a doença</span>
+        <textarea
           value={q}
           onChange={(e) => setQ(e.target.value)}
-          placeholder="Buscar doença, CID ou sintoma"
-          className="w-full bg-transparent py-3 text-base text-fg outline-none placeholder:text-muted"
+          rows={3}
+          placeholder="Homem 62, dor no peito há 1 hora, suado, sem febre, PA 90x60"
+          className="mt-2 block w-full resize-y rounded-card border-2 border-primary bg-surface p-4 text-lg font-semibold text-fg outline-none placeholder:font-normal placeholder:text-muted focus:border-fg"
         />
       </label>
 
-      <label className="mt-4 block text-xs font-semibold tracking-[0.14em] text-muted uppercase">
-        Especialidade
-        <select
-          value={especialidade}
-          onChange={(e) => {
-            const id = e.target.value;
-            setEspecialidade(id);
-            if (id && filtro === "novas") setFiltro("todas");
-          }}
-          className="mt-2 block min-h-11 w-full rounded-card border border-line bg-surface px-3 text-base font-semibold tracking-normal text-fg normal-case"
-        >
-          <option value="">Todas</option>
-          {ESPECIALIDADES.map((e) => (
-            <option key={e.id} value={e.id}>
-              {e.label}
-            </option>
-          ))}
-        </select>
-      </label>
-
-      <div className="mt-3 flex gap-2 overflow-x-auto pb-1">
-        <Chip ativo={filtro === "novas"} onClick={() => setFiltro("novas")}>
-          Lote novo · {novas}
-        </Chip>
-        <Chip ativo={filtro === "todas"} onClick={() => setFiltro("todas")}>
-          Todas
-        </Chip>
-        <Chip ativo={filtro === "favoritas"} onClick={() => { setFiltro("favoritas"); setQ(""); }}>
-          Guardadas
-        </Chip>
-      </div>
-
-      <ul className="mt-4 flex flex-col gap-2">
-        {lista.map((f) => (
-            <li key={f.id}>
+      {descrevendo ? (
+        <>
+          <button
+            type="button"
+            onClick={limpar}
+            className="mt-3 inline-flex min-h-12 items-center gap-1 rounded-full border-2 border-line px-4 text-base font-bold"
+          >
+            <X className="size-5" aria-hidden="true" />
+            Novo paciente
+          </button>
+          <Hipoteses
+            r={resultado}
+            total={fichas.length}
+            porNome={porNome}
+            onMarcar={(id, valor) => setMarcados((m) => ({ ...m, [id]: valor === true }))}
+            onAbrir={abrir}
+          />
+        </>
+      ) : (
+        <>
+          <div className="mt-3 flex flex-wrap gap-2">
+            {QUEIXAS.map((queixa) => (
               <button
+                key={queixa}
                 type="button"
-                onClick={() => setAberta(f.id)}
-                className="flex w-full flex-col gap-1 rounded-card border border-line bg-surface/90 px-4 py-3.5 text-left shadow-sm transition-colors hover:border-primary/70"
+                onClick={() => setQ(queixa + ", ")}
+                className="min-h-12 rounded-full border-2 border-line bg-surface px-4 text-base font-bold hover:border-primary"
               >
-                <span className="flex items-center gap-2">
-                  {f.novo ? (
-                    <span className="rounded-full bg-primary px-2 py-0.5 text-xs font-semibold tracking-wide text-ink uppercase">
-                      Novo
-                    </span>
-                  ) : null}
-                  <span className="text-xs tracking-wide text-muted uppercase">
-                    {rotulo(f.especialidade)} · {f.cid}
-                  </span>
-                </span>
-                <span className="font-display text-lg leading-snug font-semibold text-fg">{f.nome}</span>
-                <span className="line-clamp-2 text-sm text-muted">{f.foco}</span>
+                {queixa.charAt(0).toUpperCase() + queixa.slice(1)}
               </button>
-            </li>
-          ))}
-      </ul>
-
-      {lista.length === 0 ? (
-        <p className="mt-8 text-center text-sm text-muted">
-          {filtro === "favoritas" && favs.length > 0 && q.trim()
-            ? "A busca está escondendo as guardadas. Apague o texto para vê-las."
-            : "Nada com esse filtro. Tente o nome ou o CID."}
-        </p>
-      ) : null}
-    </main>
-  );
-}
-
-function Chip({
-  ativo,
-  onClick,
-  children,
-}: {
-  ativo: boolean;
-  onClick: () => void;
-  children: ReactNode;
-}) {
-  return (
-    <button
-      type="button"
-      onClick={onClick}
-      className={
-        "shrink-0 rounded-full border px-3 py-2 text-sm font-semibold " +
-        (ativo
-          ? "border-primary bg-primary text-ink"
-          : "border-line bg-surface text-fg")
-      }
-    >
-      {children}
-    </button>
-  );
-}
-
-function FichaView({
-  ficha,
-  favorita,
-  copiado,
-  onBack,
-  onFav,
-  onCopy,
-}: {
-  ficha: Ficha;
-  favorita: boolean;
-  copiado: string | null;
-  onBack: () => void;
-  onFav: () => void;
-  onCopy: (r: Receita) => void;
-}) {
-  const { prefs, setFonte } = usePrefs();
-  const quadro = ficha.sintomas.filter(
-    (item) => !/não descreve|nao descreve|capítulo não|capitulo não/i.test(item),
-  );
-  return (
-    <main className="mx-auto min-h-screen w-full max-w-3xl px-4 pb-28 pt-3">
-      <div className="sticky top-0 z-10 -mx-4 mb-4 flex items-center gap-2 border-b border-line bg-bg/95 px-4 py-2 backdrop-blur">
-        <button
-          type="button"
-          onClick={onBack}
-          className="inline-flex min-h-11 items-center gap-1 rounded-full px-2 text-sm font-semibold text-fg"
-        >
-          <ArrowLeft className="size-4" aria-hidden="true" />
-          Lista
-        </button>
-        <button
-          type="button"
-          onClick={onFav}
-          className="ml-auto inline-flex min-h-11 items-center gap-1 rounded-full px-2 text-sm font-semibold text-primary"
-          aria-pressed={favorita}
-        >
-          <Star className={"size-4 " + (favorita ? "fill-primary" : "")} aria-hidden="true" />
-          {favorita ? "Guardada" : "Guardar"}
-        </button>
-        <button
-          type="button"
-          onClick={() => setFonte(prefs.fonte === "sm" ? "md" : prefs.fonte === "md" ? "lg" : "sm")}
-          className="inline-flex min-h-11 items-center rounded-full px-2 text-sm font-semibold"
-        >
-          Letra {prefs.fonte === "sm" ? "P" : prefs.fonte === "lg" ? "G" : "M"}
-        </button>
-      </div>
-
-      <p className="text-xs font-semibold tracking-[0.16em] text-primary uppercase">
-        {ficha.novo ? `${LOTE_LABEL} · ` : ""}
-        {rotulo(ficha.especialidade)} · {ficha.cid}
-      </p>
-      <h1 className="mt-1 font-display text-3xl leading-tight font-semibold">{ficha.nome}</h1>
-      {ficha.revisado ? (
-        <p className="mt-2 inline-block rounded-full border-2 border-primary px-3 py-1 text-base font-bold text-fg">
-          Revisado em {ficha.revisado.split("-").reverse().join("/")}
-        </p>
-      ) : null}
-      <p className="mt-3 text-base text-fg">{ficha.diagnostico}</p>
-
-      {ficha.definicao ? (
-        <Section titulo="A doença">
-          <dl className="grid gap-3 text-base text-fg">
-            <Dado rotulo="Definição" valor={ficha.definicao} />
-            <Dado rotulo="Epidemiologia" valor={ficha.epidemiologia ?? ""} />
-            <Dado rotulo="Fisiopatologia" valor={ficha.fisiopatologia ?? ""} />
-          </dl>
-        </Section>
-      ) : null}
-
-      {quadro.length > 0 ? (
-        <Section titulo="Quadro">
-          <ul className="flex flex-col gap-1 text-sm">
-            {quadro.map((s) => (
-              <li key={s} className="text-muted">
-                {s}
-              </li>
             ))}
-          </ul>
-        </Section>
-      ) : null}
+          </div>
 
-      {ficha.alarmes.length > 0 ? (
-        <Section titulo="Atenção" tom="alerta">
-          <ul className="flex flex-col gap-2">
-            {ficha.alarmes.map((s) => (
-              <li key={s} className="flex gap-2 text-sm">
-                <TriangleAlert className="mt-0.5 size-4 shrink-0 text-primary" aria-hidden="true" />
-                <span>{s}</span>
-              </li>
-            ))}
-          </ul>
-        </Section>
-      ) : null}
+          {guardadas.length > 0 ? (
+            <section className="mt-6">
+              <h2 className="text-xl font-bold">Guardadas</h2>
+              <ul className="mt-2 flex flex-col gap-2">
+                {guardadas.map((f) => (
+                  <Item key={f.id} f={f} onAbrir={abrir} />
+                ))}
+              </ul>
+            </section>
+          ) : null}
 
-      {ficha.nao_fazer.length > 0 ? (
-        <Section titulo="Não fazer">
-          <ul className="flex flex-col gap-1 text-sm text-muted">
-            {ficha.nao_fazer.map((s) => (
-              <li key={s}>{s}</li>
-            ))}
-          </ul>
-        </Section>
-      ) : null}
-
-      <div className="mt-6 flex flex-col gap-3">
-        {ficha.receitas.map((r) => (
-          <article key={r.id} className="rounded-card border border-line bg-surface p-4">
-            <div className="flex items-start justify-between gap-3">
-              <div>
-                <p className="text-xs font-semibold tracking-wide text-primary uppercase">{r.porta}</p>
-                <h2 className="mt-1 font-display text-lg leading-snug font-semibold">{r.cenario}</h2>
-              </div>
-              <button
-                type="button"
-                onClick={() => onCopy(r)}
-                className="inline-flex min-h-11 shrink-0 items-center gap-1 rounded-full border border-line px-3 text-sm font-semibold text-fg"
+          <section className="mt-6">
+            <div className="flex items-center justify-between gap-3">
+              <h2 className="text-xl font-bold">{lista.length} fichas</h2>
+              <select
+                aria-label="Especialidade"
+                value={especialidade}
+                onChange={(e) => {
+                  setEspecialidade(e.target.value);
+                  setQuantas(30);
+                }}
+                className="min-h-12 max-w-[60%] rounded-full border-2 border-line bg-surface px-3 text-base font-bold text-fg"
               >
-                <Copy className="size-4" aria-hidden="true" />
-                {copiado === r.id ? "Copiado" : "Copiar"}
-              </button>
+                <option value="">Todas as áreas</option>
+                {ESPECIALIDADES.map((e) => (
+                  <option key={e.id} value={e.id}>
+                    {e.label}
+                  </option>
+                ))}
+              </select>
             </div>
-            <ol className="mt-3 flex list-decimal flex-col gap-2 pl-5 text-sm">
-              {r.linhas.map((linha) => (
-                <li key={linha}>{linha}</li>
+            <ul className="mt-3 flex flex-col gap-2">
+              {lista.slice(0, quantas).map((f) => (
+                <Item key={f.id} f={f} onAbrir={abrir} />
               ))}
-            </ol>
-            <dl className="mt-4 grid gap-2 text-sm">
-              <Dado rotulo="Tempo" valor={r.duracao} />
-              <Dado rotulo="Quantidade" valor={r.quantidade} />
-              <Dado rotulo="Ajuste" valor={r.ajustes} />
-              <Dado rotulo="Se não der" valor={r.alternativa} />
-            </dl>
-          </article>
-        ))}
-      </div>
-
-      <footer className="mt-6 flex gap-2 rounded-card border border-line bg-raised p-4 text-sm text-muted">
-        <BookOpen className="mt-0.5 size-4 shrink-0 text-primary" aria-hidden="true" />
-        <div>
-          {ficha.fontes.map((f) => (
-            <p key={f}>{f}</p>
-          ))}
-        </div>
-      </footer>
+            </ul>
+            {lista.length > quantas ? (
+              <button
+                type="button"
+                onClick={() => setQuantas((n) => n + 60)}
+                className="mt-3 min-h-12 w-full rounded-full border-2 border-primary text-base font-bold"
+              >
+                Mostrar mais
+              </button>
+            ) : null}
+          </section>
+        </>
+      )}
     </main>
   );
 }
 
-function Section({
-  titulo,
-  tom,
-  children,
-}: {
-  titulo: string;
-  tom?: "alerta";
-  children: ReactNode;
-}) {
+function Item({ f, onAbrir }: { f: Ficha; onAbrir: (id: string) => void }) {
   return (
-    <section
-      className={
-        "mt-5 rounded-card border p-4 " +
-        (tom === "alerta" ? "border-primary bg-raised" : "border-line bg-surface")
-      }
-    >
-      <h2 className="text-xs font-semibold tracking-[0.14em] text-muted uppercase">{titulo}</h2>
-      <div className="mt-2">{children}</div>
-    </section>
+    <li>
+      <button
+        type="button"
+        onClick={() => onAbrir(f.id)}
+        className="flex w-full flex-col rounded-card border-2 border-line bg-surface px-4 py-3 text-left hover:border-primary"
+      >
+        <span className="text-sm font-bold text-muted">{rotulo(f.especialidade)}</span>
+        <span className="text-lg leading-snug font-bold">{f.nome}</span>
+      </button>
+    </li>
   );
-}
-
-function Dado({ rotulo, valor }: { rotulo: string; valor: string }) {
-  return (
-    <div>
-      <dt className="text-xs tracking-wide text-muted uppercase">{rotulo}</dt>
-      <dd className="text-fg">{valor}</dd>
-    </div>
-  );
-}
-
-function rotulo(id: string) {
-  return ESPECIALIDADES.find((e) => e.id === id)?.label ?? id;
 }

@@ -10,8 +10,11 @@
   --color-surface: #151b26;
   --color-raised: #1e2736;
   --color-fg: #e8eef7;
-  --color-muted: #8b98ab;
-  --color-line: #2c384c;
+  --color-muted: #b3c0d1;
+  --color-line: #475874;
+  --color-danger: #ff9a8f;
+  --color-warn: #ffd166;
+  --color-ok: #7fe3a4;
   --color-primary: #8eb7ff;
   --color-ink: #081018;
   --font-sans: "Source Sans 3", "Segoe UI", sans-serif;
@@ -32,15 +35,15 @@
   }
 
   html[data-fonte="sm"] {
-    font-size: 15px;
+    font-size: 16px;
   }
 
   html[data-fonte="md"] {
-    font-size: 17px;
+    font-size: 19px;
   }
 
   html[data-fonte="lg"] {
-    font-size: 20px;
+    font-size: 22px;
   }
 
   html[data-tema="claro"] {
@@ -48,8 +51,11 @@
     --color-surface: #ffffff;
     --color-raised: #e7eef8;
     --color-fg: #121820;
-    --color-muted: #5c6b7e;
-    --color-line: #d5deea;
+    --color-muted: #3f4c5d;
+    --color-line: #8896a8;
+    --color-danger: #a81810;
+    --color-warn: #7a4b00;
+    --color-ok: #0f6233;
     --color-primary: #1d4e8f;
     --color-ink: #f7fbff;
     color-scheme: light;
@@ -74,6 +80,7 @@
 
   @media (prefers-reduced-motion: reduce) {
     * {
+      scroll-behavior: auto !important;
       transition: none !important;
     }
   }
