@@ -219,9 +219,12 @@ export const lote12: Ficha[] = [
     alarmes: ["Investigar a causa antes de só repor", "Evitar laticínio no mesmo horário do comprimido"],
     nao_fazer: [
       "Não inventar a fórmula do déficit de ferro: a página manda o cálculo e não o escreve",
-      "Não trocar 300 mg de sulfato por outra conta: o livro diz que 1 mg de sulfato tem 0,2 mg de ferro elementar, e o comprimido é 60 mg elementar",
+      "Não trocar 300 mg de sulfato por outra conta: o livro diz que 1 mg de sulfato tem 0,2 mg de ferro elementar, e esse comprimido é 60 mg elementar. O do SUS já vem rotulado em 40 mg de ferro elementar",
     ],
-    fontes: [FONTE],
+    fontes: [
+      FONTE,
+      "Comprimido de 40 mg, dose de 120 mg por dia e duração: PCDT de anemia por deficiência de ferro, 2014, e bula de Farmanguinhos.",
+    ],
     confianca: "alta",
     receitas: [
       {
@@ -231,12 +234,13 @@ export const lote12: Ficha[] = [
         cenario: "Via oral.",
         linhas: [
           "A cada 1 mg de sulfato ferroso há 0,2 mg de ferro elementar.",
-          "Comprimido: 60 mg de ferro elementar. Gotas: 1 mg de ferro elementar por gota. Xarope: 50 mg de ferro elementar a cada 10 mL.",
+          "Conferir o rótulo. Comprimido do SUS: 40 mg de ferro elementar. Comprimido de sulfato ferroso 300 mg: 60 mg. Gotas: 1 mg de ferro elementar por gota. Xarope: 50 mg de ferro elementar a cada 10 mL.",
           "Sulfato ferroso 300 mg (60 mg de ferro elementar): 1 comprimido antes do café, do almoço e do jantar.",
+          "Com o comprimido do SUS, de 40 mg: 1 comprimido 3 vezes ao dia, 120 mg de ferro elementar por dia, a dose do PCDT.",
           "Preferir alimentos ácidos junto e evitar laticínio no mesmo horário.",
           "Pediatria, gotas ou xarope: 3 a 6 mg de ferro elementar/kg/dia.",
         ],
-        duracao: "Três vezes ao dia. Sem prazo de semanas impresso.",
+        duracao: "Três vezes ao dia. O PCDT mantém por 6 meses depois de a hemoglobina normalizar.",
         quantidade: "1 comprimido em cada refeição",
         ajustes: "Via oral, em jejum relativo à refeição, com ácido e sem laticínio.",
         alternativa: "Gotas ou xarope na criança, na conta de ferro elementar.",

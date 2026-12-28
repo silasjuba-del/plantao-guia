@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-27T22:03:23.418Z",
+  "gerado_em": "2026-12-28T20:53:58.465Z",
   "fichas_plantao": 360,
   "contagem": {
     "plantao_lotes": 313,
@@ -7430,6 +7430,9 @@
         "falta de ar"
       ],
       "farmacos": [
+        "budesonida",
+        "formoterol",
+        "beclometasona",
         "salbutamol",
         "ipratrópio",
         "prednisona",

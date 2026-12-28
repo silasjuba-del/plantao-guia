@@ -1841,10 +1841,13 @@
     ],
     "nao_fazer": [
       "Não prescrever ciclofosfamida na UBS",
-      "Não anticoagular todo nefrótico por reflexo"
+      "Não anticoagular todo nefrótico por reflexo",
+      "Não usar losartana na gestação nem na hepatopatia grave",
+      "Não somar IECA com BRA"
     ],
     "fontes": [
-      "Conduta de suporte e encaminhamento. Imunossupressão fora desta minuta."
+      "Conduta de suporte e encaminhamento. Imunossupressão fora desta minuta.",
+      "Losartana e furosemida: bulas brasileiras. Suspender na desidratação e não somar IECA com BRA: KDIGO 2021, comentário da UKKA."
     ],
     "confianca": "alta",
     "receitas": [
@@ -1860,7 +1863,7 @@
         ],
         "duracao": "Até a revisão do especialista",
         "quantidade": "30 comprimidos de losartana",
-        "ajustes": "Dosar K e creatinina.",
+        "ajustes": "Dosar K e creatinina. Vômito, diarreia ou desidratação: suspender losartana e furosemida até recuperar. Furosemida: não usar com anúria, desidratação, sódio ou potássio muito baixos. No edema nefrótico a absorção oral pode cair muito: ajustar pelo peso.",
         "alternativa": "Albumina muito baixa: discutir anticoagulação com quem acompanha, não iniciar varfarina sozinho nesta ficha.",
         "farmacos": [
           "losartana",
@@ -2379,13 +2382,14 @@
     ],
     "nao_fazer": [
       "Não tratar asma só com salbutamol todo dia",
+      "Não tratar com salbutamol isolado, nem na asma leve: aumenta exacerbação grave e morte",
       "Não manter prednisona como controlador",
       "Não sedar o asmático em crise.",
       "Não chamar de melhora o silêncio auscultatório com exaustão.",
       "Não atrasar corticoide esperando 'ver se o spray resolve'."
     ],
     "fontes": [
-      "GINA: corticoide inalatório é a base. Apresentação local a conferir.",
+      "PCDT da Asma 2026, Portaria Conjunta SAES/SCTIE nº 43: associação sob demanda, doses baixas de corticoide inalatório e salbutamol isolado não recomendado. Os 2 jatos do salbutamol já estavam na ficha.",
       "Folha da Ala Vermelha, conferida em 27/12/2026. Rascunho: falta a aprovação do médico.",
       "Salbutamol, ipratrópio, prednisona e metilprednisolona: Manual Merck.",
       "Prednisolona, hidrocortisona e magnésio: BTS/SIGN 158.",
@@ -2399,16 +2403,21 @@
         "imprimivel": true,
         "cenario": "Asma estável no momento da consulta, saturação boa.",
         "linhas": [
-          "Sulfato de salbutamol aerossol, na apresentação do município: 2 jatos se faltar o ar, podendo repetir uma vez. Se não aliviar, urgência.",
-          "Corticoide inalatório do componente básico, todo dia, na dose da apresentação local. Não deixo microgramas inventados.",
-          "Ensinar a técnica. Espaçador se houver."
+          "Preferencial, a partir de 12 anos: budesonida 200 mcg com formoterol 6 mcg, 1 inalação quando houver sintoma. Máximo de 12 inalações por dia.",
+          "Sintoma na maioria dos dias, ou acorda à noite 1 vez por semana ou mais: a mesma associação, 1 a 2 inalações fixas por dia, mais 1 quando houver sintoma.",
+          "Sem a associação: salbutamol 100 mcg, 2 jatos quando houver sintoma, sempre junto com corticoide inalatório. Dose baixa por dia: beclometasona 200 a 500 mcg ou budesonida 200 a 400 mcg.",
+          "Se o alívio não resolver, urgência.",
+          "Ensinar a técnica. Espaçador no spray. Bochechar depois do corticoide."
         ],
         "duracao": "Controlador contínuo; resgate se preciso",
         "quantidade": "Conforme o frasco",
         "ajustes": "Crise grave não sai com esta receita: nebulização e avaliação imediata.",
         "alternativa": "Se não houver corticoide inalatório na farmácia, registrar a falta. Não substituir por prednisona contínua.",
         "farmacos": [
-          "salbutamol"
+          "budesonida",
+            "formoterol",
+            "beclometasona",
+            "salbutamol"
         ],
         "confianca": "baixa"
       },

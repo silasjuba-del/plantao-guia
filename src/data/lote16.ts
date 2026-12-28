@@ -391,13 +391,18 @@ export const lote16: Ficha[] = [
     sintomas: ["O capítulo não descreve a vesícula. Entra direto na receita."],
     diagnostico: "Aciclovir em comprimidos de 200 mg, quatro por tomada, cinco vezes ao dia. Não reescrevi como 800 mg.",
     foco: "4 comprimidos de aciclovir 200 mg, 5 vezes ao dia, por 7 dias, com tramadol e Predinisona como o texto escreve.",
-    alarmes: [],
+    alarmes: [
+      "Olho, ponta do nariz, vários dermátomos ou imunossupressão: urgência, aciclovir venoso",
+    ],
     nao_fazer: [
       "Não converter 4 comprimidos de 200 mg em um comprimido de 800 mg",
-      "Não inventar miligrama de gabapentina, pregabalina ou amitriptilina",
+      "Não inventar miligrama de pregabalina ou amitriptilina",
       "Não ler Predinisona como 40 mg: são 2 comprimidos de 20 mg",
     ],
-    fontes: [FONTE],
+    fontes: [
+      FONTE,
+      "Ajuste renal do aciclovir: bula do Zovirax. Gabapentina: bula do Neurontin. Tramadol: bula brasileira.",
+    ],
     confianca: "media",
     receitas: [
       {
@@ -409,11 +414,12 @@ export const lote16: Ficha[] = [
           "Aciclovir 200 mg: tomar 4 comprimidos 5 vezes ao dia, por 7 dias.",
           "Tramadol 50 mg: tomar 1 comprimido a cada 8 horas, por 5 dias.",
           "Predinisona 20 mg: tomar 2 comprimidos de manhã, por 5 dias.",
-          "Analgesia adequada e, se preciso, gabapentina a cada 8 horas, pregabalina a cada 12 horas, amitriptilina à noite. Sem miligrama.",
+          "Se preciso, gabapentina: 300 mg à noite no 1º dia, 300 mg 2 vezes no 2º dia, 300 mg 3 vezes ao dia a partir do 3º. Máximo de 3.600 mg por dia.",
+          "Outras opções do capítulo, sem miligrama: pregabalina a cada 12 horas, amitriptilina à noite.",
         ],
         duracao: "Aciclovir 7 dias. Tramadol e Predinisona 5 dias.",
         quantidade: "4 comprimidos de 200 mg, cinco vezes. Predinisona: 2 comprimidos.",
-        ajustes: "O nome impresso é Predinisona. Os adjuvantes não têm dose.",
+        ajustes: "Rim, aciclovir: clearance de 10 a 25, 800 mg de 8 em 8 horas; abaixo de 10, 800 mg de 12 em 12 horas. Beber água. Rim, gabapentina por dia: clearance de 50 a 79, 600 a 1.800 mg; de 30 a 49, 300 a 900 mg; de 15 a 29, até 600 mg; abaixo de 15, até 300 mg. Tramadol: máximo de 400 mg por dia; intervalo maior no doente renal, hepático ou acima de 75 anos; não usar com IMAO nem na epilepsia sem controle. O nome impresso é Predinisona.",
         alternativa: "",
         farmacos: ["aciclovir", "tramadol", "predinisona"],
         confianca: "media",
