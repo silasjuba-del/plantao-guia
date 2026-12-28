@@ -10,8 +10,8 @@
     "fichas": 360,
     "ultima_ficha": "sindrome-catatonica",
     "fonte_drive": "1XWTb-a1Q2JOufXHuCU7SJ2S2hVNmLPQX",
-    "nota": "Lote 19: 215 fichas novas do ClinicaDesk, sem repetir as 84 que já existiam. Total 360. 51 linhas marcadas NÃO CONFIRMADA.",
-    "em": "2026-12-27T21:53:57.013Z",
+    "nota": "Seis fichas ajustadas com fonte (asma, ferro, zóster, parasitoses, nefrótica, membranosa) e SOP. Total 360. 48 linhas marcadas NÃO CONFIRMADA.",
+    "em": "2026-12-28T20:54:24.130Z",
     "agente": "claude",
     "worktree": "principal"
   },
@@ -114,6 +114,23 @@
         "fonte_drive": "1XWTb-a1Q2JOufXHuCU7SJ2S2hVNmLPQX",
         "nota": "Lote 19: 215 fichas novas do ClinicaDesk, sem repetir as 84 que já existiam. Total 360. 51 linhas marcadas NÃO CONFIRMADA.",
         "em": "2026-12-27T21:53:57.013Z",
+        "agente": "claude",
+        "worktree": "principal"
+      }
+    },
+    {
+      "agente": "claude",
+      "worktree": "principal",
+      "branch": "revisao-emergencias",
+      "desde": "2026-12-28T20:54:15.730Z",
+      "ate": "2026-12-28T20:54:24.180Z",
+      "parou_em": {
+        "lote": "Lote 19",
+        "fichas": 360,
+        "ultima_ficha": "sindrome-catatonica",
+        "fonte_drive": "1XWTb-a1Q2JOufXHuCU7SJ2S2hVNmLPQX",
+        "nota": "Seis fichas ajustadas com fonte (asma, ferro, zóster, parasitoses, nefrótica, membranosa) e SOP. Total 360. 48 linhas marcadas NÃO CONFIRMADA.",
+        "em": "2026-12-28T20:54:24.130Z",
         "agente": "claude",
         "worktree": "principal"
       }
