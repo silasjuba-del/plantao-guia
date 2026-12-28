@@ -1,17 +1,17 @@
 {
   "regra": "Um agente, um worktree. Com status aberto, ninguém declara outro.",
-  "status": "aberto",
-  "worktree": "principal",
-  "agente": "claude",
-  "branch": "motor-sintomas",
-  "desde": "2026-12-28T21:35:34.780Z",
+  "status": "livre",
+  "worktree": null,
+  "agente": null,
+  "branch": null,
+  "desde": null,
   "parou_em": {
     "lote": "Lote 19",
     "fichas": 360,
     "ultima_ficha": "sindrome-catatonica",
     "fonte_drive": "1XWTb-a1Q2JOufXHuCU7SJ2S2hVNmLPQX",
-    "nota": "Seis fichas ajustadas com fonte (asma, ferro, zóster, parasitoses, nefrótica, membranosa) e SOP. Total 360. 48 linhas marcadas NÃO CONFIRMADA.",
-    "em": "2026-12-28T20:54:24.130Z",
+    "nota": "Motor de sintomas, tela nova, box pearls and pitfalls em 360 fichas e descrição acadêmica em 103. Nenhuma ficha de src/data mudou. À espera do médico antes do merge.",
+    "em": "2026-12-28T21:44:15.149Z",
     "agente": "claude",
     "worktree": "principal"
   },
@@ -131,6 +131,23 @@
         "fonte_drive": "1XWTb-a1Q2JOufXHuCU7SJ2S2hVNmLPQX",
         "nota": "Seis fichas ajustadas com fonte (asma, ferro, zóster, parasitoses, nefrótica, membranosa) e SOP. Total 360. 48 linhas marcadas NÃO CONFIRMADA.",
         "em": "2026-12-28T20:54:24.130Z",
+        "agente": "claude",
+        "worktree": "principal"
+      }
+    },
+    {
+      "agente": "claude",
+      "worktree": "principal",
+      "branch": "motor-sintomas",
+      "desde": "2026-12-28T21:35:34.780Z",
+      "ate": "2026-12-28T21:44:15.194Z",
+      "parou_em": {
+        "lote": "Lote 19",
+        "fichas": 360,
+        "ultima_ficha": "sindrome-catatonica",
+        "fonte_drive": "1XWTb-a1Q2JOufXHuCU7SJ2S2hVNmLPQX",
+        "nota": "Motor de sintomas, tela nova, box pearls and pitfalls em 360 fichas e descrição acadêmica em 103. Nenhuma ficha de src/data mudou. À espera do médico antes do merge.",
+        "em": "2026-12-28T21:44:15.149Z",
         "agente": "claude",
         "worktree": "principal"
       }
