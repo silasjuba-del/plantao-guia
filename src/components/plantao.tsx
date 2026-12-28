@@ -280,7 +280,22 @@ function FichaView({
         {rotulo(ficha.especialidade)} · {ficha.cid}
       </p>
       <h1 className="mt-1 font-display text-3xl leading-tight font-semibold">{ficha.nome}</h1>
+      {ficha.revisado ? (
+        <p className="mt-2 inline-block rounded-full border-2 border-primary px-3 py-1 text-base font-bold text-fg">
+          Revisado em {ficha.revisado.split("-").reverse().join("/")}
+        </p>
+      ) : null}
       <p className="mt-3 text-base text-fg">{ficha.diagnostico}</p>
+
+      {ficha.definicao ? (
+        <Section titulo="A doença">
+          <dl className="grid gap-3 text-base text-fg">
+            <Dado rotulo="Definição" valor={ficha.definicao} />
+            <Dado rotulo="Epidemiologia" valor={ficha.epidemiologia ?? ""} />
+            <Dado rotulo="Fisiopatologia" valor={ficha.fisiopatologia ?? ""} />
+          </dl>
+        </Section>
+      ) : null}
 
       {quadro.length > 0 ? (
         <Section titulo="Quadro">
@@ -294,24 +309,28 @@ function FichaView({
         </Section>
       ) : null}
 
-      <Section titulo="Atenção" tom="alerta">
-        <ul className="flex flex-col gap-2">
-          {ficha.alarmes.map((s) => (
-            <li key={s} className="flex gap-2 text-sm">
-              <TriangleAlert className="mt-0.5 size-4 shrink-0 text-primary" aria-hidden="true" />
-              <span>{s}</span>
-            </li>
-          ))}
-        </ul>
-      </Section>
+      {ficha.alarmes.length > 0 ? (
+        <Section titulo="Atenção" tom="alerta">
+          <ul className="flex flex-col gap-2">
+            {ficha.alarmes.map((s) => (
+              <li key={s} className="flex gap-2 text-sm">
+                <TriangleAlert className="mt-0.5 size-4 shrink-0 text-primary" aria-hidden="true" />
+                <span>{s}</span>
+              </li>
+            ))}
+          </ul>
+        </Section>
+      ) : null}
 
-      <Section titulo="Não fazer">
-        <ul className="flex flex-col gap-1 text-sm text-muted">
-          {ficha.nao_fazer.map((s) => (
-            <li key={s}>{s}</li>
-          ))}
-        </ul>
-      </Section>
+      {ficha.nao_fazer.length > 0 ? (
+        <Section titulo="Não fazer">
+          <ul className="flex flex-col gap-1 text-sm text-muted">
+            {ficha.nao_fazer.map((s) => (
+              <li key={s}>{s}</li>
+            ))}
+          </ul>
+        </Section>
+      ) : null}
 
       <div className="mt-6 flex flex-col gap-3">
         {ficha.receitas.map((r) => (

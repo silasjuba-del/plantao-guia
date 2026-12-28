@@ -160,16 +160,23 @@ export const lote16: Ficha[] = [
     nome: "Sepse e choque séptico (guia)",
     cid: "A41",
     sinonimos: ["choque séptico", "sepse do guia"],
+    revisado: "2026-12-27",
+    definicao: "Disfunção orgânica ameaçadora à vida causada por resposta desregulada a uma infecção. Choque séptico é sepse com hipotensão que exige vasopressor para manter a perfusão, mais hiperlactatemia.",
+    epidemiologia: "É das principais causas de morte no serviço de emergência. Pulmão, urina e abdome são focos frequentes. Idoso e imunossuprimido podem não ter febre.",
+    fisiopatologia: "Vasodilatação e extravasamento derrubam a pressão. O tecido fica hipoperfundido mesmo com a pele quente. Volume demais, sem reavaliar, alaga o pulmão e não garante perfusão.",
     sintomas: ["O capítulo fala em suspeita de sepse, clearance de lactato e sinais de perfusão. Não lista foco."],
     diagnostico:
-      "Antibiótico empírico imediato, mas este capítulo não nomeia antibiótico nem dose. Cultura antes da primeira dose, se isso não atrasar a primeira hora. A ficha antiga Sepse continua sem receita.",
+      "Antibiótico em até 1 hora no choque ou na sepse provável. Sepse só possível, sem choque: até 3 horas. O antibiótico é o do protocolo da unidade, pelo foco. Cultura antes da primeira dose, se isso não atrasar a primeira hora. A ficha antiga Sepse continua sem receita.",
     foco: "No choque, 30 mL/kg de Ringer ou soro fisiológico, em alíquotas de 500 mL, reavaliando a perfusão.",
     alarmes: ["Choque séptico", "Vasopressor acima de 0,25 mcg/kg/min por pelo menos 4 horas: o texto cita corticoide da Surviving Sepsis Campaign 2021"],
     nao_fazer: [
       "Não inventar o antibiótico deste capítulo",
       "Não escrever /dia na hidrocortisona de 200 mg",
     ],
-    fontes: [FONTE],
+    fontes: [
+      FONTE,
+      "Surviving Sepsis Campaign 2026. O guia usava PVC e SvcO2 como meta; retirados na revisão.",
+    ],
     confianca: "media",
     receitas: [
       {
@@ -181,8 +188,8 @@ export const lote16: Ficha[] = [
           "Fora do choque: expansão individualizada para clearance do lactato. Sem mililitro nesta frase.",
           "Choque séptico: soro Ringer lactato ou soro fisiológico 0,9%, apresentação de 500 mL.",
           "Administrar 30 mL/kg IV em alíquotas de 500 mL, sempre reavaliando a perfusão.",
-          "Metas escritas: PVC 8 a 12 mmHg, ou 12 a 15 mmHg se estiver em ventilação mecânica.",
-          "PAM igual ou maior que 65 mmHg. Diurese maior que 0,5 mL/kg/h. SvcO2 igual ou maior que 70%. Reduzir o tempo de enchimento capilar alargado.",
+          "Metas: PAM de 65 mmHg. A partir de 65 anos, 60 a 65 mmHg. Diurese maior que 0,5 mL/kg/h.",
+          "Guiar o volume pelo enchimento capilar e pelo lactato seriado. Parar se houver congestão.",
         ],
         duracao: "Enquanto reavalia a perfusão. Sem prazo em horas.",
         quantidade: "30 mL/kg, em frascos de 500 mL.",
@@ -197,7 +204,7 @@ export const lote16: Ficha[] = [
         imprimivel: true,
         cenario: "Noradrenalina sem bomba, e o refratário com corticoide e vasopressina.",
         linhas: [
-          "Noradrenalina: prescrever pela base. A ampola de 4 mL tem 4 mg de base (8 mg do sal). Diluir 4 mg de base em 246 mL de SG 5%, 16 mcg/mL, e titular até PAM de 65 mmHg ou mais.",
+          "Noradrenalina: prescrever pela base. A ampola de 4 mL tem 4 mg de base (8 mg do sal). Diluir 4 mg de base em 246 mL de SG 5%, 16 mcg/mL, e titular até PAM de 65 mmHg, ou 60 a 65 mmHg a partir de 65 anos.",
           "Choque refratário: corticoide se o vasopressor passar de 0,25 mcg/kg/min por pelo menos 4 horas. Surviving Sepsis Campaign 2021.",
           "Hidrocortisona 100 mg/frasco: administrar 50 mg IV a cada 6 horas, ou 200 mg IV em infusão contínua. Sem /dia e sem número de frascos.",
           "Vasopressina 20 UI/mL: diluir 3 ampolas (60UI) em 57ml de SF 0,9% ou SG 5%, solução de 1UI/ml. BIC de 0,01 a 0,04 Ui/min. Titular pela PAM alvo.",
@@ -330,7 +337,7 @@ export const lote16: Ficha[] = [
       "Não confundir alergia à vancomicina com a síndrome do homem vermelho",
       "Não unificar esta piperacilina de 6/6 h com a da pielonefrite",
     ],
-    fontes: [FONTE],
+    fontes: ["UCSF, fasceíte necrosante: clindamicina a cada 8 horas, máximo de 900 mg por dose, suspensa após a melhora.", FONTE],
     confianca: "media",
     receitas: [
       {
@@ -363,6 +370,7 @@ export const lote16: Ficha[] = [
         linhas: [
           "Piperacilina + tazobactan 4,5 g/frasco: administrar 1 frasco EV a cada 6 horas, por 10 a 14 dias.",
           "Ou meropenem 1 g/frasco: 1 frasco EV a cada 8 horas, por 10 a 14 dias. A linha não diz administrar.",
+          "Somar clindamicina 900 mg EV a cada 8 horas, para bloquear a toxina do estreptococo. Parar quando houver melhora clínica. Dispensa se estiver usando linezolida.",
         ],
         duracao: "10 a 14 dias.",
         quantidade: "1 frasco de 4,5 g, ou 1 frasco de 1 g.",
@@ -383,13 +391,18 @@ export const lote16: Ficha[] = [
     sintomas: ["O capítulo não descreve a vesícula. Entra direto na receita."],
     diagnostico: "Aciclovir em comprimidos de 200 mg, quatro por tomada, cinco vezes ao dia. Não reescrevi como 800 mg.",
     foco: "4 comprimidos de aciclovir 200 mg, 5 vezes ao dia, por 7 dias, com tramadol e Predinisona como o texto escreve.",
-    alarmes: [],
+    alarmes: [
+      "Olho, ponta do nariz, vários dermátomos ou imunossupressão: urgência, aciclovir venoso",
+    ],
     nao_fazer: [
       "Não converter 4 comprimidos de 200 mg em um comprimido de 800 mg",
-      "Não inventar miligrama de gabapentina, pregabalina ou amitriptilina",
+      "Não inventar miligrama de pregabalina ou amitriptilina",
       "Não ler Predinisona como 40 mg: são 2 comprimidos de 20 mg",
     ],
-    fontes: [FONTE],
+    fontes: [
+      FONTE,
+      "Ajuste renal do aciclovir: bula do Zovirax. Gabapentina: bula do Neurontin. Tramadol: bula brasileira.",
+    ],
     confianca: "media",
     receitas: [
       {
@@ -401,11 +414,12 @@ export const lote16: Ficha[] = [
           "Aciclovir 200 mg: tomar 4 comprimidos 5 vezes ao dia, por 7 dias.",
           "Tramadol 50 mg: tomar 1 comprimido a cada 8 horas, por 5 dias.",
           "Predinisona 20 mg: tomar 2 comprimidos de manhã, por 5 dias.",
-          "Analgesia adequada e, se preciso, gabapentina a cada 8 horas, pregabalina a cada 12 horas, amitriptilina à noite. Sem miligrama.",
+          "Se preciso, gabapentina: 300 mg à noite no 1º dia, 300 mg 2 vezes no 2º dia, 300 mg 3 vezes ao dia a partir do 3º. Máximo de 3.600 mg por dia.",
+          "Outras opções do capítulo, sem miligrama: pregabalina a cada 12 horas, amitriptilina à noite.",
         ],
         duracao: "Aciclovir 7 dias. Tramadol e Predinisona 5 dias.",
         quantidade: "4 comprimidos de 200 mg, cinco vezes. Predinisona: 2 comprimidos.",
-        ajustes: "O nome impresso é Predinisona. Os adjuvantes não têm dose.",
+        ajustes: "Rim, aciclovir: clearance de 10 a 25, 800 mg de 8 em 8 horas; abaixo de 10, 800 mg de 12 em 12 horas. Beber água. Rim, gabapentina por dia: clearance de 50 a 79, 600 a 1.800 mg; de 30 a 49, 300 a 900 mg; de 15 a 29, até 600 mg; abaixo de 15, até 300 mg. Tramadol: máximo de 400 mg por dia; intervalo maior no doente renal, hepático ou acima de 75 anos; não usar com IMAO nem na epilepsia sem controle. O nome impresso é Predinisona.",
         alternativa: "",
         farmacos: ["aciclovir", "tramadol", "predinisona"],
         confianca: "media",

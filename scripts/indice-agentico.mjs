@@ -60,6 +60,8 @@ function blocosTs(file, secao, extra) {
 }
 
 const lotes = [
+  ["lote19.ts", "Lote 19"],
+  ["lote18.ts", "Lote 18"],
   ["lote17.ts", "Lote 17"],
   ["lote16.ts", "Lote 16"],
   ["lote15.ts", "Lote 15"],

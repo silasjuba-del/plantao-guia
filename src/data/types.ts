@@ -26,5 +26,9 @@ export type Ficha = {
   nao_fazer: string[];
   fontes: string[];
   confianca: string;
+  revisado?: string;
+  definicao?: string;
+  epidemiologia?: string;
+  fisiopatologia?: string;
   receitas: Receita[];
 };
