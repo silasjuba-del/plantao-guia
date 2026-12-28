@@ -35,6 +35,8 @@ export type Resultado = {
   /** Doenças graves que o quadro não permite esquecer. Vêm primeiro. */
   perigosas: Hipotese[];
   outras: Hipotese[];
+  /** Diferenciais da 1ª hipótese, da fonte lida, que a lista ainda não mostrou. */
+  diferencial: Ficha[];
   /** O que mais separa uma hipótese da outra. */
   perguntas: string[];
   /** Graves que o quadro lembra e que ainda não têm ficha no app. */
@@ -51,7 +53,6 @@ export const REPETIDAS: Record<string, string> = {
   hiponatremia: "hiponatremia-guia",
   celulite: "celulite-guia",
   sepse: "sepse-guia",
-  "itu-complicada-associada-cateter": "pielonefrite",
 };
 
 const IGNORAR = new Set(["descontaminacao", "derivacao", "dialise", "mgus", "iltb"]);
@@ -79,6 +80,9 @@ const SO_EM: Record<string, string[]> = {
   "acidente-laquetico": ["picada_cobra"],
   "doenca-falciforme": ["falciforme"],
   "abstinencia-alcool": ["alcool", "parou_beber"],
+  "intox-cocaina": ["cocaina", "midriase"],
+  "intox-benzodiazepinico": ["benzodiazepinico", "ingestao_remedio"],
+  "intox-paracetamol": ["paracetamol", "ingestao_remedio"],
 };
 const INFARTO = new Set(["iam", "sca-sem-supra"]);
 const ATIPICO = ["idoso", "ant_dm", "mulher"];
@@ -327,8 +331,16 @@ export function criarMotor(fichas: Ficha[]) {
       .map(([id]) => id);
   }
 
-  return function investigar(texto: string): Resultado {
-    const leitura = ler(texto);
+  /** `marcados`: o que o médico tocou na tela (tem / não tem). Vale mais que o texto. */
+  return function investigar(texto: string, marcados: Record<string, boolean> = {}): Resultado {
+    const lido = ler(texto);
+    const sim = Object.keys(marcados).filter((id) => marcados[id]);
+    const nao = Object.keys(marcados).filter((id) => !marcados[id]);
+    const leitura: Leitura = {
+      ...lido,
+      tem: [...new Set([...lido.tem.filter((id) => !nao.includes(id)), ...sim])],
+      naoTem: [...new Set([...lido.naoTem.filter((id) => !sim.includes(id)), ...nao])],
+    };
     const todos = new Set([...leitura.tem, ...leitura.tem.flatMap(linhagem)]);
     const lembrar = (semFicha as SemFicha[]).filter((d) =>
       d.exige.every((e) => e.split("|").some((id) => todos.has(id))),
@@ -340,6 +352,7 @@ export function criarMotor(fichas: Ficha[]) {
         semFicha: lembrar,
         perigosas: [],
         outras: [],
+        diferencial: [],
         perguntas: [],
         situacao: "vazio",
       };
@@ -361,8 +374,9 @@ export function criarMotor(fichas: Ficha[]) {
       return {
         leitura,
         semFicha: lembrar,
-        perigosas: doAlvo.filter((h) => h.grave).slice(0, 6),
+        perigosas: doAlvo.filter((h) => h.grave).slice(0, 8),
         outras: doAlvo.filter((h) => !h.grave).slice(0, 4),
+        diferencial: [],
         perguntas: perguntar(doAlvo, leitura),
         situacao: "um-achado",
       };
@@ -376,19 +390,30 @@ export function criarMotor(fichas: Ficha[]) {
         semFicha: lembrar,
         perigosas: [],
         outras: [],
+        diferencial: [],
         perguntas: perguntar(hs, leitura),
         situacao: "nada-bate",
       };
     }
+    const perigosas = uteis.filter((h) => h.grave).slice(0, 5);
+    const outras = uteis.filter((h) => !h.grave && h.nota >= melhor * 0.4).slice(0, 5);
+    const vistas = new Set([...perigosas, ...outras].map((h) => h.ficha.id));
     return {
       leitura,
       semFicha: lembrar,
-      perigosas: uteis.filter((h) => h.grave).slice(0, 5),
-      outras: uteis.filter((h) => !h.grave && h.nota >= melhor * 0.4).slice(0, 5),
+      perigosas,
+      outras,
+      diferencial: diferenciais(fichas, uteis[0].ficha.id).filter((f) => !vistas.has(f.id)),
       perguntas: perguntar(uteis, leitura),
       situacao: "ok",
     };
   };
+}
+
+/** Diferenciais escritos com fonte para a ficha. */
+export function diferenciais(fichas: Ficha[], id: string): Ficha[] {
+  const p = PERFIS[id] ?? PERFIS[REPETIDAS[id] ?? ""];
+  return (p?.diferenciais ?? []).flatMap((d) => fichas.find((f) => f.id === d) ?? []);
 }
 
 /** Busca por nome, CID ou remédio, sem depender de acento. */
