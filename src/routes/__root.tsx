@@ -34,7 +34,7 @@ export const Route = createRootRoute({
             <script
               dangerouslySetInnerHTML={{
                 __html:
-                  "try{var p=JSON.parse(localStorage.getItem('plantao-prefs')||'{}');document.documentElement.dataset.tema=p.tema==='claro'?'claro':'escuro';document.documentElement.dataset.fonte=p.fonte==='sm'||p.fonte==='lg'?p.fonte:'md';}catch(e){document.documentElement.dataset.tema='escuro';document.documentElement.dataset.fonte='md';}",
+                  "try{var p=JSON.parse(localStorage.getItem('plantao-prefs')||'{}');document.documentElement.dataset.tema=p.tema==='claro'?'claro':'escuro';document.documentElement.dataset.fonte=p.fonte==='sm'||p.fonte==='md'?p.fonte:'lg';}catch(e){document.documentElement.dataset.tema='escuro';document.documentElement.dataset.fonte='lg';}",
               }}
             />
             <Shell>

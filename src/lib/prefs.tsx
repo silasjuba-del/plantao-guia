@@ -6,7 +6,7 @@ export type Fonte = "sm" | "md" | "lg";
 type Prefs = { tema: Tema; fonte: Fonte };
 
 const KEY = "plantao-prefs";
-const PADRAO: Prefs = { tema: "escuro", fonte: "md" };
+const PADRAO: Prefs = { tema: "escuro", fonte: "lg" };
 
 function gravar(prefs: Prefs) {
   document.documentElement.dataset.tema = prefs.tema;
@@ -20,7 +20,7 @@ function ler(): Prefs {
     if (!raw) return PADRAO;
     const data = JSON.parse(raw) as Partial<Prefs>;
     const tema = data.tema === "claro" ? "claro" : "escuro";
-    const fonte = data.fonte === "sm" || data.fonte === "lg" ? data.fonte : "md";
+    const fonte = data.fonte === "sm" || data.fonte === "md" ? data.fonte : "lg";
     return { tema, fonte };
   } catch {
     return PADRAO;
