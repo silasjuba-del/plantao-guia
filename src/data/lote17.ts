@@ -593,11 +593,17 @@ export const lote17: Ficha[] = [
     cid: "T42.4",
     sinonimos: ["flumazenil"],
     sintomas: ["O capítulo não descreve o coma. É a dose do flumazenil."],
-    diagnostico: "Dose teste e, se for o caso, manutenção em bomba. Sem intervalo entre doses teste.",
-    foco: "Adulto: 0,3 mg EV de teste, no máximo 3 mg acumulados. Criança: 0,01 mg/kg, no máximo 1 mg acumulado.",
-    alarmes: [],
-    nao_fazer: ["Não inventar de quanto em quanto tempo repetir a dose teste"],
-    fontes: [FONTE],
+    diagnostico: "Clínico. Se não melhorar com doses repetidas de flumazenil, pensar em outra causa.",
+    foco: "Suporte e via aérea primeiro. Flumazenil não é rotina. Adulto: 0,3 mg EV, repetir a cada 60 segundos se preciso, no máximo 2 mg.",
+    alarmes: ["Convulsão ou arritmia após o flumazenil", "A sonolência pode voltar: observar", "Traumatismo craniano e hepatopatia grave: cautela"],
+    nao_fazer: [
+      "Não usar flumazenil em dependente de benzodiazepínico nem em epiléptico que toma benzodiazepínico: risco de convulsão",
+      "Não usar flumazenil na suspeita de intoxicação por tricíclico: risco de convulsão e arritmia",
+    ],
+    fontes: [
+      FONTE,
+      "Doses, intervalo, teto, infusão e contraindicações: bula do Lanexat. Tricíclico como contraindicação formal: bula americana do flumazenil, que aceita até 3 mg.",
+    ],
     confianca: "media",
     receitas: [
       {
@@ -606,13 +612,13 @@ export const lote17: Ficha[] = [
         imprimivel: true,
         cenario: "Flumazenil. Ampola de 0,5 mg/5 mL.",
         linhas: [
-          "Dose teste na criança: 0,01 mg/kg EV. Dose máxima acumulada de 1 mg.",
-          "Dose teste no adulto: 0,3 mg EV. Dose máxima acumulada de 3 mg.",
-          "Manutenção: 0,2 a 1 mg/h em infusão contínua.",
+          "Criança acima de 1 ano: 0,01 mg/kg EV, até 0,2 mg por dose. Repetir a cada 60 segundos, até 4 vezes. Máximo de 0,05 mg/kg ou 1 mg, o que for menor.",
+          "Adulto: 0,3 mg (3 mL) EV. Repetir a cada 60 segundos se preciso. Máximo de 2 mg no total.",
+          "Se a sonolência voltar: 0,1 a 0,4 mg/h em infusão contínua.",
         ],
         duracao: "A manutenção é em mg/h. Sem prazo de horas totais.",
         quantidade: "0,3 mg no adulto. 0,01 mg/kg na criança.",
-        ajustes: "A ampola é 0,5 mg em 5 mL. A linha do adulto não converte 0,3 mg em mililitro.",
+        ajustes: "A ampola é 0,5 mg em 5 mL, ou 0,1 mg/mL. Fígado: titular com cuidado, o efeito dura mais. A dose da criança vem da reversão de sedação.",
         alternativa: "",
         farmacos: ["flumazenil"],
         confianca: "media",
@@ -931,15 +937,18 @@ export const lote17: Ficha[] = [
     nome: "Acidente laquético",
     cid: "T63.0",
     sinonimos: ["surucucu", "lachesis"],
-    sintomas: ["Moderado: diarreia, sudorese, coagulopatia leve, dor local intensa, edema progressivo.", "Grave: choque, sangramento de gengiva ou do tubo digestivo, necrose rápida."],
+    sintomas: ["Moderado: dor, edema e sinais locais, podendo sangrar, SEM manifestação vagal.", "Grave: quadro local intenso, hemorragia intensa ou qualquer manifestação vagal (náusea, vômito, cólica, diarreia, bradicardia, hipotensão, choque). Sudorese junto pesa para grave."],
     diagnostico: "Só há moderado e grave. Não há dose de acidente leve.",
     foco: "10 ampolas no moderado, 20 no grave, na razão 1:4, a 8 a 12 mL/min.",
-    alarmes: ["Choque", "Sangramento ativo", "Necrose rápida"],
+    alarmes: ["Diarreia, vômito, cólica, bradicardia ou hipotensão já é grave: 20 ampolas", "Choque", "Sangramento ativo", "Necrose rápida"],
     nao_fazer: [
       "Não inventar a dose do leve",
       "Não copiar os 20 a 60 minutos da coral: esta página só escreve a velocidade",
     ],
-    fontes: [FONTE],
+    fontes: [
+      FONTE,
+      "Gravidade e ampolas: PCDT de acidentes ofídicos, Conitec, e Guia de Vigilância em Saúde, Ministério da Saúde.",
+    ],
     confianca: "media",
     receitas: [
       {
@@ -948,8 +957,8 @@ export const lote17: Ficha[] = [
         imprimivel: true,
         cenario: "Soro antibotrópico-laquético. Frasco-ampola de 10 mL.",
         linhas: [
-          "Moderado: 10 ampolas (100 mL) IV.",
-          "Grave: 20 ampolas (200 mL) IV.",
+          "Moderado, sem manifestação vagal: 10 ampolas (100 mL) IV.",
+          "Grave, com hemorragia intensa ou qualquer manifestação vagal: 20 ampolas (200 mL) IV.",
           "Diluir em SF 0,9% ou SG 5% na razão 1:4. Exemplo: 10 ampolas mais 400 mL de SF, 500 mL no total.",
           "Infundir a 8 a 12 mL/min, com cautela no cardiopata.",
         ],

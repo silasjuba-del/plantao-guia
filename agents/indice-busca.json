@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-28T20:53:58.465Z",
+  "gerado_em": "2026-12-29T15:32:19.468Z",
   "fichas_plantao": 360,
   "contagem": {
     "plantao_lotes": 313,
@@ -1394,8 +1394,7 @@
       ],
       "farmacos": [
         "hidrocortisona",
-        "levotiroxina",
-        "liotironina"
+        "levotiroxina"
       ],
       "doses": [
         "Pela dose e pelo tempo da linha."
