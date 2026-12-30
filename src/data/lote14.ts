@@ -128,16 +128,19 @@ export const lote14: Ficha[] = [
     nome: "Fratura exposta",
     cid: "T79.3",
     sinonimos: ["Gustilo", "fratura aberta"],
-    sintomas: ["A classificação é pelo tamanho da lesão, não por febre ou secreção."],
+    sintomas: ["A classificação olha tamanho da ferida, energia do trauma, contaminação e artéria. Alta energia ou contaminação grosseira é tipo III, mesmo com ferida pequena."],
     diagnostico:
-      "Dose de ataque pela classificação de Gustilo e Anderson. Tipo I: lesão puntiforme menor que 1 cm. Tipo II: 1 a 10 cm. Tipo III: maior que 10 cm. Trauma em área rural, campo ou fazenda: acrescentar um dos dois anaeróbios.",
+      "Dose de ataque pela classificação de Gustilo e Anderson. Tipo I: menor que 1 cm, limpa. Tipo II: 1 a 10 cm. Tipo III: maior que 10 cm, OU alta energia, OU contaminação grosseira, OU lesão de artéria (IIIC). Trauma em área rural, campo ou fazenda: acrescentar um dos dois anaeróbios.",
     foco: "Cefazolina no tipo I. Clindamicina e gentamicina nos tipos II e III. Sem intervalo na dose de ataque.",
-    alarmes: ["Área rural, campo ou fazenda"],
+    alarmes: ["Área rural, campo ou fazenda. Sem pulso no membro: chamar a cirurgia vascular já"],
     nao_fazer: [
       "Não inventar de 8/8 h na cefazolina, na clindamicina nem na gentamicina: esta página não traz",
       "Não tratar penicilina e metronidazol como soma: o texto escreve ou",
     ],
-    fontes: [FONTE],
+    fontes: [
+      FONTE,
+      "Correção de 30/12/2026, conferida em: Fraturas expostas: classificação e manejo (BVS); Einstein, pathway de fraturas expostas; EAST, antibiótico na fratura exposta; StatPearls, NBK448083; University of South Alabama, protocolo.",
+    ],
     confianca: "media",
     receitas: [
       {
@@ -146,11 +149,13 @@ export const lote14: Ficha[] = [
         imprimivel: true,
         cenario: "Dose de ataque. Gustilo e Anderson.",
         linhas: [
-          "Tipo I, lesão menor que 1 cm, puntiforme: cefazolina 2 g EV.",
-          "Tipo II, lesão entre 1 e 10 cm, e tipo III, lesão maior que 10 cm: clindamicina 600 mg EV.",
+          "Tipo I, lesão menor que 1 cm, limpa e de baixa energia: cefazolina 2 g EV.",
+          "Tipo II, lesão entre 1 e 10 cm, e tipo III (maior que 10 cm, alta energia, contaminação grosseira ou lesão de artéria): clindamicina 600 mg EV.",
           "Gentamicina 240 mg EV.",
           "Se o trauma foi em área rural, campo ou fazenda, adicionar penicilina 2.000.000 UI a cada 4 horas.",
           "Ou metronidazol 500 mg a cada 6 horas.",
+          "Tétano: conferir a vacina e dar o reforço. Ferida suja com vacina incompleta ou desconhecida: vacina e imunoglobulina.",
+          "Antibiótico na primeira hora. Chamar a ortopedia para limpeza no centro cirúrgico.",
         ],
         duracao: "Ataque sem prazo. Penicilina e metronidazol têm intervalo e não têm número de dias.",
         quantidade: "2 g, 600 mg e 240 mg, cada um sem a cada. Penicilina sem via. Metronidazol sem via.",

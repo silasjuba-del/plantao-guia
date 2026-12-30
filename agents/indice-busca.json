@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-29T15:32:19.468Z",
+  "gerado_em": "2026-12-30T08:50:39.980Z",
   "fichas_plantao": 360,
   "contagem": {
     "plantao_lotes": 313,
@@ -1982,7 +1982,8 @@
       "farmacos": [
         "oseltamivir",
         "nirmatrelvir",
-        "ritonavir"
+        "ritonavir",
+        "dexametasona"
       ],
       "doses": [
         "Pela dose e pelo tempo da linha."
@@ -2147,7 +2148,10 @@
         "varfarina",
         "manitol",
         "esmolol",
-        "nitroprussiato"
+        "nitroprussiato",
+        "complexo protrombínico",
+        "vitamina K",
+        "idarucizumabe"
       ],
       "doses": [
         "Pela dose e pelo tempo da linha."
@@ -3626,7 +3630,8 @@
         "TACO"
       ],
       "farmacos": [
-        "adrenalina"
+        "adrenalina",
+        "furosemida"
       ],
       "doses": [
         "Pela dose e pelo tempo da linha."
@@ -4552,7 +4557,7 @@
         "diazepam"
       ],
       "doses": [
-        "1 a 2 ampolas por bolus.",
+        "1 a 6 mg = 2 a 12 ampolas de 0,5 mg, ou 4 a 24 ampolas de 0,25 mg, no primeiro bolus.",
         "1 a 2 g no ataque."
       ]
     },
@@ -4573,7 +4578,7 @@
         "diazepam"
       ],
       "doses": [
-        "Midazolam 3 mg. Diazepam: 5 mL da diluição."
+        "Midazolam 3 mg. Diazepam 5 mg = 1 mL."
       ]
     },
     {
@@ -4638,7 +4643,7 @@
       ],
       "doses": [
         "4 ampolas de glicose a 50%, sem mililitro por ampola. 1 frasco de 500 mL.",
-        "5 mL da diluição do diazepam, que a linha chama de 5 mg. Midazolam: 2 mg, sem dizer o mililitro de cada apresentação."
+        "Haloperidol 2,5 mg = 0,5 mL. Diazepam 5 mg = 1 mL. Midazolam 2 mg = 2 mL da de 1 mg/mL ou 0,4 mL da de 5 mg/mL."
       ]
     },
     {
@@ -4738,7 +4743,7 @@
         "cloreto de sódio"
       ],
       "doses": [
-        "5, 10 ou 20 ampolas."
+        "5, 10 ou 20 frascos de 10 mL."
       ]
     },
     {
@@ -4805,7 +4810,7 @@
       ],
       "doses": [
         "dT 0,5 mL. SAT 5.000 ou 20.000 UI. IGHAT 250 ou 500 UI.",
-        "O cabeçalho da penicilina é 1.000.0000 UI. A linha manda 2.000.000 UI."
+        "Metronidazol: 500 mg por dose. Penicilina: 2.000.000 UI por dose."
       ]
     },
     {
@@ -5081,6 +5086,7 @@
       ],
       "farmacos": [
         "gluconato de cálcio",
+        "sulfato de magnésio",
         "cálcio"
       ],
       "doses": [
@@ -5784,13 +5790,12 @@
       "farmacos": [
         "dipirona",
         "ondansetrona",
-        "simeticona",
         "cloreto de sódio",
         "glicose",
         "cloreto de potássio"
       ],
       "doses": [
-        "1 comprimido de dipirona a cada 6 horas. 60 a 80 gotas de simeticona."
+        "1 ampola de dipirona a cada 6 horas."
       ]
     },
     {
@@ -5834,10 +5839,12 @@
       ],
       "farmacos": [
         "dipirona",
-        "bromoprida",
         "ondansetrona",
         "morfina",
-        "enoxaparina"
+        "enoxaparina",
+        "heparina",
+        "cloreto de sódio",
+        "glicose"
       ],
       "doses": [
         "4 mL da morfina diluída. Enoxaparina 1 mg/kg."
@@ -6137,7 +6144,7 @@
         "aspartato de ornitina"
       ],
       "doses": [
-        "1 comprimido por tomada no antibiótico. 1 envelope na ornitina."
+        "1 comprimido por tomada no antibiótico. Ornitina: ampola de 5 g, IV."
       ]
     },
     {
@@ -6309,7 +6316,8 @@
         "taquicardia de complexo largo"
       ],
       "farmacos": [
-        "amiodarona"
+        "amiodarona",
+        "sulfato de magnésio"
       ],
       "doses": [
         "Até 6 ampolas de amiodarona 150 mg/3 mL na impregnação"
@@ -6439,7 +6447,7 @@
         "tramadol"
       ],
       "doses": [
-        "Midazolam 5 mg, cefazolina 2 g, escetamina a conferir na ampola",
+        "Midazolam 1 ampola (não aplicar inteira de uma vez), cefazolina 2 g, escetamina a conferir na ampola",
         "Ampolas conforme a prescrição horária"
       ]
     },

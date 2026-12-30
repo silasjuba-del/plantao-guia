@@ -10,8 +10,8 @@
     "fichas": 360,
     "ultima_ficha": "sindrome-catatonica",
     "fonte_drive": "1XWTb-a1Q2JOufXHuCU7SJ2S2hVNmLPQX",
-    "nota": "Quatro fichas corrigidas com fonte: mixedema oral, laquético, benzodiazepínico, crise adrenal. Total 360. 48 linhas marcadas NÃO CONFIRMADA.",
-    "em": "2026-12-29T15:32:34.142Z",
+    "nota": "33 fichas corrigidas com fonte (4 graves: abdome obstrutivo, abdome vascular, TV, pneumotórax). Total 360. 48 linhas marcadas NÃO CONFIRMADA.",
+    "em": "2026-12-30T08:50:40.018Z",
     "agente": "claude",
     "worktree": "principal"
   },
@@ -148,6 +148,23 @@
         "fonte_drive": "1XWTb-a1Q2JOufXHuCU7SJ2S2hVNmLPQX",
         "nota": "Quatro fichas corrigidas com fonte: mixedema oral, laquético, benzodiazepínico, crise adrenal. Total 360. 48 linhas marcadas NÃO CONFIRMADA.",
         "em": "2026-12-29T15:32:34.142Z",
+        "agente": "claude",
+        "worktree": "principal"
+      }
+    },
+    {
+      "agente": "claude",
+      "worktree": "principal",
+      "branch": "corrige-33-fichas",
+      "desde": "2026-12-30T08:50:39.937Z",
+      "ate": "2026-12-30T08:50:40.062Z",
+      "parou_em": {
+        "lote": "Lote 19",
+        "fichas": 360,
+        "ultima_ficha": "sindrome-catatonica",
+        "fonte_drive": "1XWTb-a1Q2JOufXHuCU7SJ2S2hVNmLPQX",
+        "nota": "33 fichas corrigidas com fonte (4 graves: abdome obstrutivo, abdome vascular, TV, pneumotórax). Total 360. 48 linhas marcadas NÃO CONFIRMADA.",
+        "em": "2026-12-30T08:50:40.018Z",
         "agente": "claude",
         "worktree": "principal"
       }
