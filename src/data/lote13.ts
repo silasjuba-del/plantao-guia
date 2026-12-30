@@ -448,7 +448,7 @@ export const lote13: Ficha[] = [
     foco: "Anti-inflamatório mais dipirona. Opioide só se a dor não ceder.",
     alarmes: ["Mais de 10 mm: procedimento cirúrgico", "Febre ou anúria com cálculo: desobstruir na urgência e iniciar antibiótico"],
     nao_fazer: [
-      "Não dar anti-inflamatório com creatinina alta, sangramento, úlcera ou no 3º trimestre",
+      "Não dar anti-inflamatório com creatinina alta, sangramento, úlcera ou na gestação. A partir de 20 semanas o risco para o feto é maior; no 3º trimestre é contraindicado",
       "Não usar petidina",
       "Não somar tramadol e morfina",
     ],
@@ -458,6 +458,7 @@ export const lote13: Ficha[] = [
       "EAU, urolitíase 2026: anti-inflamatório e dipirona primeiro, opioide depois, alfabloqueador no cálculo distal de 5 a 10 mm, urgência se infecção ou anúria.",
       "Bula do cetoprofeno IV. MSF: morfina, tramadol e ondansetrona injetáveis.",
       "Bromoprida e tansulosina: doses do guia, não confirmadas em bula aberta.",
+      "Correção de 30/12/2026, conferida em: Bula, Profenid (cetoprofeno); FDA 2020, anti-inflamatório a partir de 20 semanas; EAU, urolitíase; NICE NG118, cálculo renal e ureteral.",
     ],
     confianca: "media",
     receitas: [
@@ -465,7 +466,7 @@ export const lote13: Ficha[] = [
         id: "ureter.vo",
         porta: "APS",
         imprimivel: true,
-        cenario: "Uso oral.",
+        cenario: "Uso oral. Sem gestação, sem doença renal, sem úlcera. Mulher em idade fértil: afastar gravidez antes. Gestante com cólica: hospital e ultrassom.",
         linhas: [
           "Dipirona [Novalgina] 1 g. Tomar 1 comprimido a cada 6 horas.",
           "Cetoprofeno [Profenid] 100 mg. Tomar 1 comprimido a cada 12 horas, por 5 dias.",

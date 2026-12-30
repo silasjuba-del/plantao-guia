@@ -356,7 +356,8 @@
       "Tenecteplase, alteplase, clopidogrel, enoxaparina e heparina com fibrinolítico: diretriz ESC 2023, tabela suplementar S10.",
       "Contraindicações ao fibrinolítico: revisão de infarto com supra, PMC8128486.",
       "Nitroglicerina e morfina: Manual Merck.",
-      "Enoxaparina e ticagrelor no rim e no fígado: bulas (FDA)."
+      "Enoxaparina e ticagrelor no rim e no fígado: bulas (FDA).",
+      "Correção de 30/12/2026, conferida em: Manual MSD, infarto agudo do miocárdio; Revisão de infarto com supra (Int J Angiol 2021)."
     ],
     "confianca": "media",
     "receitas": [
@@ -430,7 +431,7 @@
         "id": "iam.fibrinolise",
         "porta": "HOSPITAL",
         "imprimivel": true,
-        "cenario": "ICP não cabe no tempo e não há contraindicação.",
+        "cenario": "Sintoma há até 12 horas, ICP não cabe no tempo e não há contraindicação.",
         "linhas": [
           "Tenecteplase IV, bolus único de 5 a 10 s: menos de 60 kg, 30 mg; 60 a 69 kg, 35 mg; 70 a 79 kg, 40 mg; 80 a 89 kg, 45 mg; 90 kg ou mais, 50 mg. A partir de 75 anos: metade da dose.",
           "Ou alteplase: 15 mg IV em bolus, depois 0,75 mg/kg em 30 min (máximo 50 mg), depois 0,5 mg/kg em 60 min (máximo 35 mg). Não é a dose do AVC.",
@@ -442,7 +443,7 @@
         "duracao": "Enoxaparina até a revascularização ou a alta, no máximo 8 dias.",
         "quantidade": "",
         "ajustes": "Contraindicação absoluta ao fibrinolítico: hemorragia intracraniana prévia, tumor ou malformação vascular cerebral, AVC isquêmico há menos de 3 meses, trauma grave de crânio ou face há menos de 3 meses, cirurgia de crânio ou coluna há menos de 2 meses, suspeita de dissecção, sangramento ativo e hipertensão grave que não cede. Rim, ClCr abaixo de 30: enoxaparina 1 mg/kg SC de 24/24 h. Fígado: doença hepática grave contraindica a tenecteplase. Efeitos: sangramento, inclusive cerebral, e arritmia de reperfusão.",
-        "alternativa": "Contraindicação: transferir para ICP mesmo fora do tempo ideal.",
+        "alternativa": "Contraindicação ou mais de 12 horas de sintoma: não trombolisar, transferir para ICP.",
         "farmacos": [
           "tenecteplase",
           "alteplase",
@@ -591,7 +592,7 @@
       "Tosse, febre, escarro, dor pleurítica, falta de ar",
       "Confusão no idoso"
     ],
-    "diagnostico": "Quadro agudo mais achado focal no exame ou na imagem. CRB-65: confusão, frequência respiratória ≥ 30, PA baixa, 65 anos ou mais. Zero a 1, sem comorbidade grave, pode ser ambulatorial. A partir de 3, hospital.",
+    "diagnostico": "Quadro agudo mais achado focal no exame ou na imagem. CRB-65, 1 ponto cada: confusão, frequência respiratória ≥ 30, PAS abaixo de 90 ou PAD até 60, 65 anos ou mais. Zero: ambulatorial. Um: ambulatorial só se estável, sem comorbidade descompensada e com retorno garantido. Dois ou mais, ou SpO2 abaixo de 92%: hospital.",
     "foco": "Amoxicilina é o Access do básico. Azitromicina é Watch e não é a primeira linha de todo mundo. No hospital, ceftriaxona mais azitromicina. Duração mínima clássica de 5 dias, interromper quando estável.",
     "alarmes": [
       "Saturação baixa, FR ≥ 30, hipotensão, confusão",
@@ -604,7 +605,8 @@
     "fontes": [
       "IDSA/ATS 2019: amoxicilina 1 g de 8/8 h no ambulatorial sem comorbidade; betalactâmico mais macrolídeo no hospital; duração ≥ 5 dias se estável",
       "Protocolo municipal de Ribeirão Preto: amoxicilina 500 mg de 8/8 h por 5 a 7 dias no CRB-65 0–1",
-      "Rename 2024: amoxicilina 500 mg, azitromicina 500 mg, ceftriaxona 1 g"
+      "Rename 2024: amoxicilina 500 mg, azitromicina 500 mg, ceftriaxona 1 g",
+      "Correção de 30/12/2026, conferida em: NICE NG250, pneumonia; SBPT 2018, pneumonia adquirida na comunidade; ATS/IDSA 2019, tabela do tratamento ambulatorial; Einstein, protocolo de pneumonia; Curitiba, pneumonia em adultos na APS."
     ],
     "confianca": "media",
     "receitas": [
@@ -621,7 +623,7 @@
         "duracao": "5 dias",
         "quantidade": "30 comprimidos de 500 mg no esquema de 1 g",
         "ajustes": "Alongar o intervalo na TFG baixa. Não manter 1 g de 8 em 8 horas na DRC avançada sem recalcular. Alergia imediata a penicilina: não usar esta linha. Azitromicina 500 mg, 1 comprimido ao dia por 3 dias, sabendo que é Watch e que há resistência de pneumococo a macrolídeo.",
-        "alternativa": "Com comorbidade (DPOC, diabetes, cardiopatia) e ainda ambulatorial: amoxicilina + clavulanato 500 mg + 125 mg, 1 comprimido de 8 em 8 horas, por 7 dias. Azitromicina só se o protocolo local pedir cobertura de atípico.",
+        "alternativa": "Com comorbidade (DPOC, diabetes, cardiopatia) e ainda ambulatorial: amoxicilina + clavulanato 500 mg + 125 mg, 1 comprimido de 8 em 8 horas, mais azitromicina 500 mg, 1 vez ao dia, por 5 a 7 dias. Azitromicina prolonga o QT.",
         "farmacos": [
           "amoxicilina"
         ],

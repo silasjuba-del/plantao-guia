@@ -60,8 +60,8 @@ export const lote10: Ficha[] = [
     sinonimos: ["TV", "taquicardia de complexo largo"],
     sintomas: ["Palpitação", "Tontura, dor torácica ou dispneia se instável"],
     diagnostico:
-      "Estável: amiodarona em ataque e depois impregnação. Instável: cardioversão elétrica sincronizada. O guia traz um descompasso de conta no ataque — está marcado na receita.",
-    foco: "Estável: amiodarona. Instável: CVE. Suspender se bloquear o AV.",
+      "Monomórfica estável: amiodarona em ataque e depois impregnação; se falhar, cardioversão sincronizada. Monomórfica instável: cardioversão sincronizada, 100 J. Polimórfica sustentada: choque não sincronizado, na hora. Sem pulso: ficha da parada.",
+    foco: "Monomórfica estável: amiodarona. Monomórfica instável: cardioversão sincronizada. Polimórfica: choque não sincronizado. Torsades: magnésio. Suspender se bloquear o AV.",
     alarmes: [
       "Instabilidade: hipotensão ou choque, rebaixamento, dor anginosa, dispneia cardíaca",
       "Bloqueio atrioventricular durante a infusão: parar a amiodarona",
@@ -69,15 +69,20 @@ export const lote10: Ficha[] = [
     nao_fazer: [
       "Não tratar instável com infusão",
       "Não continuar a amiodarona se aparecer bloqueio AV",
+      "Não dar amiodarona na torsades nem com QT longo",
     ],
-    fontes: ["Bula da amiodarona IV (DailyMed): 150 mg em 10 minutos, 1 mg/min por 6 horas e 0,5 mg/min por 18 horas.", FONTE],
+    fontes: [
+      "Bula da amiodarona IV (DailyMed): 150 mg em 10 minutos, 1 mg/min por 6 horas e 0,5 mg/min por 18 horas.",
+      FONTE,
+      "Correção de 30/12/2026, conferida em: AHA 2025, suporte avançado de vida no adulto; AHA 2025, algoritmo de cardioversão elétrica; AHA 2025, algoritmo de taquicardia com pulso; Manual MSD, torsades de pointes; Bula da amiodarona IV (DailyMed).",
+    ],
     confianca: "media",
     receitas: [
       {
         id: "tv.estavel",
         porta: "PS",
         imprimivel: true,
-        cenario: "TV com pulso, hemodinamicamente estável.",
+        cenario: "TV monomórfica com pulso, hemodinamicamente estável, sem QT longo.",
         linhas: [
           "Ataque: amiodarona 150 mg/3 mL, 1 ampola (150 mg) em 100 mL de SG 5%, IV em 10 minutos.",
           "Se a TV voltar, repetir 150 mg em 10 minutos.",
@@ -87,8 +92,11 @@ export const lote10: Ficha[] = [
         quantidade: "Até 6 ampolas de amiodarona 150 mg/3 mL na impregnação",
         ajustes:
           "Vigiar pressão, QT e condução. Se falhar, CVE sincronizada.",
-        alternativa: "Instável: cardioversão elétrica sincronizada, sem passar pela infusão.",
-        farmacos: ["amiodarona"],
+        alternativa: "Monomórfica instável: cardioversão sincronizada, 100 J, sem passar pela infusão. Polimórfica sustentada: choque não sincronizado, na carga máxima do aparelho. Torsades (QT longo): sulfato de magnésio 2 g IV em 1 a 2 minutos; não usar amiodarona.",
+        farmacos: [
+          "amiodarona",
+          "sulfato de magnésio",
+        ],
         confianca: "media",
       },
     ],
@@ -169,6 +177,7 @@ export const lote10: Ficha[] = [
       FONTE,
       "Furosemida na insuficiência cardíaca aguda: 1 a 2 vezes a dose oral de casa; 20 a 40 mg em quem nunca usou (protocolo ENACT-HF). Bula da furosemida injetável 10 mg/mL.",
       "O guia trazia a metade da dose oral. Corrigido na revisão.",
+      "Correção de 30/12/2026, conferida em: Nitroglicerina em dose alta no edema agudo (PMC6009803); Universidade de Illinois, nitroglicerina em dose alta no SCAPE; Swiss Medical Weekly, protocolo de diurético na IC aguda; Revisão da IC aguda com tabela de recomendações; Revisão de VNI (PMC6186545).",
     ],
     confianca: "alta",
     receitas: [
@@ -182,15 +191,15 @@ export const lote10: Ficha[] = [
           "Volume corrente baixo: subir a pressão de suporte para lavar CO2.",
           "Acoplado: desmamar a PS de 2 em 2. Dessaturação: mais PEEP, teto 8. Acima disso, pensar em IOT. Retendo CO2, não subir PEEP.",
           "Nitroglicerina (Tridil) 50 mg/10 mL: 1 ampola em 240 mL de SF 0,9% (200 mcg/mL).",
-          "Bolus conforme a PAS: 160–179 mmHg = 3 mL; 180–199 = 4 mL; acima de 200 = 5 mL.",
+          "Bolus em 2 minutos, conforme a PAS: 160–179 mmHg = 3 mL (600 mcg); 180–199 = 4 mL (800 mcg); 200 ou mais = 5 mL (1.000 mcg).",
           "Manutenção 30 mL/h. Se a PAS cair, manter. Se não cair, subir 6 mL/h a cada 10 minutos.",
         ],
         duracao: "Até sair do edema hiperagudo",
         quantidade: "1 ampola de nitroglicerina 50 mg/10 mL",
         ajustes:
-          "Esses bolus são só do SCAPE. O guia manda não usá-los na hipervolemia.",
+          "Esses bolus são só do SCAPE. O guia manda não usá-los na hipervolemia. Nitroglicerina: não usar com PAS abaixo de 90, infarto de VD, estenose aórtica grave, miocardiopatia hipertrófica obstrutiva, sildenafila há menos de 24 h ou tadalafila há menos de 48 h.",
         alternativa:
-          "Nitroprussiato 50 mg/2 mL: 1 ampola em 248 mL de SF (200 mcg/mL), começar 5 mL/h, 0,25 a 0,5 mcg/kg/min, teto 10. Ou 2 ampolas em 246 mL (400 mcg/mL), começar 2 a 3 mL/h.",
+          "Nitroprussiato 50 mg/2 mL: 1 ampola em 248 mL de SF (200 mcg/mL), começar 5 mL/h, 0,25 a 0,5 mcg/kg/min, teto 10 por no máximo 10 minutos (risco de cianeto). Ou 2 ampolas em 246 mL (400 mcg/mL), começar 2 a 3 mL/h.",
         farmacos: ["nitroglicerina"],
         confianca: "alta",
       },
@@ -369,7 +378,11 @@ export const lote10: Ficha[] = [
       "Não repetir midazolam ou cetamina sem olhar a resposta",
       "Não assumir que 1 mL de escetamina 50 mg/mL seja 5 mg",
     ],
-    fontes: ["Descompressão imediata: conduta padrão, sem leitura de fonte nesta conferência.", FONTE],
+    fontes: [
+      "Descompressão imediata: conduta padrão, sem leitura de fonte nesta conferência.",
+      FONTE,
+      "Correção de 30/12/2026, conferida em: Bula do midazolam, Fresenius Kabi Brasil; Bula do midazolam (DailyMed); Manual Merck, sedação para procedimento; Bula da escetamina, Cristália; Revisão da cetamina na emergência (PMC6493613).",
+    ],
     confianca: "media",
     receitas: [
       {
@@ -378,14 +391,14 @@ export const lote10: Ficha[] = [
         imprimivel: true,
         cenario: "Sedação e antibiótico no momento da drenagem, como o guia escreve.",
         linhas: [
-          "Hipertensivo: descomprimir na hora, com agulha ou toracostomia digital, sem esperar radiografia e sem esperar sedação. Oxigênio. Depois, drenar.",
-          "Midazolam 5 mg/mL: 1 mL (5 mg) IV e acompanhar. Repetir com cautela se agitar.",
+          "Hipertensivo: descomprimir na hora, com agulha ou toracostomia digital, sem esperar radiografia e sem esperar sedação. Local: 4º ou 5º espaço intercostal, entre a linha axilar anterior e a média; ou 2º espaço, na linha hemiclavicular. Agulha 14 ou 16, de 8 cm se houver. Oxigênio. Depois, drenar.",
+          "Midazolam 5 mg/mL: até 60 anos, 2 a 2,5 mg (0,4 a 0,5 mL) IV lento, 1 mg a cada 30 segundos. Esperar pelo menos 2 minutos; se preciso, mais 1 mg. Total em geral até 5 mg. Com 60 anos ou mais, ou debilitado: 0,5 a 1 mg (0,1 a 0,2 mL), total até 3,5 mg. Com escetamina ou opioide, usar menos.",
           "Escetamina 50 mg/mL: 1 mL são 50 mg, não 5 mg. Conferir o volume pelo peso antes de aplicar.",
           "Repetir a sedação só depois de ver a resposta.",
           "Cefazolina 1 g, 2 frascos: diluir em 20 mL de água destilada e fazer IV na hora.",
         ],
         duracao: "Dose do procedimento",
-        quantidade: "Midazolam 5 mg, cefazolina 2 g, escetamina a conferir na ampola",
+        quantidade: "Midazolam 1 ampola (não aplicar inteira de uma vez), cefazolina 2 g, escetamina a conferir na ampola",
         ajustes:
           "Sedação com dois depressores. Monitorar via aérea. A cefazolina do guia são duas ampolas de 1 g, não uma.",
         alternativa: "Sem procedimento, esta receita não se aplica.",
@@ -399,8 +412,8 @@ export const lote10: Ficha[] = [
         cenario: "Analgesia depois da drenagem.",
         linhas: [
           "Dipirona 1 g/2 mL: 1 ampola IV em bolus lento a cada 6 horas.",
-          "Cetoprofeno 100 mg/2 mL: 1 ampola em 100 mL de SF 0,9%, correr em 20 minutos.",
-          "Tramadol 100 mg/2 mL: 1 ampola em 100 mL de SF 0,9%, correr em 30 minutos.",
+          "Cetoprofeno 100 mg/2 mL: 1 ampola em 100 mL de SF 0,9%, correr em 20 minutos. Máximo 300 mg por dia. Não usar com úlcera, sangramento digestivo ou insuficiência grave de rim, coração ou fígado.",
+          "Tramadol 100 mg/2 mL: 1 ampola em 100 mL de SF 0,9%, correr em 30 minutos, a cada 6 horas se dor. Máximo 400 mg por dia.",
         ],
         duracao: "Enquanto houver dor no dreno",
         quantidade: "Ampolas conforme a prescrição horária",

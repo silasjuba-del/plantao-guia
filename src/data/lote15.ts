@@ -20,7 +20,11 @@ export const lote15: Ficha[] = [
       "Não usar soro glicosado nem salina a 0,45% nesta ficha: isso está no capítulo em que o sódio diminui",
       "Não classificar quem tem exatamente 65 anos: o texto só escreve menor que 65 e maior que 65",
     ],
-    fontes: ["Diretrizes europeia e americana de hiponatremia (PMC9175607): teto de 10 mEq/L em 24 horas e 18 em 48 horas.", FONTE],
+    fontes: [
+      "Diretrizes europeia e americana de hiponatremia (PMC9175607): teto de 10 mEq/L em 24 horas e 18 em 48 horas.",
+      FONTE,
+      "Correção de 30/12/2026, conferida em: Revisão das diretrizes europeia e americana de hiponatremia (PMC5968908); Manual MSD, hiponatremia; Estudo de bolus de salina a 3% (PMC9175607).",
+    ],
     confianca: "media",
     receitas: [
       {
@@ -32,10 +36,10 @@ export const lote15: Ficha[] = [
           "Passo 1. Preparar a solução salina a 3% (513 mEq/L): 890 mL de NaCl 0,9% + 110 mL de NaCl 20%, ou metade das quantidades.",
           "Passo 2. (Na do soro − Na do paciente) ÷ (água corporal + 1). O Na da solução é 513 mEq/L.",
           "Água corporal: homem menor de 65 anos, peso × 0,6. Homem maior de 65, peso × 0,5. Mulher menor de 65, peso × 0,5. Mulher maior de 65, peso × 0,45.",
-          "Sintoma grave, convulsão ou coma: bolus de 150 mL de salina a 3% em 10 minutos. Pode repetir uma vez se o sintoma continuar.",
-          "Alto risco de desmielinização: não passar de 8 mEq/L em 24 horas.",
-          "Passo 3. Fora do bolus, o volume de 24 horas mira até 8 mEq/L no alto risco. No risco baixo, não passar de 10 mEq/L em 24 horas nem de 18 em 48 horas.",
-          "X é o volume, em mL, a infundir em 24 horas. A mesma conta serve se a meta for uma variação maior nas 3 primeiras horas.",
+          "Sintoma grave, convulsão ou coma: bolus de 150 mL de salina a 3% em 20 minutos (ou 100 mL em 10 minutos). Medir o sódio e repetir se o sintoma continuar. Parar quando subir 5 mEq/L.",
+          "Alto risco de desmielinização: Na de 105 ou menos, alcoolismo, desnutrição, potássio baixo ou doença do fígado. Não passar de 8 mEq/L em 24 horas.",
+          "Passo 3. O que o sódio já subiu com o bolus entra no limite do dia. Alto risco: mirar 4 a 6 e não passar de 8 mEq/L em 24 horas. Risco baixo: não passar de 10 em 24 horas nem de 18 em 48 horas.",
+          "X (mL) = quanto falta subir ÷ resultado do passo 2 × 1000. Exemplo: homem de 70 kg, Na 110, subir 6: (513 − 110) ÷ 43 = 9,4; 6 ÷ 9,4 × 1000 = cerca de 640 mL em 24 horas (27 mL/h). Medir o sódio a cada 2 a 4 horas e refazer a conta.",
           "Passo 4. Dividir X pelo número de horas (24 h, 3 h etc.). Essa é a velocidade da bomba.",
         ],
         duracao: "24 horas na regra de 8 a 10 mEq, ou o prazo que a conta usar.",
@@ -101,13 +105,17 @@ export const lote15: Ficha[] = [
     sinonimos: ["cálcio baixo"],
     sintomas: ["O capítulo separa sintomática e assintomática. Não lista o sinal."],
     diagnostico: "Sintomática: gluconato venoso, em duas diluições seguidas, sem a palavra ou. Assintomática: via oral, sem o sal e sem o horário.",
-    foco: "Se houver fósforo alto, corrigir o fósforo antes do cálcio, para não precipitar.",
+    foco: "Sintoma grave: cálcio na hora, mesmo com fósforo alto. Sem sintoma e com fósforo alto, corrigir o fósforo antes. Sempre dosar magnésio.",
     alarmes: ["Hiperfosfatemia associada"],
     nao_fazer: [
       "Não correr em 1 hora quem está em tetania ou convulsão: aqui são 10 minutos",
       "Não escolher uma das duas diluições: o texto não escreve ou",
     ],
-    fontes: ["Merck Manual, hipocalcemia: gluconato de cálcio 10%, 10 mL EV em 10 minutos na tetania.", FONTE],
+    fontes: [
+      "Merck Manual, hipocalcemia: gluconato de cálcio 10%, 10 mL EV em 10 minutos na tetania.",
+      FONTE,
+      "Correção de 30/12/2026, conferida em: Manual MSD, hipocalcemia; Manual MSD, hipomagnesemia; Distúrbios do cálcio na emergência (BVS); The tumor lysis syndrome, revisão (PMC3437249).",
+    ],
     confianca: "media",
     receitas: [
       {
@@ -120,14 +128,17 @@ export const lote15: Ficha[] = [
           "Tetania, convulsão ou laringoespasmo: 1 ampola (10 mL) EV em 10 minutos, com monitor. Repetir se o sintoma continuar. Muito cuidado em quem usa digoxina.",
           "Sintoma leve: diluir 1 ampola em 50 a 100 mL de SF 0,9% e administrar IV em 1 hora.",
           "Manutenção: diluir 5 ampolas em 500 mL de SF 0,9% e administrar IV em 5 a 10 horas.",
-          "Pode repetir até a melhora dos sintomas.",
-          "Se houver hiperfosfatemia, corrigi-la primeiro.",
+          "Pode repetir até a melhora dos sintomas. Dosar magnésio e potássio junto. Se o magnésio estiver baixo, ou se não melhorar com o cálcio: sulfato de magnésio 10%, 10 a 20 mL (1 a 2 g) IV lento, com monitor. Cautela na insuficiência renal.",
+          "Fósforo alto: corrigir o fósforo primeiro, se não houver sintoma. Com tetania, convulsão ou laringoespasmo, não esperar: dar cálcio na menor dose que tire o sintoma.",
         ],
         duracao: "10 minutos na forma grave, 1 hora na leve, 5 a 10 horas na manutenção.",
         quantidade: "1 ampola ou 5 ampolas, como as duas linhas imprimem.",
         ajustes: "",
         alternativa: "As duas diluições estão em sequência.",
-        farmacos: ["gluconato de cálcio"],
+        farmacos: [
+          "gluconato de cálcio",
+          "sulfato de magnésio",
+        ],
         confianca: "media",
       },
       {
@@ -411,14 +422,14 @@ export const lote15: Ficha[] = [
     foco: "Grupo A ou B: soro oral. Grupo C no leito. Grupo D no suporte intensivo, no mínimo 48 horas.",
     alarmes: [
       "Alarme (grupo C): dor abdominal intensa e contínua, vômito persistente, ascite ou derrame, hipotensão postural ou lipotimia, fígado mais de 2 cm abaixo do rebordo, sangramento de mucosa, letargia ou irritabilidade, hematócrito subindo",
-      "Defervescência entre o 3º e o 6º dia",
+      "Defervescência entre o 3º e o 7º dia",
       "Grupo C sem melhora depois de repetir a expansão: conduzir como D",
       "Hematócrito em queda no grupo D: procurar sangramento. Albumina é para hematócrito que sobe.",
     ],
     nao_fazer: [
       "Não prescrever salicilato, corticoide nem AINE",
       "Não passar de 4 g de paracetamol ao dia",
-      "Não dar AAS nem ibuprofeno.",
+      "Não dar AAS nem ibuprofeno para febre ou dor. Quem já usa AAS ou clopidogrel por stent, infarto ou AVC: não suspender por conta própria. Plaquetas acima de 50 mil, manter. De 30 a 50 mil, manter em leito de observação. Abaixo de 30 mil, ou sangramento moderado ou grave, suspender. Stent recente: falar com a cardiologia.",
       "Não tocar o grupo C com o volume do grupo D.",
       "Não transfundir plaqueta só porque o número assusta.",
     ],
@@ -427,6 +438,7 @@ export const lote15: Ficha[] = [
       "Folha da Ala Vermelha, conferida em 27/12/2026. Rascunho: falta a aprovação do médico.",
       "Grupos, alarmes, volumes, albumina, sangue e alta: Ministério da Saúde, Dengue: diagnóstico e manejo clínico, 6ª ed., 2024.",
       "O manual usa dipirona 500 mg de 6/6 h no adulto; o guia usa 1 g. Ciclobenzaprina não aparece no manual.",
+      "Correção de 30/12/2026, conferida em: Ministério da Saúde, Dengue: diagnóstico e manejo clínico, 6ª ed., 2024.",
     ],
     confianca: "media",
     receitas: [
